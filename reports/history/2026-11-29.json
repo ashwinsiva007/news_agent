@@ -1,0 +1,289 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-11-29",
+  "generated_at_ist": "29 Nov 2026, 02:31 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 56,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "Former ISRO Scientist Dr T.",
+      "raw_headline": "Former ISRO Scientist Dr T. G. K. Murthy Explores Artificial Intelligence, Human Intuition and Consciousness in New Book - Loktej English",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXVtQjJBeTNMMXMzYVB4Sng3ODJZdGFpbHk4SmlfeGpyWjZERUJETktFYU1DMXRvSUdSclVsTmRObmNuT1Mwal9IZjFITmJmZDJoLUZmc3JBcTE2UTRwWjdocElxdTQ3dENMVFlyQWltaGN1eHE0emF0U3hTNWx4WTRwWENGaWNQTjM1NGFMYnVjTFdVUTB2NTNfVXd6MjQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Loktej English",
+      "published_utc": "2026-11-29T07:49:12+00:00",
+      "published_ist": "29 Nov 2026, 01:19 PM IST",
+      "published_timestamp": 1795938552.0,
+      "description": "Former ISRO Scientist Dr T. G. K. Murthy Explores Artificial Intelligence, Human Intuition and Consciousness in New Book Loktej English",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7849,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.966,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "isro"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, isro) | Cred: 0.85 | Recency: 0.966",
+      "rank": 1,
+      "explanation": "Former ISRO Scientist Dr T..",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "From Perplexity to Anthropic: Five",
+      "raw_headline": "From Perplexity to Anthropic: Five Indian-origin tech leaders shaping the global AI industry - Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdi1WRHY4ZnBKaVB2WGxaSThCcVlaa2tBNThLeW56M29UcWw3RFB0Zkp1aHVBQmZzVVNGX3lqTUhSd0J3LWJCWDdPQUpLSzQ2dHhFV1F1OVhncm1iMno3dkVYTEZ2dnZxeUttT3d3TE5yaFNyMG92X3lYdXZycGNlcWJKYWtScFk3eElwTWJld3Y2TkgwQWRwX0RxcjNfREdSZTVoQ2x0Nnd2WXdBUlZDaS0xaEJJclpCWG5iczJaREFGT2VoS2FCN1FFUUk3NE05NW1sRUFuRS1OQXB5N0VlMGdDcm5kZmFiaW5wM25LLThRRVlaZGdZTjcta3o2ZjliR1RwM1VPcE0?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Dailyhunt",
+      "published_utc": "2026-11-29T06:30:31+00:00",
+      "published_ist": "29 Nov 2026, 12:00 PM IST",
+      "published_timestamp": 1795933831.0,
+      "description": "From Perplexity to Anthropic: Five Indian-origin tech leaders shaping the global AI industry Dailyhunt",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7795,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.93,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.93",
+      "rank": 2,
+      "explanation": "From Perplexity to Anthropic: Five.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "ISRO invites Indian industry to",
+      "raw_headline": "ISRO invites Indian industry to develop human spaceflight analog simulation facility",
+      "url": "https://www.thehindu.com/sci-tech/science/isro-invites-indian-industry-to-develop-human-space-flight-analog-simulation-facility/article71751015.ece",
+      "source": "The Hindu - Technology",
+      "publisher": "The Hindu - Technology",
+      "published_utc": "2026-11-28T12:51:59+00:00",
+      "published_ist": "28 Nov 2026, 06:21 PM IST",
+      "published_timestamp": 1795870319.0,
+      "description": "The Bengaluru-based HSFC has issued an Expression of Interest in this regard on November 26, 2026.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & AI",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (The Hindu - Technology).",
+      "scores": {
+        "composite": 0.7714,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 1.0,
+        "recency": 0.559,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "bengaluru",
+        "indian",
+        "isro"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 1.0 (india, bengaluru, indian, isro) | Cred: 0.85 | Recency: 0.559",
+      "rank": 3,
+      "explanation": "The Bengaluru-based HSFC has issued an Expression of.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "AI to disrupt traditional IT",
+      "raw_headline": "AI to disrupt traditional IT services, but open new growth opportunities for Indian tech firms: Nasscom - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZktpM0Z0cWtCaUJvMXBUX3BEbUpjSzZLaHVTdm9NOXZQY2lfTE9nZDB4dUtZaGRaV3hRVkRGRWQ2TWdqdXk5ZmVrQ19MRVNzMm9zZVBlSzNRZWlScTVyNnk2ZF9jTEk0TTNHdjRrLUtOVHV6V055QnBKTDhMbFpXNDNEb2dlYU9aRzF1MzNoZVdpaElkcTlCYmxSUVZyMGtZaXJoR05TTVlVY05KdmxocDI0SkEyNFJzcThjak9iQUpEdXZZRGVEQXo0QXRnSnhuc2VmOWE1NnE0N3diUTZ2X1M4R2M1RlEwbTRXdi0yUDB4Q2lBakhpb3BkNXE0QVdGcVAyeFBqSnhRU29GYkE?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Moneycontrol.com",
+      "published_utc": "2026-11-28T13:29:23+00:00",
+      "published_ist": "28 Nov 2026, 06:59 PM IST",
+      "published_timestamp": 1795872563.0,
+      "description": "AI to disrupt traditional IT services, but open new growth opportunities for Indian tech firms: Nasscom Moneycontrol.com",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7704,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.569,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "nasscom",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.99 (india, nasscom, indian) | Cred: 0.85 | Recency: 0.569",
+      "rank": 4,
+      "explanation": "AI to disrupt traditional IT.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "AI may shrink traditional IT",
+      "raw_headline": "AI may shrink traditional IT maintenance, call centre markets: Nasscom",
+      "url": "https://www.livemint.com/technology/ai-may-shrink-traditional-it-maintenance-call-centre-markets-nasscom-11795871264677.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-11-28T13:07:44+00:00",
+      "published_ist": "28 Nov 2026, 06:37 PM IST",
+      "published_timestamp": 1795871264.0,
+      "description": "Artificial intelligence (AI) could shrink traditional markets for software maintenance, infrastructure services and call centre operations, while opening new growth opportunities for Indian technology companies by lowering software development costs and expanding access to smaller businesses, according to a research report by Nasscom.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Livemint AI & Technology).",
+      "scores": {
+        "composite": 0.7695,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.563,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "nasscom",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.99 (india, nasscom, indian) | Cred: 0.85 | Recency: 0.563",
+      "rank": 5,
+      "explanation": "Artificial intelligence (AI) could shrink traditional markets for.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 381,
+    "total_after_lookback": 85,
+    "canonical_events_count": 75,
+    "eligible_events_count": 75,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "Anthropic denies that Claude is 'trained to sabotage work'",
+        "source": "TechCrunch AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Indian Express"
+        ]
+      },
+      {
+        "canonical_headline": "India doubles GenAI learning to 12 enrolments a minute, AI security up 296%: Report - India Today",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "FlipItMoney"
+        ]
+      },
+      {
+        "canonical_headline": "Odisha to host two-day conference on artificial intelligence in litigation, CJI likely to attend - ThePrint",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Times of India"
+        ]
+      },
+      {
+        "canonical_headline": "'AI can assist, but cannot replace human intelligence or creativity' - The Times of India",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Times of India"
+        ]
+      },
+      {
+        "canonical_headline": "AI-driven memory chip price surge weighs on smartphone demand in India: Report",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Dainik Jagran MP CG"
+        ]
+      },
+      {
+        "canonical_headline": "Top 10 Best E-commerce Personalisation Software In India In 2027 - Inventiva",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Inventiva"
+        ]
+      },
+      {
+        "canonical_headline": "Has AI cracked encryption? No break has been confirmed, but experts say labs may hold 'bombshells' - Nacionale",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "JournalArta"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
