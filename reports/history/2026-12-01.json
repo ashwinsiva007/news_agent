@@ -1,0 +1,529 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-01",
+  "generated_at_ist": "01 Dec 2026, 11:15 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 53,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "IndiaAI Mission Released Indigenous Foundation",
+      "raw_headline": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - www.pib.gov.in",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS29PX2dPb0lMZ3VFUkRVODVQNUFBejM1V0VvLUQtMUJPMVBSM2V0MkpnNFByVUpRYlRfcDdqOFNJY3NpTVdVS1N5ZW9LdFZiUHFkU2lNNktQQ3hzRWtwTEp2ZmhNRHBpN1FyOVdXX3h5ME5YZ0R4VG1wbnRmVEpqYQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "www.pib.gov.in",
+      "published_utc": "2026-12-01T10:49:05+00:00",
+      "published_ist": "01 Dec 2026, 04:19 PM IST",
+      "published_timestamp": 1796122145.0,
+      "description": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar www.pib.gov.in",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "www.pib.gov.in",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03SS1wZUdJOUt4dlpfa0pSWGJ4a0RSUEstVmRiRmYwYUYtSV9qWFNnZFZhR1ZwN0dqcEw5NEFnb1lxclBGOFI3V1dQMmxKZURwOWw0dk85TWlWWnRFdW91YW90Ujhudm4zSkdramxiVDd0akJfSV80?oc=5",
+          "headline": "Semiconductor and AI Revolution - www.pib.gov.in",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 1,
+      "cluster_size": 2,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.8327,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.818,
+        "trend_momentum": 0.65,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "indiaai",
+        "india",
+        "ai mission"
+      ],
+      "ranking_rationale": "Composite: 0.83 | India Rel: 0.99 (indiaai, india, ai mission) | Cred: 0.85 | Recency: 0.818",
+      "rank": 1,
+      "explanation": "IndiaAI Mission Released Indigenous Foundation.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Karthik Sathuragiri Joins OpenAI as",
+      "raw_headline": "Karthik Sathuragiri Joins OpenAI as B2B Marketing Lead for India - Veloxx media",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVlBoU05QNXlaTm82bkZSbEFtMElIYUZPc0pCVEdzU0hwN0wwQXdQS2NWd3RjeXA0WHRGbUdGdUpZalFSaUFDWEpTWkQ1aHhxVC03Y3BDREJEMDhHZDZiS0ZrQ2JBbEx4aVNlRUJBV1NEUE9tdG1aX0k3RDNjMzJpd3JOdGVYWVdjQUZkNjZSVEdiWnM?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Veloxx media",
+      "published_utc": "2026-12-01T07:40:29+00:00",
+      "published_ist": "01 Dec 2026, 01:10 PM IST",
+      "published_timestamp": 1796110829.0,
+      "description": "Karthik Sathuragiri Joins OpenAI as B2B Marketing Lead for India Veloxx media",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Indian Television Dot Com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjhMWmJTNGp2OWwtaEZNNXhFRWpmVG92NWtzVVpJYjVJMlFGVkJhVDlTZGJYQ3JtYzc5Mzc5TDA2MWgzZ21scnV1YlFyS1pPdE5QdHVKVERCVTQ0ZENjbXp5aEVrd3Z5UGtfN3JGZ0xkZDVNa0ZaTW5lOUczeFhUbmNoU1pWY09Tb3hVSGNxbnV0OVE5VWN0dzN0Z0p4REk?oc=5",
+          "headline": "Karthik Sathuragiri joins OpenAI as B2B marketing lead for India - Indian Television Dot Com",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "BW Marketing World",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDkwVllzTmk2b1MyXzRIcldIcF93YkVpQzEwYWlEcWpiMVU2MGRyRjRmY0xCQU1XalBtRmxpQ0ZHX3V1UWoyV0NkXzlEVXV2YUlJQ25raXYweE9fYXcwdV9VQVVaV25FLWVvX0IxRWpsa0FkME0wR3NkanhjUFY0WmJ5c09Hd2MwdmxEQm4yb05YS05NaGxIb0tjQmVOWXRwZmU2ODYtX2MxMDQ3MVZHV2dZbjVwWXdpRHRDazVB?oc=5",
+          "headline": "OpenAI Brings Karthik Sathuragiri On Board To Lead B2B Marketing In India - BW Marketing World",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8095,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.747,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.747",
+      "rank": 2,
+      "explanation": "Karthik Sathuragiri Joins OpenAI as B2B.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Chip startup Nuvacore raises more",
+      "raw_headline": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU - electronics.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcG5GNmRNbWFPNkVWa045VHo2YTdrU1pVcWY1NVkxQkdidWFtOGtCeXN1QWQ2bWRlUnNINEZlQktveDktRTNjaFRSc29KTEFOYkVnZWVvRERCazlvdGswYzlrNXcyVXdRUVo5SGxuMmNnOFVVY2JaMU5zVGRNTmN0b1ROTkZGZE9hcEhVcmhzSDh0N2N1Y3BmTGFZX1ZkM0N5MEdfNUdGaGdFTXNRQ01FNmM1cWtBeEdidjVhRHI5R09aUXRhdDNkajh4c0FuVERDdnZReTlZOFIzRUx5YzJrUUltT3RncGRQb0poOHBKbUtRblNiM2JuaXlsYlN0Znl2Y2w00gGIAkFVX3lxTE4ya0g0OVRlVFI1UmwwOUVmU2Z6dU5qc0daTzZzeVUyUTc0Qy1wcGo0cDlhNXdOTXZwNzlXeExMcDRINXliZXYtYkhtN1gzLVVOZlBpWEI2RVNjaFVYbXRSMnI3ajRrbkRYRTcwVnlFNmpEYThZZ25tYzBnQnlLdXh4MkwyaDVzc0JwSVVvdGVFUUtyUEVZa25mdDBOaXdBdWRYajdOOTU5Vk1TUTFtS21iQmlKRGdNRXRNTUt6NTVXWU1nVTlyM2dmdi1HbFF4OExHeUNIXzZ1aVRwdm5sR3JZNWh0WXE4ZUZDNGNLYk9nbFc0RU1ZUWtZQjQ3bjNubzd3NVlENnFKLQ?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "electronics.economictimes.indiatimes.com",
+      "published_utc": "2026-12-01T04:52:30+00:00",
+      "published_ist": "01 Dec 2026, 10:22 AM IST",
+      "published_timestamp": 1796100750.0,
+      "description": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU electronics.economictimes.indiatimes.com",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "electronics.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYUYtU2dSYkZjS3ctVVRpYjl6MHFtbVg2UHZWbkJkV0h6amEtYVBLRjNwSDRTWGE0dFd1Vm1NeUZWN3FTZ2wzR0EteDg0OElheTNhMlRMM1dMU3JEb0hHc01aMXN2TmZpTjE0OThkc1BILVEwTUgySVY5V0ktN1NiV0dMZmVNUzZ4dk83TGpWM05aSTlhMEMxVW5FQXZRUEdwNFowQWNLVlBHSjZGMWRHa055WnA1YXlpSUplX1VkbW84QWEybWNTR29Bd2pmWXFJVjZ1VVdPdWw1NU9adm9pUmdfX1VaVVpK0gHoAUFVX3lxTE5hRi1TZ1JiRmNLdy1VVGliOXowcW1tWDZQdlZuQmRXSHpqYS1hUEtGM3BINFNYYTR0V3VWbU15RlY3cVNnbDNHQS14ODQ4SWF5M2EyVEwzV0xTckRvSEdzTVoxc3ZOZmlOMTQ5OGRzUEgtUTBNSDJJVjlXSS03U2JXR0xmZU1TNnh2TzdMalYzTlpJOWEwQzFVbkVBdlFQR3A0WjBBY0tWUEdKNkYxZEdrTnlacDVheWlJSmVfVWRtbzhBYTJtY1NHb0F3amZZcUlWNnVVV091bDU1T1p2b2lSZ19fVVpVWko?oc=5",
+          "headline": "MediaTek seeks nearly $1.37 billion loan for custom AI chip push: Report - electronics.economictimes.indiatimes.com",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "electronics.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDNkdmVGZFlpaWdRWVV0YjR4WUF2bFQxVndjWmxuUHU0SDZJR3NjTkt3SFg1cXVfdzB0dnpHTjNOVHVJWWE1OEt4dkd4ZHd5dGNTZUhnMDFQcDVFMjJNd1A2clMtdjdfRnJtNWlFaVR4aWt0LTBfaXIzZnVKMUFkd3VLT0lPS0I2N3pTNHNsd0RuSUYxNjBGeng1eGh4NVpQY3ZTQW5VSnBicHMzUWFKZXZudFZWd2VYeWdrdS1GZ1dfdlN3bzF0YmxmNUJXSjVZZXNzQU52Z2R0Q2c50gHiAUFVX3lxTE1keFptOWcxc1NQTkxzdHRfQ2NSNXdTTUIxYU9sYzFhdGdieGFsTFRpaDFvQnlndFRtUWFTNlVTOGJxZFV1dmdVQkhvVFh1STI2SXRIUkhVdWlpVGpWbVlCZTViMjRCNDNXUnRkNDRSelQ2Sm1Vemh5REZoVGNDZGRJeFRQYXl2d0NLZnBzcXNicHJNdEpYbUdqdHNwNTlCU2d1Q3NYWkoxWThiMXFJLXhqYVh5QWtuTm43WloyQXNIVXdteW9wZmw5d1VUM3A4Q0otcTVfNWdZVW5mWVpMLU9XRFE?oc=5",
+          "headline": "Ibiden to invest $12.5 billion in Japan for AI chip substrates - electronics.economictimes.indiatimes.com",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8091,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.689,
+        "trend_momentum": 0.85,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.689",
+      "rank": 3,
+      "explanation": "Chip startup Nuvacore raises more.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Mumbai Has 43% Of India's",
+      "raw_headline": "Mumbai Has 43% Of India's New Data Centres, Hyderabad At 2nd Rank, - Trak.in",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXZsekpUcHhRTjJ1VjY4Sy1xN3RfY0ZHR0E5dUJ1WXQ5dU1KTnZzVGtNQ2dtY2xPNmptdTRzcGd5eEd4bTlLZEl0QVRTRmtoa3VkZm9maDJJWXVGcWRESXZwQVM5ZU5abHhwWU1XbEdmaUxfQXl4ajhXWF9lVU8tQ3RBVjlKYWQxcjJuWnRLUFE?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Trak.in",
+      "published_utc": "2026-12-01T05:26:30+00:00",
+      "published_ist": "01 Dec 2026, 10:56 AM IST",
+      "published_timestamp": 1796102790.0,
+      "description": "Mumbai Has 43% Of India's New Data Centres, Hyderabad At 2nd Rank, Trak.in",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.79,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.7,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "hyderabad",
+        "india",
+        "mumbai"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.99 (hyderabad, india, mumbai) | Cred: 0.85 | Recency: 0.7",
+      "rank": 4,
+      "explanation": "Mumbai Has 43% Of India's.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "India turning a manufacturing page,",
+      "raw_headline": "India turning a manufacturing page, prudent risks key: Shaktikanta Das - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMTdnTkVVbjM5a3oxdzNWcWNZTlNZcFNrVzBXa29TZV9tNmdsOHZMU0o1Z2NnT1d3U0hPUC1ZUUZFQUlYZXgxM2RKMGRuYmRTX25WdVZfa2VaVU1NSTdmNV9uMmNOZ0ZBX1M1Rm53RlJLSWg5OU5pUVZqaEtzaW1yWHBYR2sxeUZ4LVZCU01qeldKQmQ0SW9fVU5pajdCNGR6ak1QZUQ0eGNPdnM3MnNCRmFzLTBqMknSAb4BQVVfeXFMTUVoQTB0ZTlsYUhLWXlnSUNPVlB3MzV5MmVJNERyQTktZElqRVZRZDNSRjZHTERhSFlmTEhSYjhOQ3VjS0JPZjctd1NjNFNQX0R1UGxBc0FTNWpaMk9oeHUtQWxSeFBWX04wbEpuSElPdTVMeWs5dGVkREs1N0xBN0FURktzQlNsNVNZVlZlS2NQQTEwYTA1RFU1UmFzOFNBREhsTndWNEFGTjdlVlF3dXZ4eHpqMjNZUnE1eXBadw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Indian Express",
+      "published_utc": "2026-12-01T16:11:10+00:00",
+      "published_ist": "01 Dec 2026, 09:41 PM IST",
+      "published_timestamp": 1796141470.0,
+      "description": "India turning a manufacturing page, prudent risks key: Shaktikanta Das The Indian Express",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7833,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.955,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.955",
+      "rank": 5,
+      "explanation": "India turning a manufacturing page.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 1625,
+    "total_after_lookback": 1396,
+    "canonical_events_count": 1207,
+    "eligible_events_count": 1207,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Kaixuan Yin, Yanshen Xie, Shicheng Yin, Peng Zou, Yang Liu"
+        ]
+      },
+      {
+        "canonical_headline": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Hui Shen (Una), Zhihan Liu (Una), Xingzhi Li (Una), Sihan Xu (Una), Yifei Zuo (Una), Wenhao Chai (Una), Jisen Li (Una), Zhuoran Yin (Una), Changyi Yang (Una), Chenyang Zhao (Una), Wenjie Qu (Una), Xianbang Wang (Una), Xuesong Ye (Una), Yunta Hsieh (Una), Jiaxuan Luo (Una), Zhuhan Bao (Una), Zhengshen He (Una), Yunge Wen (Una), Jianing Ma (Una), Guobin Zhang (Una), Xin Wang (Una), Zhongwei Wan (Una), Hangrui Cao (Una), Yuqing Jian (Una), Shatong Zhu (Una), Yifeng Liu (Una), Xueshen Liu (Una), Minkyoung Cho (Una), Boyuan Zheng (Una), Hei Ting (Una),  Chan, Zesen Zhao, Jingxuan Zhang, Hengyuan Zhang, Zunhai Su, Jing Xiong, Chaofan Tao, Ziheng Zhang, Kejing Xia, Xing Wei, Yuchen Jiang, Rui Hu, Xutao Ma, Zhen Qi, Zhen Zhang, Ping Zhang, Yichi Chen, Simo Zhang, Mengyao Wen, Xin Xu, Jiawei Lu, Yifan Zhang, Deyang Luorong, Ziyu Liu, Jirong Yang, Ruoke Zhang, Chenwei Wu, Minchen Luo, Yuanshuo Lu, Xiaoyin Qu, Qiao Xiao, Xinyuan Dai, Sangyu Pan, Muhammad Khaquan, Haizhong Zheng, Rui Sun, Zhongzhu Zhou, Yuwei Fang, Tianfu Fu, Kai Zhang, Ngai Wong, Mi Zhang, Zhaoran Wang"
+        ]
+      },
+      {
+        "canonical_headline": "Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Masaki Sakata, Takumi Ito, Sho Yokoi, Kentaro Inui, Benjamin Heinzerling"
+        ]
+      },
+      {
+        "canonical_headline": "Interpretable Artificial Intelligence for Industrial Automation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Nicolas Drapier, Florian Mauberger, Aladine Chetouani, Aurelien Chateigner"
+        ]
+      },
+      {
+        "canonical_headline": "Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Long Qian, Bingke Zhu, Yu Li, Xiaomian Kang, Jiajun Zhang, Yingying Chen, Jinqiao Wang"
+        ]
+      },
+      {
+        "canonical_headline": "Unlearning Sycophancy Improves Machine Creativity in Large Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Zichuan Fu, Xian Wu, Jingtong Gao, Wenlin Zhang, Jiaxuan Li, Binhao Wang, Yimin Deng, Guojing Li, Xiaopeng Li, Derong Xu, Yefeng Zheng, Xiangyu Zhao"
+        ]
+      },
+      {
+        "canonical_headline": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Bravish Ghosh (Cygnux Labs)"
+        ]
+      },
+      {
+        "canonical_headline": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "J Karthik Palaniappann, Akshay Kiran Jose, Anvitha Vinod, Pravin Nair"
+        ]
+      },
+      {
+        "canonical_headline": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Zhaofeng Hu, Leyao Wang, Minghui Wu, Tianyu Fu, Chenxu Zhao, Qinbo Zhang, Haoyu Chen, Kai Wang, Sifan Zhou, Xiaobo Wang, Ci-Jyun Liang, Shuo Wang"
+        ]
+      },
+      {
+        "canonical_headline": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ruizhe Xie, Hao Chen, Yichen Zhang, Yonggang Qi"
+        ]
+      },
+      {
+        "canonical_headline": "Tell Models Where to Deviate: Fine-Grained Dynamic Residual Steering for Mitigating Hallucinations in Large Vision-Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Jiahui Hu, Bo Liu, Xiaolong Luo, Yuan Xie, Dan Liu, Huamin Wang, Fujun Han"
+        ]
+      },
+      {
+        "canonical_headline": "GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Yinghao Li, WeiHsien Lee, Zeyu Zhang, Canyang Zhao, Ke Fang, Xing Li, Bing Liu"
+        ]
+      },
+      {
+        "canonical_headline": "Fork Preference Distillation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Shaohang Wei, Feifan Song, Guangyue Peng, Wenhao Yu, Wei Li, Wen Luo, Yang Xu, Yufan Shen, Luke Mao, Yang Du, Asher Qin, Houfeng Wang",
+          "Juntong Shi, Stefano Ermon, Jure Leskovec, Minkai Xu"
+        ]
+      },
+      {
+        "canonical_headline": "RECAST: Training-Based Recursive Self-Improvement in VideoLLM",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Huijuan Wang, Chufan Shi, Cheng Yang, Yaokang Wu, Taylor Berg-Kirkpatrick, Xuezhe Ma"
+        ]
+      },
+      {
+        "canonical_headline": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Jeremy Sylvain Cochoy"
+        ]
+      },
+      {
+        "canonical_headline": "Latent Space Perturbations Improve Visual Generalization in Reinforcement Learning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Zijian Guo, \\.Ilker I\\c{s}{\\i}k, H. M. Sabbir Ahmad, Wenchao Li"
+        ]
+      },
+      {
+        "canonical_headline": "Detecting Outdated Knowledge in Large Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Adar Avsian, Larry Heck"
+        ]
+      },
+      {
+        "canonical_headline": "Evolutionary Enhanced Multi-Agent Reinforcement Learning for Cooperative Air Combat",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Junlin Liu, Yang Gao, Chengwei Li, Hui Chang, Xinchen Zhang, Zhijun Zhao, Hao Zhao"
+        ]
+      },
+      {
+        "canonical_headline": "SchGen: PCB Schematic Generation with Semantic-Grounded Code Representations",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Thomas Hirtz, Farzad Jafarrahmani, Abdelmouksit Sagueni, Xiang Zhou, Wenping Deng, Liang Zhang"
+        ]
+      },
+      {
+        "canonical_headline": "Benchmarking LLM Judges for Mobile Agent Evaluation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Zipeng Ye, Shenyu Dai, Yong Xie, Kun Wang, Jiyang Guan, Zhikai Chen, Jiaqi Weng, Jialing Tao, Hui Xue"
+        ]
+      },
+      {
+        "canonical_headline": "Adaptive-Group Process Rewards for GUI Agents",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ji Zhao, Taiqiang Wu, Xinlei Yu, Caoyuan Ma, Haiyuan Wan, Wenzheng Chang, Hongyang Li, Shuai Dong, Wenpu Liu, Jinghao Zhang, Zheming Liang, Yuqi Xu, Ziyue Wang, Haowen Hou, Dianyi Wang, Jun Yu, Yufei Gu, Zeke Xie, Ngai Wong, Xuehui Wang, Yongfu Zhu, Jiaqi Wang, Wenqi Shao"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet - AP News",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 3,
+        "corroborating_publishers": [
+          "Livemint AI & Technology",
+          "Economic Times Tech & AI",
+          "CNN"
+        ]
+      },
+      {
+        "canonical_headline": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+        "source": "Economic Times Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "electronics.economictimes.indiatimes.com"
+        ]
+      },
+      {
+        "canonical_headline": "OpenAI struggles to close $20 billion fundraise as investor doubts grow",
+        "source": "Economic Times Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Supreeth Koundinya"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic Delays AI Model Pre-Training for Security - Wisevoter",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Economic Times Tech & AI"
+        ]
+      },
+      {
+        "canonical_headline": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ridhika Basnet"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic unveils method to theoretically break post-quantum encryption - Al Jazeera",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Siddharth Jindal"
+        ]
+      },
+      {
+        "canonical_headline": "IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - www.pib.gov.in",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "www.pib.gov.in"
+        ]
+      },
+      {
+        "canonical_headline": "Karthik Sathuragiri Joins OpenAI as B2B Marketing Lead for India - Veloxx media",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Indian Television Dot Com",
+          "BW Marketing World"
+        ]
+      },
+      {
+        "canonical_headline": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling - TradingView",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Livemint"
+        ]
+      },
+      {
+        "canonical_headline": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU - electronics.economictimes.indiatimes.com",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "electronics.economictimes.indiatimes.com",
+          "electronics.economictimes.indiatimes.com"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic Releasing AI Encryption Breakthrough - NextBigFuture.com",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Firstpost",
+          "DIGIT.FYI"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
