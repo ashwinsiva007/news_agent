@@ -1,0 +1,383 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-04",
+  "generated_at_ist": "04 Dec 2026, 07:46 AM IST",
+  "story_count": 5,
+  "briefing_word_count": 56,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "Anthropic to open applied frontier",
+      "raw_headline": "Anthropic to open applied frontier AI lab in India in early 2027 - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemFZRXFkVmRzczdFNU1vVkFuZDV1bEtwMXpWSXZERlZFYTJXblpXWXVfYzZpa0Z5SzFpZVJNWHpMaTJ1R0p3V2JUczd6aW8xMWExZ2UzWS1vdkd2TWo2bFY4M2l4aERheHVFZkNoeGhtbDFaWDZjblA4dXJpSUg3RHlaXzRRQ0lOdV82VWhlQTlEVTJsNDVxMnFWY0s4NTRKcXJyWGJVYm1sNjZsR1dtckpqQnfSAbQBQVVfeXFMTnphWUVxZFZkc3M3RTVNb1ZBbmQ1dWxLcDF6Vkl2REZWRWEyV25aV1l1X2M2aWtGeUsxaWVSTVh6TGkydUdKd1diVHM3emlvMTFhMWdlM1ktb3ZHdk1qNmxWODNpeGhEYXh1RWZDaHhobWwxWlg2Y25QOHVyaUlIN0R5Wl80UUNJTnVfNlVoZUE5RFUybDQ1cTJxVmNLODU0SnFyclhiVWJtbDY2bEdXbXJKakJ3?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Hans India",
+      "published_utc": "2026-12-03T11:21:07+00:00",
+      "published_ist": "03 Dec 2026, 04:51 PM IST",
+      "published_timestamp": 1796296867.0,
+      "description": "Anthropic to open applied frontier AI lab in India in early 2027 The Hans India",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ETHRWorld.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWUxXck12V2VZaUFuUUlOUGU4dW5kVW5ieUJBNFBwcDh4TWZMU3QwTEY4VFFseEtvTWM1aWFtVllwUFd3SWZkenV5WE1PYmxYekJPSnV0T1NuN1lKWThDa2UtMkxDTGczNWdIMW9Pcm9mb0FYa2tlMjlKcWdfSS1laHYzcEhBdFhtcVZSbE9FSTk5Q1pnSTMta29WdU5CcERYVTAtSllRTFZWRDYyd2FVa3NfdkRjNDByUzQtM2dBQS1JSjVyQUJVVEdIaTdIOFRjNzkwX053SdIB3AFBVV95cUxNQ0RzeEE3TW9nNzJsV0t3VHNQem82YjBZb0ZHZkdpeVZ1UVJybFBURVBHSWtTb3RFZzBySHQ3a0lHYkxVRU9BUnpjeTN2NkliYkpVa0ljWXd6aHhaa2hXOTZjZklfN0R0dnBnbmdQbTNpX1BaeFZ0dk0zRGNsU1NFMURWakdjSlJkYmhtNFFFNGZ5UXpuMGs3X0JFYkllUmU3ZFgwc2JaLVJnLU95aGtuN3pOUmh1MXFuRDRRdEhyeWgwQmNWRjZsYWtSNWN5bjFCZ2phMU1SUzJSa1Rp?oc=5",
+          "headline": "Anthropic plans setting up an applied frontier AI lab in India by early 2027 - ETHRWorld.com",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Dimsum Daily",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXBENHJrQ2lSRkpoUU04SlpQTFExQjZDX3diUE5LYzVhem1kZXRZY1BEM01kZFJuYUQwT0FUMFVxMlowSHdid1NkV2IwM2pqOTlQZHpNcXpRbklRblJrNVlMcFhLTzE2WS1xbTJ4cFphZGhGN0M1V3F1YkxMMzhjdG8zd1ZNQ3JjaWNWZ0k1YVJhSVhKX3VhVWwyRGtBaW95QmpF?oc=5",
+          "headline": "Anthropic to launch applied frontier AI laboratory in India in early 2027 - Dimsum Daily",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Inc42 Indian Startups & AI",
+          "publisher": "Gaurav Bagur",
+          "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027",
+          "headline": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+          "tier": "tier_3_coverage"
+        }
+      ],
+      "corroboration_count": 3,
+      "cluster_size": 4,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 4 independent news organizations.",
+      "scores": {
+        "composite": 0.81,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.65,
+        "trend_momentum": 1.0,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.65",
+      "rank": 1,
+      "explanation": "Anthropic to open applied frontier.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "IndiaAI Mission-Backed Soket AI Secures",
+      "raw_headline": "IndiaAI Mission-Backed Soket AI Secures USD 27 Million Seed Funding to Develop Frontier AI - Lokmat Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOXzJiNmZfaW84OGhyNmtycXpza1VmTUxVb1oyWTB0M01OUGs1ckR0WGo2TmpJSXE5ZTBKTjA4S29CVDFmU0VhV0h6SGRacUpzNzRyX2JsSFNyaTMzUFBhNFdUSFUwb3lsR3MtZ0NWcDVfME9BUDE5NXVidE1FUmVhenZ2Q1hsTWFYTE42d1RzdnlRTUtwWG9wM1JidjJYNzM0b3U2cjdUVVpyazY0UTk4cXdqV0RWNjQ3eU5TSS04SzdBZHFvSXI1aU1sdWhoaVN6WTVj0gHYAUFVX3lxTE4zeXBheDJ4OEdkdmtIVjhCOUd6QklrRGt0MEx2TldUWm9BbHkyNEFuQ05WeE1VeHdSTm8tRFdvWG9NTm1Xb3NnZFU3Qm1qblIwSUpFOVhDbzRmSHZTYkx2TjFtU0VPM2IwaU9RbFFvc3d3V19qeGl6V1BWUWJ2VGZDNHAwdzlLYnZ0cjk0eEJqLTZiVW9ZUFd0S05sdmpVNFUzSVBWT0psbEV0Q3Z6VDEwd3M5UDMwdjNDSzRjSFlHSFA1NkszSHpseFhaNFB3WnFYSTR1M2lVbw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Lokmat Times",
+      "published_utc": "2026-12-03T09:50:44+00:00",
+      "published_ist": "03 Dec 2026, 03:20 PM IST",
+      "published_timestamp": 1796291444.0,
+      "description": "IndiaAI Mission-Backed Soket AI Secures USD 27 Million Seed Funding to Develop Frontier AI Lokmat Times",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7783,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.622,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india",
+        "indiaai",
+        "ai mission"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.99 (india, indiaai, ai mission) | Cred: 0.85 | Recency: 0.622",
+      "rank": 2,
+      "explanation": "IndiaAI Mission-Backed Soket AI Secures.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "4 British AI firms to",
+      "raw_headline": "4 British AI firms to partner with Indian tech companies as UK AI minister kicks off India visit - Daily Excelsior",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVllOa2c3ZWN3NkxyWHo5YnA3MHU4ZFFNVzJEdE9CQy0xWnJSN1U3a0hiT0NDVjBXbzRFaWR6eHJKVk5UNXFRbWJVMC1iQ0JMQjlyT1NKc3l2cmxtWm1kVFFidUZzZ2JuV0xKbXd4WnNaQThVcFZXM1VXMWhxNG1ySWpVbjAzVVROLTJiUkhqNG95cWZDZmxkVzJxUXRYWndBMUN5X3dKbkoxZFhDQTcycmphSENRbWctRkNkRFBab3diYlFBYnZZ0gHLAUFVX3lxTE1wNVB2RVA3SVlHeTVOUjZPellUT2RwR2U5S3lrdjFpdlRvUUd6SF9XWGx5TkV1T1VxamctV09Hdm1KcFBjaXRfQmd5RUVUTk9iTVd2WWd0anlzNjE0WW91QVhUdWtqWmtpeHZfbERrT3JKUi15blR3bS16STB3NEN6MGpYX3Y2NC1RcVQtUFNzZjR0N0JTSkZTaGVNalVfUG8xckxxRXp1bkdDVTV5clJKMEpnWTEtRjFDa1dvOTNueXFxak9oVGItd3BR?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Daily Excelsior",
+      "published_utc": "2026-12-03T22:59:06+00:00",
+      "published_ist": "04 Dec 2026, 04:29 AM IST",
+      "published_timestamp": 1796338746.0,
+      "description": "4 British AI firms to partner with Indian tech companies as UK AI minister kicks off India visit Daily Excelsior",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7764,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.909,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.909",
+      "rank": 3,
+      "explanation": "4 British AI firms to.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "When Sarvam Became The Poster",
+      "raw_headline": "When Sarvam Became The Poster Child Of Sovereign AI",
+      "url": "https://inc42.com/features/when-sarvam-became-the-poster-child-of-sovereign-ai",
+      "source": "Inc42 Indian Startups & AI",
+      "publisher": "Ankush Das",
+      "published_utc": "2026-12-04T01:30:52+00:00",
+      "published_ist": "04 Dec 2026, 07:00 AM IST",
+      "published_timestamp": 1796347852.0,
+      "description": "By the end of 2025, India was no longer debating whether it should spend the money to build a large…",
+      "tier": "tier_3_coverage",
+      "category": "Indian Startups & AI",
+      "is_india_focused": true,
+      "raw_feed_url": "https://inc42.com/feed/",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Industry Coverage",
+      "credibility_score": 0.7,
+      "evidence_strength_score": 0.65,
+      "is_eligible": true,
+      "verification_rationale": "Reported by specialized industry media.",
+      "scores": {
+        "composite": 0.7642,
+        "credibility": 0.7,
+        "evidence_strength": 0.65,
+        "india_relevance": 0.99,
+        "recency": 0.978,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "sarvam",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.99 (indian, sarvam, india) | Cred: 0.7 | Recency: 0.978",
+      "rank": 4,
+      "explanation": "By the end of 2025, India was no.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Startups key to India's AI",
+      "raw_headline": "Startups key to India's AI and chip development push: MeitY Secretary - EdexLive",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVlZFZHVBSzZOcGRRYkRpaTFyS1ZLYm44a0JVdkZ3WnotN25jbVFpS01fUVdNMnhPd09CdEMyYS1WTFJuVHJkTVRjQ1cxZEwxYzcwejBqWldMcnVvbVVGby0wUHFtRW9lY2xQNHNqZDRQT2dLZ2VwWXJ6M1NEUWdEZEVZeHl0cnpkS3E5YWV1S1JnOWNyU3ExR01BWnhrNWQ1c1V1a2JKOGx6UDdRbUdoUk9JLS1QZUJ4QWM0dEtONC15SVpyYlJyM2NDVdIBywFBVV95cUxPVlZFZHVBSzZOcGRRYkRpaTFyS1ZLYm44a0JVdkZ3WnotN25jbVFpS01fUVdNMnhPd09CdEMyYS1WTFJuVHJkTVRjQ1cxZEwxYzcwejBqWldMcnVvbVVGby0wUHFtRW9lY2xQNHNqZDRQT2dLZ2VwWXJ6M1NEUWdEZEVZeHl0cnpkS3E5YWV1S1JnOWNyU3ExR01BWnhrNWQ1c1V1a2JKOGx6UDdRbUdoUk9JLS1QZUJ4QWM0dEtONC15SVpyYlJyM2NDVQ?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "EdexLive",
+      "published_utc": "2026-12-03T16:33:47+00:00",
+      "published_ist": "03 Dec 2026, 10:03 PM IST",
+      "published_timestamp": 1796315627.0,
+      "description": "Startups key to India's AI and chip development push: MeitY Secretary EdexLive",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "scores": {
+        "composite": 0.7615,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.755,
+        "trend_momentum": 0.4,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india",
+        "meity"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.81 (india, meity) | Cred: 0.85 | Recency: 0.755",
+      "rank": 5,
+      "explanation": "Startups key to India's AI and.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 932,
+    "total_after_lookback": 731,
+    "canonical_events_count": 640,
+    "eligible_events_count": 640,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Chengyi Sun, Deyuan Liu, Lei Zhao, Jungang Li, Qi Jia"
+        ]
+      },
+      {
+        "canonical_headline": "Automatic Generation of WAIS-IV-Inspired Cognitive Test Forms",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Robin Staab, Jasper Dekoninck, Maximilian Baader, Martin Vechev"
+        ]
+      },
+      {
+        "canonical_headline": "RBioBench: an execution-based benchmark for biomedical R code generation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Suah Choi, Tae-Young Lee, Gyeong-Moon Park"
+        ]
+      },
+      {
+        "canonical_headline": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Wenshui Luo, Jialiang Tang, Jie Yang, Chen Gong"
+        ]
+      },
+      {
+        "canonical_headline": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Jiajun Fan, Neil He, Qinglong Zheng, Changyi Yang, Tong Wei, Andy Mao, Zetian Li, Chaoran Cheng, Hui Ren, Ruihan Guo, Xianrui Zhong, Xizheng Yu, Jingyuan Li, Xi Zhu, Kaiqu Liang, Chang Xu, Zun Qian, Zidi Xiong, Yuezhu Zhao, Xu Huang, Ge Liu"
+        ]
+      },
+      {
+        "canonical_headline": "Rethinking Active Perception with Passive VLMs",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Kai Zhu, Kai Gu, Lorenzo Lupo"
+        ]
+      },
+      {
+        "canonical_headline": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Yifan Bao, Jun Hao Liew, Yihao Ang, Anthony K. H. Tung, Xu Liu, Taha Aksu, Hanshu Yan, Doyen Sahoo, Silvio Savarese, Junnan Li"
+        ]
+      },
+      {
+        "canonical_headline": "AMTFV: Agentic Mathematical Tool-Flow Verification for LLM Self-Correction",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Rui Zou, Mengqi Wei, Xin Zhao, Ji-Rong Wen"
+        ]
+      },
+      {
+        "canonical_headline": "CoEvo-Mem: Co-Evolving Retrieval Policy and Memory Bank for LLM Agents",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Zhishang Xiang, Yunbo Tang, Zhongqiao Liu, Junkai Chen, Zerui Chen, Qingguo Hu, Yuxuan Zhang, William Grant, Qinggang Zhang, Jinsong Su"
+        ]
+      },
+      {
+        "canonical_headline": "Spiking World-Action Models for Robotic Manipulation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Chengzhi Zhao, Hongbo Duan, Yueyang Weng, Xiaopeng Zhang, Yongjin Mu, Bin Qian, Yanjie Li"
+        ]
+      },
+      {
+        "canonical_headline": "AI math breakthroughs raise fears of cracking encryption",
+        "source": "Economic Times Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Kuwait Times"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic to open applied frontier AI lab in India in early 2027 - The Hans India",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 3,
+        "corroborating_publishers": [
+          "ETHRWorld.com",
+          "Dimsum Daily",
+          "Gaurav Bagur"
+        ]
+      },
+      {
+        "canonical_headline": "India, UK can lead global efforts to shape AI for good, strengthen semiconductor cooperation: UK AI Minister - Devdiscourse",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Lokmat Times"
+        ]
+      },
+      {
+        "canonical_headline": "UK AI Minister announces partnerships between four British AI developers and Indian tech firms - Lokmat Times",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Awaz The Voice"
+        ]
+      },
+      {
+        "canonical_headline": "India AI Fellowship 2026-27: UGC Extends Deadline; Check Eligibility and Benefits - Telegraph India",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Sakshi Education"
+        ]
+      },
+      {
+        "canonical_headline": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Traders Union",
+          "MLQ.ai"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
