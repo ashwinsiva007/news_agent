@@ -1,0 +1,274 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-05",
+  "generated_at_ist": "05 Dec 2026, 02:58 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 60,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "On India's AI law agenda:",
+      "raw_headline": "On India’s AI law agenda: Should foreign firms face additional obligations? - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEhhem1NTGZWa0h6Yy1CaEU2US1sMUZpTnk4UGR6UUFUeGZfZzlNZVl0M3dmS0ZDT2ZnNzhRTEJmeGlMQllram5CZ3QwcUNIVDRkZmMtUk1Da1p5cDRIMmNBdVAxSWJ5bjc2WWVWRDVhV2F1bUZpU2tYdGxkV2tLR09fVEFvcjdWRkJLYnNQZk5uaks2Y3hIVjE4R3JuUjJtNTZmTFVFa3AwZ2UxN1hTTXJFQ0V3X25tVEFOeUZHRDVHaEVibV9QRFhR0gHQAUFVX3lxTE5ycjhJWDB0Tl9zS3dfOUhCMHNSMjdDclI0ZzBrek5qUmJxTTk1XzRiX2FMa18zLUR5X2NCU1JpTEdNY2thZjZZV0R4d282OV9NLWR6dnlTdTZQYWRLSE1PM2NfSjJuUDVpX0VGSF9ickxfZDZGWTEtUGlfVlZUdWw5ZkNma2wtSHFsRE1XQlpMdU9DbTRzSEFSeU15LWF6LXhkTF9hYlNFeENtcWdsXzllY0x1Qzh1Q0hvU0Q4UzItYU55d1hQekVtN3JzNlA4TWQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Indian Express",
+      "published_utc": "2026-12-05T04:27:33+00:00",
+      "published_ist": "05 Dec 2026, 09:57 AM IST",
+      "published_timestamp": 1796444853.0,
+      "description": "On India’s AI law agenda: Should foreign firms face additional obligations? The Indian Express",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7698,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.865,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.865",
+      "rank": 1,
+      "explanation": "On India’s AI law agenda:.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Is AI-powered hacking Indian IT's",
+      "raw_headline": "Is AI-powered hacking Indian IT’s next Y2K moment? - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUkdGNl9zakEycm9XeC11LWFXbkZxWVgzN1VvM0pJSGwtNjctMFhoMFBRQzVweDhMZ2k5SEl3X1lhc0tGV0NvUElTaUFqRkFEeXV6N0NBRG9Eb013cFJoX2NFZVlpcDJXaENpX2RRbUpPQVBWNDF1dmN0SE1NVi0tOW9tM3lGV0ZjcC1XZ1FYQWZyV1E5X1pqTEdTbFF2NW0xa3gzMHdsZlFVRlJta2s0RlJmZm53VU5FMnFlbjRlVEViQQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Moneycontrol.com",
+      "published_utc": "2026-12-05T03:39:50+00:00",
+      "published_ist": "05 Dec 2026, 09:09 AM IST",
+      "published_timestamp": 1796441990.0,
+      "description": "Is AI-powered hacking Indian IT’s next Y2K moment? Moneycontrol.com",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7668,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.845,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.845",
+      "rank": 2,
+      "explanation": "Is AI-powered hacking Indian IT’s next Y2K moment?..",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Nvidia misses SEC deadline for",
+      "raw_headline": "Nvidia misses SEC deadline for quarterly report as it probes Jensen Huang's affairs - electronics.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQTBWSkFHcGZfYWhYemNfV3FfOURCbXM1U1RsclZrZGIwOVpjNXYxSWMwUmxRTFdPWmxWZHlESDJLaVU2SnhJYzlha0RtTlF0bmkxamV1UWx4Z2NVTGhDNnM3ZG0tanRFTF8wQnZaRHA5Ml9idU8tVDR0WlhMdnU4OFZOVzJEdThVcFdGbTA2Q3VHeFVrbFZ1aFNkS3NvWG00UWEtNVVENEtWUHZ6SnRvMUtOYm83eDJ3VG0xVFBKdkV4Q05fVlpJNDBWeXNsTUJzYTl5WlFyaXBOVjlEU2F5dzRUeTktMTY4bk1GcXRXSTIzSDhZMUJncNIB-AFBVV95cUxQQTBWSkFHcGZfYWhYemNfV3FfOURCbXM1U1RsclZrZGIwOVpjNXYxSWMwUmxRTFdPWmxWZHlESDJLaVU2SnhJYzlha0RtTlF0bmkxamV1UWx4Z2NVTGhDNnM3ZG0tanRFTF8wQnZaRHA5Ml9idU8tVDR0WlhMdnU4OFZOVzJEdThVcFdGbTA2Q3VHeFVrbFZ1aFNkS3NvWG00UWEtNVVENEtWUHZ6SnRvMUtOYm83eDJ3VG0xVFBKdkV4Q05fVlpJNDBWeXNsTUJzYTl5WlFyaXBOVjlEU2F5dzRUeTktMTY4bk1GcXRXSTIzSDhZMUJncA?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "electronics.economictimes.indiatimes.com",
+      "published_utc": "2026-12-05T02:26:43+00:00",
+      "published_ist": "05 Dec 2026, 07:56 AM IST",
+      "published_timestamp": 1796437603.0,
+      "description": "Nvidia misses SEC deadline for quarterly report as it probes Jensen Huang's affairs electronics.economictimes.indiatimes.com",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "The Hindu - Technology",
+          "publisher": "The Hindu - Technology",
+          "url": "https://www.thehindu.com/sci-tech/technology/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/article71779859.ece",
+          "headline": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 1,
+      "cluster_size": 2,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "scores": {
+        "composite": 0.7507,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.63,
+        "recency": 0.816,
+        "trend_momentum": 0.65,
+        "user_preference": 0.665,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.75 | India Rel: 0.63 (india) | Cred: 0.85 | Recency: 0.816",
+      "rank": 3,
+      "explanation": "Nvidia misses SEC deadline for.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "AI Infrastructure Creates New Manufacturing",
+      "raw_headline": "AI Infrastructure Creates New Manufacturing Opportunities Worldwide: India, USA and Singapore Lead the Growth - Business News This Week",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcnRyeFh2WUZHQWs3dmNXNVp5RUNhQU5yQUlReE5WRXlZTTZWbHN1bTVkRGxqLW9uVUlhXzNJQWRPSWpwelUwYVlhTkhCMThDbktaT2JjV2ZZQXZNb0ZNejFodTVPS1NlUnZjdGt1LTJPc3pEM01OOWV4ZGpRX0d2eEZoQmZJYm43ajNzNnRvSDViakVoN2ZTcFViQ29VOFIxUzhYQkZ3XzI5eWVlaW80c0ZGTGJjcVQ5SzcyQUxtT1JZcmZPSkdLRlFma3dwVTNrNmkzVV9aVzZRcWRJX2ZLUnVoRlVnZVk?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Business News This Week",
+      "published_utc": "2026-12-05T05:44:51+00:00",
+      "published_ist": "05 Dec 2026, 11:14 AM IST",
+      "published_timestamp": 1796449491.0,
+      "description": "AI Infrastructure Creates New Manufacturing Opportunities Worldwide: India, USA and Singapore Lead the Growth Business News This Week",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "scores": {
+        "composite": 0.738,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.63,
+        "recency": 0.898,
+        "trend_momentum": 0.4,
+        "user_preference": 0.665,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.74 | India Rel: 0.63 (india) | Cred: 0.85 | Recency: 0.898",
+      "rank": 4,
+      "explanation": "AI Infrastructure Creates New Manufacturing.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Disseqt AI Partners With CRED",
+      "raw_headline": "Disseqt AI Partners With CRED on AI Governance - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVXdWd3NmT2hNNGVIQXpTcEx6ZDRZbGNDdTA4ckVJUjc2TWNpbklyVVV0dDNFWTJGdXFoSERzbHdBS3hOaXhlaFZtTmdGaDBpcHFLTkE0VHQ4Y0l0eE4tQnNGU1g1WjlDRzdQajA0TEF1Z1hSUkQ3TW5ZeHFfQTRyOFNJT1hqdXc?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Wisevoter",
+      "published_utc": "2026-12-05T07:12:00+00:00",
+      "published_ist": "05 Dec 2026, 12:42 PM IST",
+      "published_timestamp": 1796454720.0,
+      "description": "Disseqt AI Partners With CRED on AI Governance Wisevoter",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7354,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.63,
+        "recency": 0.936,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.74 | India Rel: 0.63 (india) | Cred: 0.85 | Recency: 0.936",
+      "rank": 5,
+      "explanation": "Disseqt AI Partners With CRED on AI Governance.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 399,
+    "total_after_lookback": 87,
+    "canonical_events_count": 80,
+    "eligible_events_count": 80,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "Jensen Huang's testimony does not compute",
+        "source": "The Verge Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Russell Brandom"
+        ]
+      },
+      {
+        "canonical_headline": "Nvidia misses SEC deadline for quarterly report as it probes Jensen Huang's affairs - electronics.economictimes.indiatimes.com",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "AI to create 217 million jobs, displace 128 million workers by 2032: Report - The Avenue Mail",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "ETHRWorld.com"
+        ]
+      },
+      {
+        "canonical_headline": "India, Switzerland look at closer ties on AI infrastructure - IANS LIVE",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Wisevoter"
+        ]
+      },
+      {
+        "canonical_headline": "OpenAI Claims Breakthrough in Four Dimensional Mathematics - cwibc.co.id",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Demokratis.co.id"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
