@@ -1,0 +1,294 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-06",
+  "generated_at_ist": "06 Dec 2026, 02:39 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 56,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "We need to turn AI",
+      "raw_headline": "We need to turn AI from a job eliminator into a job creator: Narayana Murthy - IANS LIVE",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW5kZUo1RlMzOWo1ZFBDcGM5YzdqemJvaFd1TW1wZjJCcTVPWE1yVTNWY054RkNmVVhkS002SEk1T0NZREVPWWR0VUcxVjV6R0xVc29mdEZMYlhwZ2liRUQyc2dhTG5iU3loWDA3RXR0MVV5LUMwRVYxd2JUMy05ZWZPeENxazVfdUZaUmlOd2NQNm1aaXRGQUw2ZmVXbGRpR3VqTjJCS1RKcG5LZHFlRA?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "IANS LIVE",
+      "published_utc": "2026-12-06T03:49:00+00:00",
+      "published_ist": "06 Dec 2026, 09:19 AM IST",
+      "published_timestamp": 1796528940.0,
+      "description": "We need to turn AI from a job eliminator into a job creator: Narayana Murthy IANS LIVE",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX3dQUjI3Zk5mUHJfZlNUR3cyem9UWmozQlA1T2F3MGxfSTcxWWItTjVqZ2FfWjFDU0NQZmdURUJWSFBtX3ZNUmJ1WU4tLVh5aXpudW5jRU1QSTBuenpZR0lhZkd6TEZpbGNZWnhGRkNaTl9CcFhHLWJnQ3EyZndVYXNzdTFjeVk1X3hIaEVWSWtFUVhDV2hSSlVUaHlUQ2c4T0NwUG5IUXhFUUw3bTUzNnMwWnFNNlNrX0pzenM1eVRyTi12emZTbjQzM2diRE1LbWxsTWhsVW5Qdw?oc=5",
+          "headline": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator' - NDTV Profit",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeUxBMXZFNmdfSEREYXBYUVJJbTBmd3l6Z29jVXV0VjRLX0FydlJiYmRXTVphTGVEemFoVTRHd0FZclpvSU9oMmJWNFF4cU5zcXVBeXZvc05lc01HNzZCZmtLXzJvU1gzSzNjUnJUTzd3blBiZXFrNnR4cVJzeVFaQmFQNUQyRUh2emNRSnBWaVNFZw?oc=5",
+          "headline": "AI Jobs: Narayana Murthy Says India Must Turn AI Into a Job Creator - theopenpress.in",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8261,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.857,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.83 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.857",
+      "rank": 1,
+      "explanation": "We need to turn AI.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "OpenAI, Anthropic speed up shift",
+      "raw_headline": "OpenAI, Anthropic speed up shift to post-quantum cryptography by June 2027: Here’s why - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWFiSk9XaFlCWFZ6Q2hCOE1TOFlrMmM3U2VEc3dVall6SnZkSWF2T0JwTko4aEwtWFEzT1NnR1E3Y2EzMG1ubTJCTzJTcWwtZnNLZHBVLVVFOGZnWVZ0em5QMEMtUFJtZWJBbXl3ZkZfRnlVUl9kaFpVTld3WEJaSmVjY0k3SXZqdEx5bVhNMDNNRldqbjBMb1A1QlhScVF2UUxnQTNHMnhWclRUUG9MbG9nSmtqYzZYYXlQVzJXdWE1dnpzZzAzatIBzwFBVV95cUxQRFc1QmltSExKMDh3WWRibFhKaW92U2hycmZOMW1KOUpuQ0lJUFplel94dDBWb2lVOGY3WVM4QTlTZ1pZek5OY3JaYUtqMjNwYlZjUXo4YWtqd29nODctdDd6TTFOWmhfXzg4d3hNZEN6dVB2a0NLQlNpcDRlc3Q3bjVIWmtiaXFub2VFT0VjUVVFWTdqbC1KSFE1SWJ1NGxXZ3oxeklDbHBKRmdRZ2t1VmM3QmVMSlVmcjNFcWdqQTBuVW9jakN5T1dqZ1JfVzQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Indian Express",
+      "published_utc": "2026-12-06T05:10:58+00:00",
+      "published_ist": "06 Dec 2026, 10:40 AM IST",
+      "published_timestamp": 1796533858.0,
+      "description": "OpenAI, Anthropic speed up shift to post-quantum cryptography by June 2027: Here’s why The Indian Express",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7738,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.892,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.892",
+      "rank": 2,
+      "explanation": "OpenAI, Anthropic speed up shift.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Tokens, Talent and Sarvam AI's",
+      "raw_headline": "Tokens, Talent and Sarvam AI's Big Fight to Build a Frontier LLM in India - Outlook Business",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUNIRi1tYnBlZGFkX1k3TGNISXZLb3VYdDJabXU2QWgyWWlVVTRUdURfemZNeVpSOXJkdGxJQmhIa2ZISm0tV3hwX0I2QVdOZ2JJQVlpekdObVl3TUo5MzhDdnZUbVg4LXJYTnpfNFZTNEY0QTE4d2tPMkJEakRtbVNVRlYwU3JuRlpfV1hNNS12NDZoQXE5SzJ3Yk1hYWhlNWpjLVFSdGFGLW9ncmxzM3VR0gG_AUFVX3lxTE5IaExybXFfeFVoaGxVRDRwVjh6YTFmdnRzVXdGc0dLX1pwekhGQzlOcm42Y25pVEt3MnFGRlB3YlVWWW9sNThDQm1PTnFtYVNiSUdLMHotZUd2eVpSdUdBZUpiTkl5dVhocVltYmVfbkhEaHdKLWxXQm9ZaFFSWGxIa0NQWlFvbWg4TDl5SkR6OVBrMnBhelNTanNTUnk5TnBSeUNoSUY2c2ktUW96UVVZSmRCZ0l1UFcyczZuUjdF?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Outlook Business",
+      "published_utc": "2026-12-06T02:33:41+00:00",
+      "published_ist": "06 Dec 2026, 08:03 AM IST",
+      "published_timestamp": 1796524421.0,
+      "description": "Tokens, Talent and Sarvam AI's Big Fight to Build a Frontier LLM in India Outlook Business",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7641,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.827,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india",
+        "sarvam"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.81 (india, sarvam) | Cred: 0.85 | Recency: 0.827",
+      "rank": 3,
+      "explanation": "Tokens, Talent and Sarvam AI's.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Sarvam AI Proposes Universal Basic",
+      "raw_headline": "Sarvam AI Proposes Universal Basic Intelligence for Every Indian - Dainik Jagran MP CG",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd3RBeDZrZFZuSDVsVjVOZ19lZHFHRmFtdUtoUjM0cnZheFpHal9aSUtmTnBaSzNNYTZVMHljTWlVQllqczZ4bjZ0bGF0QTZVYktrM01BMjJxSmFIampGT01jVGRVNnY5YkVJWkVkcHhsSjNGamlMOTlXbkJYaXEySndzaWpwY0dBQ01yS0hQcFFwWEhTMTYyVnlpM0RLMmJfbEdLYzlGRW54Z2lMM0JTZVNUb3F6RjFMcGExZ1VlUnRpUQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Dainik Jagran MP CG",
+      "published_utc": "2026-12-05T09:27:46+00:00",
+      "published_ist": "05 Dec 2026, 02:57 PM IST",
+      "published_timestamp": 1796462866.0,
+      "description": "Sarvam AI Proposes Universal Basic Intelligence for Every Indian Dainik Jagran MP CG",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7608,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.505,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "sarvam",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.99 (india, sarvam, indian) | Cred: 0.85 | Recency: 0.505",
+      "rank": 4,
+      "explanation": "Sarvam AI Proposes Universal Basic.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Passing The Baton: Top Founder",
+      "raw_headline": "Passing The Baton: Top Founder And CEO Exits In 2026",
+      "url": "https://inc42.com/buzz/passing-the-baton-top-founder-and-ceo-exits-in-2026",
+      "source": "Inc42 Indian Startups & AI",
+      "publisher": "Gaurav Bagur",
+      "published_utc": "2026-12-06T02:30:06+00:00",
+      "published_ist": "06 Dec 2026, 08:00 AM IST",
+      "published_timestamp": 1796524206.0,
+      "description": "A host of high-profile departures reshaped India’s startup ecosystem this year. From Bengaluru to Gurugram, listed new-age tech companies, unicorns…",
+      "tier": "tier_3_coverage",
+      "category": "Indian Startups & AI",
+      "is_india_focused": true,
+      "raw_feed_url": "https://inc42.com/feed/",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Industry Coverage",
+      "credibility_score": 0.7,
+      "evidence_strength_score": 0.65,
+      "is_eligible": true,
+      "verification_rationale": "Reported by specialized industry media.",
+      "scores": {
+        "composite": 0.7413,
+        "credibility": 0.7,
+        "evidence_strength": 0.65,
+        "india_relevance": 0.99,
+        "recency": 0.825,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian",
+        "bengaluru"
+      ],
+      "ranking_rationale": "Composite: 0.74 | India Rel: 0.99 (india, indian, bengaluru) | Cred: 0.7 | Recency: 0.825",
+      "rank": 5,
+      "explanation": "A host of high-profile departures reshaped India’s startup.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 366,
+    "total_after_lookback": 70,
+    "canonical_events_count": 62,
+    "eligible_events_count": 62,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "OpenAI and Anthropic found 'weaknesses' in internet cryptography",
+        "source": "The Verge Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Demokratis.co.id"
+        ]
+      },
+      {
+        "canonical_headline": "British spy chief warns of AI peril and cyber disruption ahead",
+        "source": "Livemint AI & Technology",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "Author and journalist Shweta Taneja wins UNCA Global Prize for AI and Digital Innovation - Exchange4Media",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Passionate In Marketing"
+        ]
+      },
+      {
+        "canonical_headline": "We need to turn AI from a job eliminator into a job creator: Narayana Murthy - IANS LIVE",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "NDTV Profit",
+          "theopenpress.in"
+        ]
+      },
+      {
+        "canonical_headline": "AI boom in India to benefit power equipment, data centre and chip testing firms: Top expert - tennews.in",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Lokmat Times"
+        ]
+      },
+      {
+        "canonical_headline": "Semiconductor and AI Revolution - pib.gov.in",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "www.pib.gov.in"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
