@@ -1,0 +1,331 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-07",
+  "generated_at_ist": "07 Dec 2026, 03:41 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 53,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "Power equipment, data centres and",
+      "raw_headline": "Power equipment, data centres and semiconductor firms among India's top AI beneficiaries: Goldman Sachs - ET Telecom",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZkNTeUxmU3dSUm4xZEc0ai1ad0RNMmk3a1dRbXZBQ2gxS19xU2s3T3h6U3pZWVpvOFotanJ4LXh5LTgxa2ZxWVZxMW42MW9ZT3l3V1B5OGY4dXZyVWxrSXFEVkhSdmpDd3o0MkdwQzBVckZSV3owU01lQVZMZDU2bms2bXZPbFBNY2JIR1FxNHptQmJ6VEtDVVhkZXIxUDgwZ1M0OHNlcXl6akxJcm5wOUE0UTNZbEFLNUtjVnpoMWo3bXpJTHJQcjNMTDVOY0VlWF82czItNUZFZGRiZllUMXlGYzdwaDk3b2lwOHA0THZlU0d1OWQ3NVZnSk3SAYICQVVfeXFMTk4wa1ZZZkgwMkZNS1JFRGFHLUluZTlhcnZRS3pvNzlCLWpvNGEydXoyTm5mdk9BODB0bzF3T3p5dGg3dy1nZkZ0NnUyTHlKZHdaX3M0bG5JYUtuUmlwYmh5UVp3OFFLcEVXdURLd1o4M3ljUnc5MkR3Vkp0dTYyQ1RwdmIteTU0QzV1ZUhQVW4wMTNXSjZlOXpHWWVrTjJmMzBackc5R0p4Yk1wazZzb1N1aUFBenZDa3hLOW5nVEk3RUE5cEFuY3lIYjI5UTFid1RhbXo4VzVYdDBPMzV3REsxbEFXV0EtN0E4WGpMbVpBbU0tbzNmU3lseUhsclB0TEVR?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "ET Telecom",
+      "published_utc": "2026-12-07T02:34:36+00:00",
+      "published_ist": "07 Dec 2026, 08:04 AM IST",
+      "published_timestamp": 1796610876.0,
+      "description": "Power equipment, data centres and semiconductor firms among India's top AI beneficiaries: Goldman Sachs ET Telecom",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "Communications Today",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMWk3OVlrb1YxTktrNkItbENOaTdYVXhCemtfSFhOTHN1SVdVLVh0WTFUcmRXQ2dMRUFUU2JUMWZUX3hZZnpIeXdIQ1pZcVFEUGFmZ094aGlTWDVRcW5qeFBhMWhsd2s2cnZyd3p0S2sydkRldlQtY0xzZTFjQ2xDQ1hjT2c2SkQwaW0yN2hCNDdxQ2RPQTdVVTdOU25wekQwazJMUkJNLWcxdw?oc=5",
+          "headline": "DCs and chip testing firms among top AI beneficiaries, Goldman Sachs - Communications Today",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "tele.net",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeXNRV0VDYXdVd0tMYjQ0dUdabHhQdDdrX2tOdHl3aFFCU0ZWMTd3Mlhhcl9tRWV0VlJLNkt5QUlOSkJvQUhVN1J5LWdpYU9nZk9ORzN2Y01TQzVGR296dWRoUjdSdmF5NnRJbWVqajhqZFJsNEdRS3BLTkdlZXdWV3g2aHowemhQU1pIRmtBMXZWdTNVUVJrY2l4UzRwNzNKWFBtMFNZeDRPTFBxU2xPdjVmU1FINEE4a3JTZ0dfTmFrTDFnZE4zNWpFV2U5QTVVRERqUlNPVjNKbnhyOTJlRW5lMHlxeG8?oc=5",
+          "headline": "Power equipment, data centre and chip testing firms best placed to gain from India's AI boom, says Goldman Sachs - tele.net",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "Electronics For You BUSINESS",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV3RwWWF3UFNxbHRzMExhNmNSNjhHR2RwUTNic2xqRFRRWUR4ajJOV0xhN2Y4VDY1aDZTZk9OUUpGMG85VXY1ZEdsYVdVOF9Qd0RKQmthU0MzeXNkTUpMdXo0MkdQUVpaa3BYNENfTlY2YV9rbXVqSUdFVm1fM2NxZW9GUnJGYWt2dF9VQlFoM0JUYkRkc1V4U0tSaEJWLWJFSndLbUlkSjB2d0hfZDJLR1A0dzJXLTRvSFdiWjMwZV9WMVRRQ19Z?oc=5",
+          "headline": "Semiconductor Firms Among the Top Beneficiaries of India's AI Boom: Goldman Sachs - Electronics For You BUSINESS",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 3,
+      "cluster_size": 4,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 4 independent news organizations.",
+      "scores": {
+        "composite": 0.8328,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.802,
+        "trend_momentum": 1.0,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.83 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.802",
+      "rank": 1,
+      "explanation": "Power equipment, data centres and.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Shivnath Thukral to join Google",
+      "raw_headline": "Shivnath Thukral to join Google as VP, Government Affairs and Public Policy for India - Storyboard18",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHNuNlNnV1R3VWg5cTVONllhS1dPQzVIX3Fsc0tJLWZhWmlUWGxQbS1ybDdzODA1SGlMZVNFZlRhU3dRU2N2N1ptaG5PZk92bkJ6MWF2RkFKeVoyN1ZUME02N0FSSFBJVVVGVFlHTy1JVkVzT1ByN1BiRldvR3ZxNno5c28yRGdDOGRFUE1WTWJsNFQzSnNEZl9aR3BnUFBfTlJQNEJMazNTY0VSM25ra2YxbEdFdm94N1pnOGtFdjctc03SAcgBQVVfeXFMTlBWM0wteEdUWmxJakFFUXJmaEQtWG1ITE83V2hHNUxCd2hhek91MEh0MHZ2Q1NfT051M3dhS3ZWQ0xRdzZZdXZnUWtYdHJlTjRyTEI0YVRUS2xiZ0IySmVubDFleDdRcWZkZ2FKNEVUZTREUUlRNUhhUlRROTBmY1ZraU42RGZkR0RSVmtTZUVBakNGZ1BNYzNWdUlSSTgxOHhOUndjZ3J2S3JlRzl3MVc3S3laRlZjczVRZ3AxUDYwTFV1TVlfVVk?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Storyboard18",
+      "published_utc": "2026-12-07T06:29:23+00:00",
+      "published_ist": "07 Dec 2026, 11:59 AM IST",
+      "published_timestamp": 1796624963.0,
+      "description": "Shivnath Thukral to join Google as VP, Government Affairs and Public Policy for India Storyboard18",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3RlNi1ZSkdxYkx3eEJRTWRWWkdrUzBzZWNscklqWG9LTTEzM0pCaVRiUDlBV09HSGZiRWh1cEY1U2VEQVB4QUsxRFZMelZnTnA1clNRbHJXTUFockRhRWZXdjhGNVpwSzZpWXMtakFTdGJ3WHBxVGZheHJCdkUwdlZoc3FXejlUc1NFLTNtSVpUSnQ3aWFtbVlaYVFpNW85YWfSAacBQVVfeXFMTV9jUExEYUNLZks0ZDVwT1gxcWUzR21BbGNFTk1weDY3MGttYms0U215MExhLXZCTERZZ3BpOVc5SDNpS2VVRThtdjNfZTVJVmlxa0d2Z0VHamRvbUFYNjg3NkhsS0pLaHNGWWRhS0VIdzJzZTRNRjRyV2RMOTFkRnVDV3NiZEVtdmpvOUxQc0lka1FNTDJBMXZ6LUxyN1ZaN190eHFNeTA?oc=5",
+          "headline": "Google hires PhonePe's Shivnath Thukral to lead government affairs and public policy in India - Firstpost",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Analytics India Magazine",
+          "publisher": "Mark Philip Jayan",
+          "url": "https://analyticsindiamag.com/ai-news/shivnath-thukral-to-join-google-as-vp-of-government-affairs-and-public-policy-for-india",
+          "headline": "Shivnath Thukral to Join Google as VP of Government Affairs and Public Policy for India",
+          "tier": "tier_3_coverage"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8322,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.898,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.83 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.898",
+      "rank": 2,
+      "explanation": "Shivnath Thukral to join Google.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "OYO parent Prism bets on",
+      "raw_headline": "OYO parent Prism bets on AI and Indian talent to tackle hospitality hiring gaps in the West - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOakcxSWpSa0hfTXVpY0ZCSlJBdzRCX2JYTVdxZFUtd19iWmJuejZtbnlmUFYxNjVlZFRFNEVOTDVQNUZoeV80dkp4Mzg1NGJFUFFTVk5YNG1wTmlyXzBiSElNcVpLSzdCU3FEbV9tNmUyVEZTVmlTamVQSjY0STBOQjl6VzJpUklISm5VSFAzTG9Qb1FwOXRvVWw3Yi1oaEpZbi1JRDV1ZnVmNUdTWDlmN0gzUDVVRjhXWGw2YWdabGpuRlYzWGotdDlIaXRwMVdpWERHUkl4YjFwSW9ad2JIWWZ30gHnAUFVX3lxTE9ZNGo1NEo5VVEwNlJIdUE2SHltbnRIUjJYMnc0MDJDdW5rcGlkWlN0VEVxd2ZlalRFUVZlM2lpUXVfZ0xoT3ZCUGpjVHBHd3V4VDRzTUREeXBnTG9nQjk0M1BIbXhCZUhCZ2cwY1hjYktFR2ptZF9IM1FJY3dZb0w0elZmWU5lcjM1TmNDRVFXdXgwd2pRN1VlR3M0TkxVdDdsMGQyRjd5THpmeEthU1haTlMyYTZxOUFpUUdLMFVRblJ4ZFF0amVTNHlMNWJrV2l3YndNelZRdzZTejI5dEJPTG5yT2tZbw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Moneycontrol.com",
+      "published_utc": "2026-12-07T09:18:10+00:00",
+      "published_ist": "07 Dec 2026, 02:48 PM IST",
+      "published_timestamp": 1796635090.0,
+      "description": "OYO parent Prism bets on AI and Indian talent to tackle hospitality hiring gaps in the West Moneycontrol.com",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7861,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.974,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.974",
+      "rank": 3,
+      "explanation": "OYO parent Prism bets on.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Indian enterprises strong in AI",
+      "raw_headline": "Indian enterprises strong in AI architecture but lag in scaling business impact: Report",
+      "url": "https://www.livemint.com/technology/indian-enterprises-strong-in-ai-architecture-but-lag-in-scaling-business-impact-report-11796631963657.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-07T08:26:03+00:00",
+      "published_ist": "07 Dec 2026, 01:56 PM IST",
+      "published_timestamp": 1796631963.0,
+      "description": "Indian enterprises have strong technological and organisational foundations for adopting agentic artificial intelligence (AI), however, they continue to face challenges in translating AI investments into measurable business outcomes, according to a joint study by Deloitte and Google Cloud.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Livemint AI & Technology).",
+      "scores": {
+        "composite": 0.7825,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.95,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.7
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.95",
+      "rank": 4,
+      "explanation": "Indian enterprises have strong technological and.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "India doesn't need to borrow",
+      "raw_headline": "India doesn't need to borrow AI solutions: Raul Aju's big pitch for UPI-like AI revolution - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLTRTdUxyNU5rclBMbzFmRi1zdVFIeHFjeUZodWFXdk1iNURJS1p3ZEw4SlFFelNCeE44WTNacG1ZbWl1dURoNzdsQ1VscTk2T3lYUVJxT2Z5bkQ3Vjgzel9OODZLX2s4XzI0b0Y5aHY0aU9CTHJ4M3ZKOUNucTBuMnZ0VUVPYjhFSVI5a2tjZGpKeEdabS0ybTlYb19tY2tncXViT2lIamtCY0JpTmFlbVVJNVNxb0pYcjJ5djlwZlk3OEZwYnFaQW1GNVNWazA1MTQtZ1g0ak5Gb1VnVHNCTEZkRE1sNlF6N0I1aERkRdIB9AFBVV95cUxPREhhdUllNzRSY0sxMDB6UUNUQ1I3UFNLSkdxbWQxN2lHT1R3bnB1V3Z6RFliM2JvZ2Z1SGw2VlFoUFh6blRqTUdKM3U5SHJVVHJGZTY0dkpxYTJzYVdVSDBaSTktVG9GWmhJRkJCZVdEcHVIbk1XTGVZU3o2eTR6bFlxWWh0YmlTaENoYm9PWnZERXF5RTNOSjBHOXlUTnNEZU1pbko3ZkZxdVRPUmhDZFNYQzJ6ajFQQVk0Z0hJTnlHX2lKLU00V1hYanVDRnJMZGVrdEphVDFFTGppVVd0b2VVbHhzaUxmVFJpT0Uzc2FlM3ZG?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "India Today",
+      "published_utc": "2026-12-07T07:57:05+00:00",
+      "published_ist": "07 Dec 2026, 01:27 PM IST",
+      "published_timestamp": 1796630225.0,
+      "description": "India doesn't need to borrow AI solutions: Raul Aju's big pitch for UPI-like AI revolution India Today",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7806,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.937,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "upi",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (upi, india) | Cred: 0.85 | Recency: 0.937",
+      "rank": 5,
+      "explanation": "India doesn't need to borrow.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 859,
+    "total_after_lookback": 595,
+    "canonical_events_count": 511,
+    "eligible_events_count": 511,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Walaa Amer, Fadi Kurdahi"
+        ]
+      },
+      {
+        "canonical_headline": "Agent One Technical Report",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Linjuan Wu, Yiwen Qiu, Ye Guo, Xinze Lyu, Dingming Li, Zhongyi Sang, Hui Yao, Xing Yue, Zhe Xue, Fei Zhao, Mu Chuan, Yao Hu, Xiaobo Wang, Weiming Lu, Jun Xiao, Yongliang Shen"
+        ]
+      },
+      {
+        "canonical_headline": "Rethinking Text-First Pretraining for Audio Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Mar\\'{\\i}a Pe\\~nasco, Fernando Jim\\'enez"
+        ]
+      },
+      {
+        "canonical_headline": "NSA Weighs Unprecedented Restrictions on AI-Powered Advanced Mathematics and Cryptography Research - Howl.Link",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "HCLTech Plans $500 Mn Fund For AI, Deeptech Startups: Report",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Mukundan Sivaraj"
+        ]
+      },
+      {
+        "canonical_headline": "Shivnath Thukral to join Google as VP, Government Affairs and Public Policy for India - Storyboard18",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Firstpost",
+          "Mark Philip Jayan"
+        ]
+      },
+      {
+        "canonical_headline": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anjali Jain"
+        ]
+      },
+      {
+        "canonical_headline": "Power equipment, data centres and semiconductor firms among India's top AI beneficiaries: Goldman Sachs - ET Telecom",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 3,
+        "corroborating_publishers": [
+          "Communications Today",
+          "tele.net",
+          "Electronics For You BUSINESS"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
