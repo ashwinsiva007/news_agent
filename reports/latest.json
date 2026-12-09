@@ -2,64 +2,72 @@
   "status": "success",
   "project_name": "AI Morning Research Agent",
   "schedule_time": "07:00 AM IST",
-  "report_date": "2026-12-08",
-  "generated_at_ist": "08 Dec 2026, 05:33 PM IST",
+  "report_date": "2026-12-09",
+  "generated_at_ist": "09 Dec 2026, 06:40 PM IST",
   "story_count": 5,
-  "briefing_word_count": 50,
+  "briefing_word_count": 52,
   "word_limit_status": "Passed",
   "lookback_period_hours": 24,
   "stories": [
     {
-      "headline": "From India to US academic",
-      "raw_headline": "From India to US academic leadership: Meet Beena Sukumaran, the Indian-origin Miami University dean recog - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOUlk5TWZnckItUkZES2VWWnlybGxUM1ZmZmpMaVE5UjRGUnVfQ2ZlZVMxVmIzOWFqUW1FU2RGVkFtMTdCZ2hJLWE4dW8zb0RqMDBlRU5mcDhNRThCekw4cWJfTEE3UDNMeGl3ZXE2Rk0wY3VCY0p0dS1YclBjUnFSeDFfNk9OUVl5X09KR2lCM25iV0pRQnBxdnNpUU9faURpdUR6bnhNWEVFRTNmdm9LWlJ4VmI4bjVHU1JmTkdsNFpSenp5cVZic0NuY1dhRHZ3bkl0elJLVTE2WkIzSjdWNGZ5LWNKMHFJT01HVElQR3hGblBPbWFZamlsUmVzallPSC1sRVM5c1Z1Y2tqNHpTdjNrdEhyNUxycHlGT0FLcGN0b1liTk5FMFdPeTNsMzR6MjNzNHU5TWxxMEZCNHhwcGxZZmV0aWl1RnF4ZVVpUnRDak1ndDNfWW80MG9XZEw5TmFCMjFLTFhNZmZPSUM1ZDB2ZXc0a1FDeTBlZWZmR3B6WGlBamlLUGtzUEltU1dQclFRaXc0ajd4NDNpTUHSAaMDQVVfeXFMTnd4WmZqQVEtam1DeGRrenhxSkNwNmNMRzdib0VSZi1IWW4xdzNCOFRkaXV6bFBBQ29KY0k0d2RhLWktcVQ4S2hXVmE4OHlmMEF0aDc0SjQ2TUVuVm5MR1BMWndBYjhpUGZvQ3hjcUNPSDJuWW5PSWZTQnRoOEtENi0zNXMxRnBPRXZBclVmaGF4czNsNjhIYnZJOHEwWThhd21QS0lINjhkY0tILXJmYlZHMVNsbU9MbHJZbVNQYjNiVHJWaFNzTi0wWDZnV2lNQzA3aWg4OERfT3pCWWctbVhOT0duZXRkdDc4UkdBenVoTnBGQkRzTVVMMlVGRHE4RTQxRkZEVUJpUUk1bzd2cF9MR3loZ2dZR3cycGV4aWJ1UTJnYnZRUDlGZURFNnJNbEVVX1RpQnZKNUpzREw1UDF2ODkzWjZ4ZUU5NHRkRllHWjZ3ajlueExmcmFUejF1U0ZyZnBfak82c1ljbi16N01IMHRRLTJQeGJqYXJWR01LQklJUkM1b0YzZ1N6dXFUWHJuYXZRc0dzNGREY3lmdUZweGs?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "The Times of India",
-      "published_utc": "2026-12-08T11:07:00+00:00",
-      "published_ist": "08 Dec 2026, 04:37 PM IST",
-      "published_timestamp": 1796728020.0,
-      "description": "From India to US academic leadership: Meet Beena Sukumaran, the Indian-origin Miami University dean recog The Times of India",
+      "headline": "Indian central bank panel proposes",
+      "raw_headline": "Indian central bank panel proposes framework to prepare financial sector for quantum threats",
+      "url": "https://www.livemint.com/technology/indian-central-bank-panel-proposes-framework-to-prepare-financial-sector-for-quantum-threats-11796804653634.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-09T08:24:13+00:00",
+      "published_ist": "09 Dec 2026, 01:54 PM IST",
+      "published_timestamp": 1796804653.0,
+      "description": "INDIA-RBI-QUANTUM-FINANCE:Indian central bank panel proposes framework to prepare financial sector for quantum threats",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "India Tech & Economy",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [
+        {
+          "source": "Analytics India Magazine",
+          "publisher": "Sanjana Gupta",
+          "url": "https://analyticsindiamag.com/ai-news/rbi-proposes-setu-framework-to-prepare-financial-sector-for-quantum-era",
+          "headline": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
+          "tier": "tier_3_coverage"
+        }
+      ],
+      "corroboration_count": 1,
+      "cluster_size": 2,
       "verification_status": "Reputable Reporting",
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Livemint AI & Technology).",
       "scores": {
-        "composite": 0.7857,
+        "composite": 0.7957,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.971,
-        "trend_momentum": 0.4,
+        "recency": 0.871,
+        "trend_momentum": 0.65,
         "user_preference": 0.5,
-        "technical_significance": 0.4
+        "technical_significance": 0.55
       },
       "matched_india_keywords": [
         "india",
         "indian"
       ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.971",
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.871",
       "rank": 1,
-      "explanation": "From India to US academic.",
+      "explanation": "INDIA-RBI-QUANTUM-FINANCE:Indian central bank panel proposes framework.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "EXENI Highlights Enterprise AI and",
-      "raw_headline": "EXENI Highlights Enterprise AI and Human-AI Collaboration at Bharat AI Innovation 2026 - The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNzdYQzlmc0NHV0p1aE1hdllINV9DOWZENGQzUGpnc3hEbml1YjUyY1YxSE1hTzk5LWVYd0VtZTRvTTNORFlqY3M1dy1rNkZ3QU44bXZ3WXE3cTRWSWxYVVl2aXZrdG80OFlEWDdEUUFBZnc2MEZsbDhMUDlZQThfck15WEMtOGNGUGF2ci1qWjFnNzIzV3BJRnk4S2Z0QUxNclRNMzU4SFFHUENmbVlfVTViOUluc19XU3dod3NYVjM0eVFFUzQ4R0g4RzNhZ3YtcUktQ2d0ZGNfNk5GNXg1WlZqYlNWRGpLTXfSAeoBQVVfeXFMTTc3WEM5ZnNDR1dKdWhNYXZZSDVfQzlmRDRkM1BqZ3N4RG5pdWI1MmNWMUhNYU85OS1lWHdFbWU0b00zTkRZamNzNXctazZGd0FOOG12d1lxN3E0VklsWFVZdml2a3RvNDhZRFg3RFFBQWZ3NjBGbGw4TFA5WUE4X3JNeVhDLThjRlBhdnItaloxZzcyM1dwSUZ5OEtmdEFMTXJUTTM1OEhRR1BDZm1ZX1U1YjlJbnNfV1N3aHdzWFYzNHlRRVM0OEdIOEczYWd2LXFJLUNndGRjXzZORjV4NVpWamJTVkRqS013?oc=5",
+      "headline": "IIT Roorkee Opens Admissions for",
+      "raw_headline": "IIT Roorkee Opens Admissions for 12th Batch of Post Graduate Certificate in Data Science, Machine Learning and Generative AI - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEFUbEdOWDNRODVrZ1F3SVJFcEpnWTVZZGNRRVlOUlVEeFJpQTA0eUpHcXVSZ25hRDBJd2llVlFUbUs3TWhpTnlYVnVqVU1Fd09NM2xvSDZXVC01ZFVtLWh6ZHpNZGI1bm5qbUtKR2NTbDE4dE9UWEw2YTBoa0Z0dDJFM2ZOSHRmeW9aVmpacXNnNHJlSjhhemRYQnVuZ2V6VEtOX1p0bVlTQk12RExhd194UTZRWFhZdHYwaTNGcVo2LXZVdWNXMGRNVG1kSERGY29maE5pSGdtcDNqVXFac1luczY4X3NDb3lzUWFEZzZYSTIxSGRGYWo1Rzd2VjlNQUtVSdIBjAJBVV95cUxORlU4Vlp6c292d2dGQkVXZkhKZG02bnhLcGF0b1A5M1hicG1keFlpaXhvVWVrenVVTkVxTDZQNTFtWW45eUE4Z01WVDFDU1hiQTcxS2R2c0VUTlZ4M3ZqaGhuTDJrdkh2N2ZReWxCbTBzbXVVeWEtWWF6TjZac0FGSXhRX0VDZ0Nrd3FWTnVjZGh5SHVQeFhIT1M3b0dSRElIeUNvMlktMkU2Z2hiLTNpOGRHeEtxNU5mRFRoMjFzZWVOaVJ6QVBuMW9Eei03UmRzMGZlU1FRX2UyelFmQ0U0SkNfVnh4VW9DNkZ6a21EdlFzY0tnRlJuMWdNWUNhS3plQUFwNU4ycnZkQW9j?oc=5",
       "source": "Google News: India Artificial Intelligence",
-      "publisher": "The Tribune",
-      "published_utc": "2026-12-08T10:17:35+00:00",
-      "published_ist": "08 Dec 2026, 03:47 PM IST",
-      "published_timestamp": 1796725055.0,
-      "description": "EXENI Highlights Enterprise AI and Human-AI Collaboration at Bharat AI Innovation 2026 The Tribune",
+      "publisher": "ANI News",
+      "published_utc": "2026-12-09T13:07:30+00:00",
+      "published_ist": "09 Dec 2026, 06:37 PM IST",
+      "published_timestamp": 1796821650.0,
+      "description": "IIT Roorkee Opens Admissions for 12th Batch of Post Graduate Certificate in Data Science, Machine Learning and Generative AI ANI News",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -73,34 +81,34 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7822,
+        "composite": 0.7897,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.948,
+        "recency": 0.998,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
       },
       "matched_india_keywords": [
-        "bharat",
+        "iit",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (bharat, india) | Cred: 0.85 | Recency: 0.948",
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (iit, india) | Cred: 0.85 | Recency: 0.998",
       "rank": 2,
-      "explanation": "EXENI Highlights Enterprise AI and.",
+      "explanation": "IIT Roorkee Opens Admissions for.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Paid AI internship: MeitY offers",
-      "raw_headline": "Paid AI internship: MeitY offers Rs 20,000 stipend, apply by December 15 - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeThWbzVhaF9sTXVETzhxMklseTJQQTJzUXBXbWluSk1hNWR6WmxuWWU2c0EyMy0tSGhaeHdfeHAwbDY2ajJGUy1pU1gxajFsWTlpeDdDUFdfY3JZMk42c1lLTzU3TWFweXpSTDJIalVCbDFNZ3VVaXlSWDBuVW96ZzZjeEw0bXotRGtnVC0wb1ZtcGdnYW9FWnRuSnM1RG9iZjRNaHFrVnc4djl4Q1VfZmcyRHhQblJYM1plbnpZNWI5ZThDWkRfMHE0cmFZWTdMODNXdmlseHhETVVQUU4yUkM5eTFpRFBKZVHSAeoBQVVfeXFMT3k4Vm81YWhfbE11RE84cTJJbHkyUEEyc1FwV21pbkpNYTVkelpsblllNnNBMjMtLUhoWnh3X3hwMGw2NmoyRlMtaVNYMWoxbFk5aXg3Q1BXX2NyWTJONnNZS081N01hcHl6UkwySGpVQmwxTWd1VWl5UlgwblVvemc2Y3hMNG16LURrZ1QtMG9WbXBnZ2FvRVp0bkpzNURvYmY0TWhxa1Z3OHY5eENVX2ZnMkR4UG5SWDNaZW56WTViOWU4Q1pEXzBxNHJhWVk3TDgzV3ZpbHh4RE1VUFFOMlJDOXkxaURQSmVR?oc=5",
+      "headline": "Indian Navy Focused On Fast",
+      "raw_headline": "Indian Navy Focused On Fast Adoption Of Emerging Technologies: Navy Chief - Ommcom News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEc2UVh3ZVg3U292Nlpmc1lpNWVYeDdGMVRqMmFVYUFkVkdvQmRiNUE3RDItSzlqMzhnNGlaOWx0dWRHNEZLYllWX29leU5NT3NNUjlhRWtTUmRGNlA0MDgtWG11eWxsSXE2Q3A3T1pmSkk1SVB3aVIwSmVYUkc1TlRTMGQzcGktdlNGbld3d0pSSnlRMm5DcFJnVkFpb05SaUZJeko5bjktNUk?oc=5",
       "source": "Google News: India Artificial Intelligence",
-      "publisher": "India Today",
-      "published_utc": "2026-12-08T10:14:17+00:00",
-      "published_ist": "08 Dec 2026, 03:44 PM IST",
-      "published_timestamp": 1796724857.0,
-      "description": "Paid AI internship: MeitY offers Rs 20,000 stipend, apply by December 15 India Today",
+      "publisher": "Ommcom News",
+      "published_utc": "2026-12-09T11:51:47+00:00",
+      "published_ist": "09 Dec 2026, 05:21 PM IST",
+      "published_timestamp": 1796817107.0,
+      "description": "Indian Navy Focused On Fast Adoption Of Emerging Technologies: Navy Chief Ommcom News",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -114,52 +122,11 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7821,
+        "composite": 0.7845,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.947,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "india",
-        "meity"
-      ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, meity) | Cred: 0.85 | Recency: 0.947",
-      "rank": 3,
-      "explanation": "Paid AI internship: MeitY offers.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "From Microsoft To Accenture: 15",
-      "raw_headline": "From Microsoft To Accenture: 15 Indian-Origin Leaders At The Helm Of US Tech Giants - News Mobile",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN0lXeldPdHI2cHZMVXpTbmRsZVZYYXJEeGhRNDM4RWhQUkZVRGI3RHc0a0NUOW9Vd3B5a2swNXVhNXhIRDdrd3pIT2I1eFBrRnEwOXJSMjNxLXQ3a3hRZ1UxMVFxTU1iU0E3X3YyWi1VcU4wTjNOd2E4R2JpOS14V1E2QlNHMWRZXy1PV0dWbWEzU292eVg1V0c0aURza3V3UE5kYlo0VlZDUml4dkJGSHA5QzBYUkh5eXNYQ1NpYWV1SVlfY3Rxd0syeXJsNFNjSFE?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "News Mobile",
-      "published_utc": "2026-12-08T09:36:04+00:00",
-      "published_ist": "08 Dec 2026, 03:06 PM IST",
-      "published_timestamp": 1796722564.0,
-      "description": "From Microsoft To Accenture: 15 Indian-Origin Leaders At The Helm Of US Tech Giants News Mobile",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.7795,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.93,
+        "recency": 0.963,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
@@ -168,25 +135,25 @@
         "india",
         "indian"
       ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.93",
-      "rank": 4,
-      "explanation": "From Microsoft To Accenture: 15.",
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.963",
+      "rank": 3,
+      "explanation": "Indian Navy Focused On Fast.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Why Education App Development in",
-      "raw_headline": "Why Education App Development in India Must Prioritize Learning Outcomes Over Screen Time in 2027 - Nasscom",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa0pJOURiVzlOcnVOQlJpMFhENkI3TVBKSm40ZE84bWdBQzFxWE9UY1JVSkd3aDNQejVBd09mRnZ2RTMzYXNXb1V3TzlTT3hxd2tqZUNoclFVNzlUcmRlQWpoTVBYX0V3UTRLTzl4dVIxZkRScUo5d0R6OFNGeHJpYlpyNDVjLUgwWmlLVG9DRGhZUTh1RnBCS3FhYXRVSHk5SHJkeFYxeDV0cUtOMnZEaEZMbHVGYmxRNC1LSU1CQnJwSU1MR0E?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Nasscom",
-      "published_utc": "2026-12-08T09:32:01+00:00",
-      "published_ist": "08 Dec 2026, 03:02 PM IST",
-      "published_timestamp": 1796722321.0,
-      "description": "Why Education App Development in India Must Prioritize Learning Outcomes Over Screen Time in 2027 Nasscom",
+      "headline": "India Moves Closer To Chip",
+      "raw_headline": "India Moves Closer To Chip Powerhouse Status As Vaishnaw Holds Key US Talks - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXlkQjBNYy1sX1VNdV9LZTdIV0QtTEFXeDg2bWFQMzNNVHpjYUtCQ1paNUp4SnhkQXA3Zjl1c2Q2X3ZqbUJ3UFRaTldxeVZhNE80UXVFVDNSeUdZWmtWS3lZZ0hGb0YxS2c1WE5ON0lXcGppcG5YeW8wbzU4WlB4cnFHd0M4dU1RckwyTEhYSEhHaWZDc3FWU3J3?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Indian Masterminds",
+      "published_utc": "2026-12-09T09:01:01+00:00",
+      "published_ist": "09 Dec 2026, 02:31 PM IST",
+      "published_timestamp": 1796806861.0,
+      "description": "India Moves Closer To Chip Powerhouse Status As Vaishnaw Holds Key US Talks Indian Masterminds",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "Semiconductors & Hardware",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [],
       "corroboration_count": 0,
       "cluster_size": 1,
@@ -194,48 +161,113 @@
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
       "scores": {
-        "composite": 0.7792,
+        "composite": 0.7813,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.928,
+        "recency": 0.887,
         "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
+        "user_preference": 0.665,
+        "technical_significance": 0.55
       },
       "matched_india_keywords": [
-        "nasscom",
-        "india"
+        "india",
+        "indian"
       ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (nasscom, india) | Cred: 0.85 | Recency: 0.928",
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.887",
+      "rank": 4,
+      "explanation": "India Moves Closer To Chip.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Aether to Acutaas: Semiconductor boom",
+      "raw_headline": "Aether to Acutaas: Semiconductor boom opens $50 bn market for 18 Indian chemical companies - Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmtneURHenNtM1BEQTNXdXphZnFOY0pIY2xZODRmUG5BNERvWEthUkg1a3Q4WExsR3I5Q1BSTmlEenltaXR1Qzl1TXhYQlllb3BRWk4ycllzYXBYQTdvVWRNeXNUSkZaQndPM0JDUjk5TnlPUWRiYU4tY3UtNkFNVDF5c0FSSU5mckEtNTdZZ1RPX2ZCUFowWGpMYk5XaTlKM1FCZFlVN3AwczN1YWV2bnpZZF9LSUtDZzlmV3hMVFpvZDdqZm5zSjFTeFF4Rzk5NzQ0?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Financial Express",
+      "published_utc": "2026-12-09T08:56:25+00:00",
+      "published_ist": "09 Dec 2026, 02:26 PM IST",
+      "published_timestamp": 1796806585.0,
+      "description": "Aether to Acutaas: Semiconductor boom opens $50 bn market for 18 Indian chemical companies Financial Express",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "scores": {
+        "composite": 0.781,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.885,
+        "trend_momentum": 0.4,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.885",
       "rank": 5,
-      "explanation": "Why Education App Development in.",
+      "explanation": "Aether to Acutaas: Semiconductor boom.",
       "summary_method": "Rule-based Extractive"
     }
   ],
   "research_metadata": {
-    "total_raw_fetched": 1668,
-    "total_after_lookback": 1427,
-    "canonical_events_count": 1238,
-    "eligible_events_count": 1238,
+    "total_raw_fetched": 1061,
+    "total_after_lookback": 814,
+    "canonical_events_count": 696,
+    "eligible_events_count": 696,
     "rejected_events_count": 0,
     "duplicate_groups": [
       {
-        "canonical_headline": "ET-IEU: Entropy-Tempered Intrinsic Expert Uncertainty for Routing in Mixture-of-Experts Language Models",
+        "canonical_headline": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Muhan Xiao, Shijian Li"
+          "Zhaoyang Zhu, Sicong Li, Zihan Liao, Luyao Ma, Zhihua Zhang, Lei Liu, Yue Shen, Jian Wang, Jinjie Gu"
         ]
       },
       {
-        "canonical_headline": "HiSAR: Hierarchical Patient State-Action Representations for Efficient EHR World Modeling",
+        "canonical_headline": "FactorRoute: Cost-Aware Conformal Routing of Large Language Models",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Ron Tohar, Gilad Katz, Achiya Elyasaf"
+          "Abdulkadir Erol, Tran Gia Bao Ngo, Santu Karmaker, Cuneyt G. Akcora, Mubarak Shah"
+        ]
+      },
+      {
+        "canonical_headline": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Zixian Guo, Feng Zhu, Rongzhi Zhang, Jiarui Zhao, Lingchuan Liu, Fan Yang, Xunliang Cai, Lei Zhang, Wangmeng Zuo"
+        ]
+      },
+      {
+        "canonical_headline": "Compressing the Compression: Byte-Compressible Feature Grids for Neural Texture Compression",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Maciej Stefaniak, Micha{\\l} Krutul, Jan Ma{\\l}a\\'snicki, Miko{\\l}aj Dziok, Maciej Pi\\'oro, Jakub Zarzycki, Jakub Krajewski, Jan Ludziejewski, Sebastian Jaszczur, Piotr Sankowski, Marek Cygan, Kamil Adamczewski"
+        ]
+      },
+      {
+        "canonical_headline": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Raphi Kang, Junhwa Hur, Maks Ovsjanikov, Pietro Perona, Deqing Sun, Leonidas Guibas, Ming-Hsuan Yang"
         ]
       },
       {
@@ -243,175 +275,88 @@
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Zimo Zhang, Yirui Liu, Zhan Qin, Jiawei Shao, Kui Ren, Xuelong Li"
+          "Samantha Dies, Branden Fitelson, Tina Eliassi-Rad"
         ]
       },
       {
-        "canonical_headline": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+        "canonical_headline": "DWA: Differential Wavelet Amplifier for Image Super-Resolution",
         "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
+        "duplicates_merged_count": 2,
         "corroborating_publishers": [
-          "Zipeng Ye, Shenyu Dai, Yong Xie, Kun Wang, Jiyang Guan, Zhikai Chen, Jiaqi Weng, Jialing Tao, Hui Xue"
+          "Brian B. Moser, Federico Raue, Andreas Dengel",
+          "Tobias Dietz, Brian B. Moser, Tobias Nauen, Federico Raue, Stanislav Frolov, Andreas Dengel"
         ]
       },
       {
-        "canonical_headline": "BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+        "source": "TechCrunch AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Weimin Yuan, Dingwen Pan, Hien Van Nguyen, Yifei Zhu, Dan Wang, Han Yang, Zhu Han"
+          "The Hindu - Technology"
         ]
       },
       {
-        "canonical_headline": "Spike-FL: Open-Source Federated Learning Framework for Spiking Neural Networks",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "Google's Nano Banana 3 adds layers to take on pro image editing",
+        "source": "TechCrunch AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Dulara Madhusanka, Sanka Mohottala, Asiri Gawesha Lindamulage, Savini Kommalage, Mahima Weerasinghe, Dharshana Kasthurirathna, Charith Abhayaratne"
+          "The Tech Buzz"
         ]
       },
       {
-        "canonical_headline": "CS:WM: A Coactive Code World Model for Multi-Agent Environments",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Jiaxin Bai, Hongjun Xu, Yue Guo, Yifei Dong, Jiaxuan Xiong, Tianshi Zheng, Yixia Li, Tianqing Fang, Yufei Li, Yisen Gao, Haoyu Huang, Zhongwei Xie, Hong Ting Tsang, Zihao Wang, Lihui Liu, Jeff Z. Pan, Yangqiu Song"
-        ]
-      },
-      {
-        "canonical_headline": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Zhi Tu, Jianing Hao, Shuai Fang, Lirong Gao, Yudong Chen, Zihua Xiong, Leilei Gan, Fei Wu, Sheng Guo"
-        ]
-      },
-      {
-        "canonical_headline": "An EHR foundation model for clinical decision-making in intensive care",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Peng Cao, Ali Mirzazadeh, Jong Woo Lee, Aleksandar Videnovic, Dina Katabi"
-        ]
-      },
-      {
-        "canonical_headline": "Self-Improving Agentic Data Generation",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Xinyi Wang, Bangzheng Li, Hanyu Wang, Lin Zhang, Andrea Yaoyun Cui, Zhenggang Tang, Shyamal Buch, Dejia Xu"
-        ]
-      },
-      {
-        "canonical_headline": "Forensic Localization in LLM Multi-Agent Systems",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "\\\"Omer B{\\i}\\c{c}akc{\\i}o\\u{g}lu, Mehmet M. Dalkilic, Hasan Kurban"
-        ]
-      },
-      {
-        "canonical_headline": "Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yunzhi Yao, Ningyu Zhang, Buqiang Xu, Hao Deng, Xu Wang, Shumin Deng, Mengru Wang, Xiang Wang, Huajun Chen"
-        ]
-      },
-      {
-        "canonical_headline": "Do Language Models Run Thought Experiments in Their Workspace?",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Adithya Bhaskar, Jeffrey Cheng, Danqi Chen"
-        ]
-      },
-      {
-        "canonical_headline": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Mingchao Qi, Zihao Liu, Yuanjin Li, Jie Li, Yuebo Meng, Xing Liu, Zhengxiong Liu, Panfeng Huang"
-        ]
-      },
-      {
-        "canonical_headline": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng, Zilong Dong, Xiaowei Zhou"
-        ]
-      },
-      {
-        "canonical_headline": "Where, When, and How to Steer Diffusion Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Shuze Liu, Lincan Li, Yushun Dong"
-        ]
-      },
-      {
-        "canonical_headline": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Albert Qin, Jonathan D. Cohen, Gautam Reddy"
-        ]
-      },
-      {
-        "canonical_headline": "Multiscale Policy Optimization for Long-Horizon LLM Agents",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Victor Ye Dong, Reid Pryzant, Yi Liu, Jian Jiao"
-        ]
-      },
-      {
-        "canonical_headline": "Addition by Subtraction: Toward Mitigating Fragile Safety Alignment in Large Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Joy Bhalla, Kristina Gligori\\'c"
-        ]
-      },
-      {
-        "canonical_headline": "Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models",
-        "source": "arXiv Computation and Language",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Zakhar Kohut, Severyn Shykula, Mykola Vysotskyi, Serhii Dmytryshyn, Dmytro Khamula, Michal Zakrzewski, Damian Rynczak, Jacek Ma{\\l}ecki, Taras Rumezhak, Volodymyr Karpiv"
-        ]
-      },
-      {
-        "canonical_headline": "Nvidia agreed to 'non public' conditions with China to get key technology, testimony shows",
+        "canonical_headline": "Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro in India",
         "source": "The Hindu - Technology",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "electronics.economictimes.indiatimes.com"
+          "Livemint AI & Technology"
         ]
       },
       {
-        "canonical_headline": "YourNest Ventures Backs Deep Tech With New ₹1,500 Cr Fund IV",
-        "source": "Analytics India Magazine",
+        "canonical_headline": "Microsoft wants governments to have power to block dangerous AI models before launch",
+        "source": "The Hindu - Technology",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Techi"
+        ]
+      },
+      {
+        "canonical_headline": "Indian central bank panel proposes framework to prepare financial sector for quantum threats",
+        "source": "Livemint AI & Technology",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
           "Sanjana Gupta"
         ]
       },
       {
-        "canonical_headline": "India Expands Semiconductor Industry and Trains Engineers for Chipmaking - bsinews.id",
-        "source": "Google News: India Semiconductor Chips",
+        "canonical_headline": "Nobel laureates urge AI lab employees to define limits of AI development",
+        "source": "Livemint AI & Technology",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Demokratis.co.id"
+          "The Indian Express"
         ]
       },
       {
-        "canonical_headline": "Vaishnaw Details India's Semiconductor Expansion at Agenda Aaj Tak - cwibc.co.id",
+        "canonical_headline": "6 Lakh India Software Engineers in Risk? What Is AI Effect? - Tupaki English",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Dailyhunt"
+        ]
+      },
+      {
+        "canonical_headline": "Cyient Semiconductors, CG Semi sign OSAT pact - electronics.economictimes.indiatimes.com",
         "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "gadget.qoo10.co.id"
+          "electronics.economictimes.indiatimes.com"
+        ]
+      },
+      {
+        "canonical_headline": "Cyient Semiconductors taps CG Semi for India-based chip testing in Sanand - digitimes",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "ET Manufacturing"
         ]
       }
     ],
