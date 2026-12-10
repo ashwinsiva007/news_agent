@@ -2,34 +2,188 @@
   "status": "success",
   "project_name": "AI Morning Research Agent",
   "schedule_time": "07:00 AM IST",
-  "report_date": "2026-12-09",
-  "generated_at_ist": "09 Dec 2026, 06:40 PM IST",
+  "report_date": "2026-12-10",
+  "generated_at_ist": "10 Dec 2026, 09:10 PM IST",
   "story_count": 5,
   "briefing_word_count": 52,
   "word_limit_status": "Passed",
   "lookback_period_hours": 24,
   "stories": [
     {
-      "headline": "Indian central bank panel proposes",
-      "raw_headline": "Indian central bank panel proposes framework to prepare financial sector for quantum threats",
-      "url": "https://www.livemint.com/technology/indian-central-bank-panel-proposes-framework-to-prepare-financial-sector-for-quantum-threats-11796804653634.html",
+      "headline": "India can offer the world",
+      "raw_headline": "India can offer the world people-centric alternative in AI, must build own models: Sarvams Kumar",
+      "url": "https://www.livemint.com/technology/india-can-offer-the-world-people-centric-alternative-in-ai-must-build-own-models-sarvams-kumar-11796886060713.html",
       "source": "Livemint AI & Technology",
       "publisher": "Livemint AI & Technology",
-      "published_utc": "2026-12-09T08:24:13+00:00",
-      "published_ist": "09 Dec 2026, 01:54 PM IST",
-      "published_timestamp": 1796804653.0,
-      "description": "INDIA-RBI-QUANTUM-FINANCE:Indian central bank panel proposes framework to prepare financial sector for quantum threats",
+      "published_utc": "2026-12-10T07:01:00+00:00",
+      "published_ist": "10 Dec 2026, 12:31 PM IST",
+      "published_timestamp": 1796886060.0,
+      "description": "India can offer the world people-centric alternative in AI, must build own models: Sarvam's Kumar",
       "tier": "tier_2_reputable",
       "category": "India Tech & Economy",
       "is_india_focused": true,
       "raw_feed_url": "https://www.livemint.com/rss/technology",
       "corroborating_sources": [
         {
-          "source": "Analytics India Magazine",
-          "publisher": "Sanjana Gupta",
-          "url": "https://analyticsindiamag.com/ai-news/rbi-proposes-setu-framework-to-prepare-financial-sector-for-quantum-era",
-          "headline": "RBI Proposes SETU Framework to Prepare Financial Sector for Quantum Era",
-          "tier": "tier_3_coverage"
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Rediff.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFAxTGFxUjhMTnZGUTJWTFFCRFNSMVhYY3Z1bU1OejRUYWFLRF9JZUpFZ2hDVHlqMU1lMEx5cTVqUUZlZWZGMlhzckM5R0VyTkFHXzJHNndKNnFZRmIyY01wcms3LWI4aWJaRk9OTmJ1TFI2bWlyS2hRUUFaS3ZBcFRqUW9fNDR2T1VhQ2d2VUM5VVlSSDJoenJsWkljajJBZ09razhJTnR6Rk9rSXB4T1M1bkh0eFJlU1M40gG-AUFVX3lxTE9JaHYtemNWVTlCaU1XeWVzeDhmc0VCbGVsRXZPeFJDVTNyWF9WVC1iOE5NTGstNGxGaE84YlItWThRTXY3YWZFVHZIdXkwUGZvdkRtdHNabXZoUld0SVlZbzRhMWE4ZUdXV2hCRnhpR0F5V0R0b2hJME5RZTQ3RG9NU3Naem11X3d0VWFZWUFULXlYR1BaeWFhNUs2djMydlZuZF9xRzdpTFNJSF91WWVHYU01V01oeHZub1c0VHc?oc=5",
+          "headline": "Why India Must Build Its Own AI Models - Rediff.com",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOEJfVVRuRWR2aXFmYXlQNnprMnc0YXZINUptbGlKdlR1a0NkLTZub0VwNV94OWZPWVB1Umx0NV90R1NIdV9PVWplME5GSEwweC1Sa1RkZ09kU2F3MzRnMEx5ZFRneTNuZURIMU0yTFJDMnJyWVFsc1ZFLWN3ZndZazZ1T2NIa3hZNFRjRXMzNlRXR0l3MzIzbXI2UkZjSG05OElxamNNdU41UlM2emh5OVpwSFNNX0J3cDhwWm9UR3J4bDA1UlU2c2FBcnlJT3JrWHpGOEh2VklFdkNEWEZSdlprT2VaUXphZVluRW1xTl9SLURjZ0I0bWNqQlMzemtncGxUclF5UUJZWFN0WXVpNdIBlgJBVV95cUxNekhab2VoZWY5RHpZNGZSN0RBalFMZkx6bjhRVFY3Q0lVV3VXX0JoTUJtNlk2NVJPQms5emxwTHA3aFRjUFhBcW00VWRfQ2g3dEhrNzB6Nlk2bUF3TkRPTmxGai1vNURIM19vRmhLb01zYXBRUUxKTVo1UXRmYmtpXzVLZFIta1lGcUZ1MWpNUDh4VXpHYTh1MWRwM2VlTHliVGlZcl9ZSzdnRm9YV0RyazRNYVBNVFBCdVJyTFRlV1NYem94cHU3N25mT3QybFN3M3F5OXoxbnhXZjFqSFp5QV9fZ0NDcFJXNDB6MzNZSExmeDNOSkR2VWpncFNFVkdvRG80VEFTTzR4MUtZRGJDaF9XVnNaZw?oc=5",
+          "headline": "India can offer the world a people-first AI model, must build its own: Sarvam's Pratyush Kumar",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8594,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.81,
+        "recency": 0.779,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "sarvam"
+      ],
+      "ranking_rationale": "Composite: 0.86 | India Rel: 0.81 (india, sarvam) | Cred: 1.0 | Recency: 0.779",
+      "rank": 1,
+      "explanation": "India can offer the world.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "AI exposes weakness in existing",
+      "raw_headline": "AI exposes weakness in existing encryption algorithms; India must move to quantum-safe systems: CEO, C-DOT",
+      "url": "https://www.livemint.com/technology/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-ceo-cdot-11796879257277.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-10T05:07:36+00:00",
+      "published_ist": "10 Dec 2026, 10:37 AM IST",
+      "published_timestamp": 1796879256.0,
+      "description": "Artificial intelligence (AI) is increasingly capable of identifying weaknesses in existing encryption algorithms, making the transition to quantum-safe cybersecurity systems urgent, Centre for Development of Telematics (C-DOT) Chairman and CEO Rajkumar Upadhyay told ANI in an exclusive interview.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [
+        {
+          "source": "Economic Times Tech & AI",
+          "publisher": "Economic Times Tech & AI",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-exposes-weakness-in-existing-encryption-algorithms-india-must-move-to-quantum-safe-systems-c-dot-ceo/articleshow/136612069.cms",
+          "headline": "AI exposes weakness in existing encryption algorithms; India must move to quantum-safe systems:  C-DOT CEO",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPclZaOWZSZkpmamY0bHBScUUwMmFaejdlbVk4bmJFVENpR3JhLUhUbENQYnNNQnJISkFmLWJZT1VwUTdUS1VqT0Q2ck0wUGl3YXZjdkRWc2VHMEJKQnRzRjhEWTRQUHhXVDB5VlRHdWVmSVEwOXB2YTZ0LVN3T0pMSUEwSDZsMTVVUkk4amlaQkRNSXpvX3lBNzIwLXAwajRvQVFsU0hhaF83NHJsdy1JRlhfc2NlaU1BMVBvTEpYVlB1LVVaY0MwS1BteENpbkhpNXBEcEp3VW5sZERXSUNST0dKS1dNanZXb0dNWGVLZGZndXpVdUJibkxQSVc0Vi12Qlg3X1BZeC3SAY4CQVVfeXFMUDdHSlM3dk9rX1poZ1YteDVjNk55UjUtV3RJUHNUbnNLLXBQV09VMHNaQjZwZU1nV2hsaDc1eFZSV2tsZjlLU3JuYTZJaGZqTmE2cGlfcEZFb0NpQVlpakZ0YXVHN0hUQXlpYVVGSjhLUmY0RnVkLXRNX0VMZXBkcjBGTTJzdElydGFJUld4X0g4T1Y2TEhrbkZWSFJpSnJlZVo3cVNYSXNIYUJJZmNpekFCN1VQc3FpQy14OFNfcjdCeW5Zc1JRSzViSUllNWhwLTRzSkZ6SzBMY0dHc2MxWFhSczBaaXU3cUppMmFBSXg0YTE5eXpuX0I1c1BNNmlZMk1ySjBEUHJ2VmtwdWZR?oc=5",
+          "headline": "AI exposes weakness in existing encryption algorithms; India must move to quantum-safe systems: CEO, C-DOT - ET Enterprise AI",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8081,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.737,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.737",
+      "rank": 2,
+      "explanation": "Artificial intelligence (AI) is increasingly.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Decoding the kitchen with data:",
+      "raw_headline": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
+      "url": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece",
+      "source": "The Hindu - Technology",
+      "publisher": "The Hindu - Technology",
+      "published_utc": "2026-12-10T07:10:55+00:00",
+      "published_ist": "10 Dec 2026, 12:40 PM IST",
+      "published_timestamp": 1796886655.0,
+      "description": "Ahead of the eighth Symposium on Computational Gastronomy, professor Ganesh Bagler shares how databases like RecipeDB and FlavorDB, alongside AI Chef Ruchira and cooking prototypes, are using algorithms to reimagine how India cooks and eats",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & AI",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (The Hindu - Technology).",
+      "scores": {
+        "composite": 0.8048,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 1.0,
+        "recency": 0.782,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian",
+        "delhi",
+        "iit"
+      ],
+      "ranking_rationale": "Composite: 0.8 | India Rel: 1.0 (india, indian, delhi, iit) | Cred: 0.85 | Recency: 0.782",
+      "rank": 3,
+      "explanation": "Ahead of the eighth Symposium.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "71% of Indian business leaders",
+      "raw_headline": "71% of Indian business leaders see tech sovereignty as strategic priority amid AI expansion: Report - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1F6RXJQeEdDdDZxeVl2eWFGMjltTmJZYjNzY005TkpDWEVudGozZ3Z3QkNDUjBsajlES1hhU2ItT0tqUWR6ZUxKSEZZeE50UXB2aWE3bDUtVmtSazZ5Vy1zV096QjgtN0ItMGhOOVA1ZW94dF90MWtZYncwV2x0NF81V1FxSXBUZHFvVFA2YWxpS3VaTDNISFF2dm5ZYm9VZS15TXJQMm01NGU5Y0hHdGhtcVNfUjZEVDAwMDJOMlRFWWRGYzJWa2NnN0h2ZFh3Vzk1cjZwUU9aWW9Iak5YWU1R0gHqAUFVX3lxTE5iQVpUUHVRT0dQZ182MERxdko2cHppRnhpamNQTDhEVHNmOUhBalMxWjVoM2NneEo2QzYxNUhUSGhaNHlTSFFOdFVxWUpfNm05TlBSM1lkTlNGdWQ4MUQ1Qmd2STZCQWswNzFfTnY3ZXc4RzVEal9ka1BRRmdzV3hvYWdsLU91ZFZfdEJ1TElPanUzcEJUUV9rdFYwZzlFQi1HYkhqREpYeElwUmRCa3g4bGVpS2xBMnNrcEVoTjFvSW9ZLVFvUkpoWDVtREJ0R25CcU52MXhWenhUSktuamhSaWFQc3l4MTE5dw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "ANI News",
+      "published_utc": "2026-12-10T11:13:00+00:00",
+      "published_ist": "10 Dec 2026, 04:43 PM IST",
+      "published_timestamp": 1796901180.0,
+      "description": "71% of Indian business leaders see tech sovereignty as strategic priority amid AI expansion: Report ANI News",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Lokmat Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQm9wNkdSUVRxMWdNMkVpVTdxaTRvb0FWelNrYWJiZFZ5U293UHpHT2lNbDI0dzhZM0ctNU9rQVNZOTM5LUhhU3c5YTBkdU41OTJVM0N6bXhlRi1yWFgxd1EzajViOVlLb3BDbVpNdUtPTG5WWXRmWkUxRDNZUlA5N3dtS2tOdFhZRjFmVlV3VEdhdEh0M3pNdF9PT1Z6RE1vWjhuLVlhZ1JfaVo4MmxYVHQ2LWlFNmI5NHl4bDVjeTg1d1lNWmNzNkJEMTMtTmhTVHFsREJkZjU1V0V6dHZMZHFn0gHiAUFVX3lxTE1Cb3A2R1JRVHExZ00yRWlVN3FpNG9vQVZ6U2thYmJkVnlTb3dQekdPaU1sMjR3OFkzRy01T2tBU1k5MzktSGFTdzlhMGR1TjU5MlUzQ3pteGVGLXJYWDF3UTNqNWI5WUtvcENtWk11S09MblZZdGZaRTFEM1lSUDk3d21La050WFlGMWZWVXdUR2F0SHQzek10X09PVnpETW9aOG4tWWFnUl9pWjgybFhUdDYtaUU2Yjk0eXhsNWN5ODV3WU1aY3M2QkQxMy1OaFNUcWxEQmRmNTVXRXp0dkxkcWc?oc=5",
+          "headline": "71% of Indian business leaders see tech sovereignty as strategic priority amid AI expansion: Report - Lokmat Times",
+          "tier": "tier_2_reputable"
         }
       ],
       "corroboration_count": 1,
@@ -38,163 +192,40 @@
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Livemint AI & Technology).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7957,
+        "composite": 0.7969,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.871,
+        "recency": 0.879,
         "trend_momentum": 0.65,
         "user_preference": 0.5,
-        "technical_significance": 0.55
-      },
-      "matched_india_keywords": [
-        "india",
-        "indian"
-      ],
-      "ranking_rationale": "Composite: 0.8 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.871",
-      "rank": 1,
-      "explanation": "INDIA-RBI-QUANTUM-FINANCE:Indian central bank panel proposes framework.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "IIT Roorkee Opens Admissions for",
-      "raw_headline": "IIT Roorkee Opens Admissions for 12th Batch of Post Graduate Certificate in Data Science, Machine Learning and Generative AI - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMEFUbEdOWDNRODVrZ1F3SVJFcEpnWTVZZGNRRVlOUlVEeFJpQTA0eUpHcXVSZ25hRDBJd2llVlFUbUs3TWhpTnlYVnVqVU1Fd09NM2xvSDZXVC01ZFVtLWh6ZHpNZGI1bm5qbUtKR2NTbDE4dE9UWEw2YTBoa0Z0dDJFM2ZOSHRmeW9aVmpacXNnNHJlSjhhemRYQnVuZ2V6VEtOX1p0bVlTQk12RExhd194UTZRWFhZdHYwaTNGcVo2LXZVdWNXMGRNVG1kSERGY29maE5pSGdtcDNqVXFac1luczY4X3NDb3lzUWFEZzZYSTIxSGRGYWo1Rzd2VjlNQUtVSdIBjAJBVV95cUxORlU4Vlp6c292d2dGQkVXZkhKZG02bnhLcGF0b1A5M1hicG1keFlpaXhvVWVrenVVTkVxTDZQNTFtWW45eUE4Z01WVDFDU1hiQTcxS2R2c0VUTlZ4M3ZqaGhuTDJrdkh2N2ZReWxCbTBzbXVVeWEtWWF6TjZac0FGSXhRX0VDZ0Nrd3FWTnVjZGh5SHVQeFhIT1M3b0dSRElIeUNvMlktMkU2Z2hiLTNpOGRHeEtxNU5mRFRoMjFzZWVOaVJ6QVBuMW9Eei03UmRzMGZlU1FRX2UyelFmQ0U0SkNfVnh4VW9DNkZ6a21EdlFzY0tnRlJuMWdNWUNhS3plQUFwNU4ycnZkQW9j?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "ANI News",
-      "published_utc": "2026-12-09T13:07:30+00:00",
-      "published_ist": "09 Dec 2026, 06:37 PM IST",
-      "published_timestamp": 1796821650.0,
-      "description": "IIT Roorkee Opens Admissions for 12th Batch of Post Graduate Certificate in Data Science, Machine Learning and Generative AI ANI News",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.7897,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.998,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "iit",
-        "india"
-      ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (iit, india) | Cred: 0.85 | Recency: 0.998",
-      "rank": 2,
-      "explanation": "IIT Roorkee Opens Admissions for.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "Indian Navy Focused On Fast",
-      "raw_headline": "Indian Navy Focused On Fast Adoption Of Emerging Technologies: Navy Chief - Ommcom News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEc2UVh3ZVg3U292Nlpmc1lpNWVYeDdGMVRqMmFVYUFkVkdvQmRiNUE3RDItSzlqMzhnNGlaOWx0dWRHNEZLYllWX29leU5NT3NNUjlhRWtTUmRGNlA0MDgtWG11eWxsSXE2Q3A3T1pmSkk1SVB3aVIwSmVYUkc1TlRTMGQzcGktdlNGbld3d0pSSnlRMm5DcFJnVkFpb05SaUZJeko5bjktNUk?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Ommcom News",
-      "published_utc": "2026-12-09T11:51:47+00:00",
-      "published_ist": "09 Dec 2026, 05:21 PM IST",
-      "published_timestamp": 1796817107.0,
-      "description": "Indian Navy Focused On Fast Adoption Of Emerging Technologies: Navy Chief Ommcom News",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.7845,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.963,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
         "technical_significance": 0.4
       },
       "matched_india_keywords": [
         "india",
         "indian"
       ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.963",
-      "rank": 3,
-      "explanation": "Indian Navy Focused On Fast.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "India Moves Closer To Chip",
-      "raw_headline": "India Moves Closer To Chip Powerhouse Status As Vaishnaw Holds Key US Talks - Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdXlkQjBNYy1sX1VNdV9LZTdIV0QtTEFXeDg2bWFQMzNNVHpjYUtCQ1paNUp4SnhkQXA3Zjl1c2Q2X3ZqbUJ3UFRaTldxeVZhNE80UXVFVDNSeUdZWmtWS3lZZ0hGb0YxS2c1WE5ON0lXcGppcG5YeW8wbzU4WlB4cnFHd0M4dU1RckwyTEhYSEhHaWZDc3FWU3J3?oc=5",
-      "source": "Google News: India Semiconductor Chips",
-      "publisher": "Indian Masterminds",
-      "published_utc": "2026-12-09T09:01:01+00:00",
-      "published_ist": "09 Dec 2026, 02:31 PM IST",
-      "published_timestamp": 1796806861.0,
-      "description": "India Moves Closer To Chip Powerhouse Status As Vaishnaw Holds Key US Talks Indian Masterminds",
-      "tier": "tier_2_reputable",
-      "category": "Semiconductors & Hardware",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
-      "scores": {
-        "composite": 0.7813,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.887,
-        "trend_momentum": 0.4,
-        "user_preference": 0.665,
-        "technical_significance": 0.55
-      },
-      "matched_india_keywords": [
-        "india",
-        "indian"
-      ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.887",
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.879",
       "rank": 4,
-      "explanation": "India Moves Closer To Chip.",
+      "explanation": "71% of Indian business leaders.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Aether to Acutaas: Semiconductor boom",
-      "raw_headline": "Aether to Acutaas: Semiconductor boom opens $50 bn market for 18 Indian chemical companies - Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcmtneURHenNtM1BEQTNXdXphZnFOY0pIY2xZODRmUG5BNERvWEthUkg1a3Q4WExsR3I5Q1BSTmlEenltaXR1Qzl1TXhYQlllb3BRWk4ycllzYXBYQTdvVWRNeXNUSkZaQndPM0JDUjk5TnlPUWRiYU4tY3UtNkFNVDF5c0FSSU5mckEtNTdZZ1RPX2ZCUFowWGpMYk5XaTlKM1FCZFlVN3AwczN1YWV2bnpZZF9LSUtDZzlmV3hMVFpvZDdqZm5zSjFTeFF4Rzk5NzQ0?oc=5",
-      "source": "Google News: India Semiconductor Chips",
-      "publisher": "Financial Express",
-      "published_utc": "2026-12-09T08:56:25+00:00",
-      "published_ist": "09 Dec 2026, 02:26 PM IST",
-      "published_timestamp": 1796806585.0,
-      "description": "Aether to Acutaas: Semiconductor boom opens $50 bn market for 18 Indian chemical companies Financial Express",
+      "headline": "Bengaluru to get India's first",
+      "raw_headline": "Bengaluru to get India’s first AI University: What to study, courses and future job prospects - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLXlPYkdYY2RJUUJtZl9oM1F6cmJmVHJzcHhDQkJfWExHcDhEdC1KckhZQmxyY2t4c2lQWGlBMHg5MTVkSzFVcnpnUFZMelZmc1lWV0lzLTQydEtlLTAxTWVUYXdkUVB1ZlU4UmZjRzV5U3YzLUFuTlBhLVdMM0hITFJlTzhldXNuZ0JhQmwyZm1teXRQVWgweEJmOGFnejBqbDgzTk5SSWFaOWRWMTBkenJ1N1IzY1hYVnI0R21GN3FBWVFxNFQ2SGJHTmpKdU5WeXdR0gHYAUFVX3lxTFBaS25rN05LTk5jTDBCd2p2UkMtNkNZTTVsYXZfZl95U3FPTFVHS2ZLUUFpOGlBVThNM0ViZVhQZU1RbkVBcWp6bW90MHJsbFNPY2lrNTFYUVpma2ZsbGN1ZmVYRHN0d01JUjhhTlA0MkNDMVk3ZXp2aS03dUg4eHNUVTBNVk5iQ1lhYUtYaXRtTVp4c2hKcmxBWXROWnd6YXRjcmZaaXFPWDliRVdOWUhBcFpOcWV2cHhSSWdzTDJIekhpZVZjamNSVnUwektqS1BhYzRUX3lBMw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "CNBC TV18",
+      "published_utc": "2026-12-10T13:04:18+00:00",
+      "published_ist": "10 Dec 2026, 06:34 PM IST",
+      "published_timestamp": 1796907858.0,
+      "description": "Bengaluru to get India’s first AI University: What to study, courses and future job prospects CNBC TV18",
       "tier": "tier_2_reputable",
-      "category": "Semiconductors & Hardware",
+      "category": "India AI Developments",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [],
       "corroboration_count": 0,
       "cluster_size": 1,
@@ -202,149 +233,134 @@
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.781,
+        "composite": 0.7791,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.885,
+        "recency": 0.927,
         "trend_momentum": 0.4,
-        "user_preference": 0.665,
-        "technical_significance": 0.55
+        "user_preference": 0.5,
+        "technical_significance": 0.4
       },
       "matched_india_keywords": [
         "india",
-        "indian"
+        "bengaluru"
       ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.885",
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, bengaluru) | Cred: 0.85 | Recency: 0.927",
       "rank": 5,
-      "explanation": "Aether to Acutaas: Semiconductor boom.",
+      "explanation": "Bengaluru to get India’s first.",
       "summary_method": "Rule-based Extractive"
     }
   ],
   "research_metadata": {
-    "total_raw_fetched": 1061,
-    "total_after_lookback": 814,
-    "canonical_events_count": 696,
-    "eligible_events_count": 696,
+    "total_raw_fetched": 972,
+    "total_after_lookback": 734,
+    "canonical_events_count": 657,
+    "eligible_events_count": 657,
     "rejected_events_count": 0,
     "duplicate_groups": [
       {
-        "canonical_headline": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+        "canonical_headline": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Zhaoyang Zhu, Sicong Li, Zihan Liao, Luyao Ma, Zhihua Zhang, Lei Liu, Yue Shen, Jian Wang, Jinjie Gu"
+          "Zhuolun Zhong, Fengyuan Zuo, Minquan Zhang, Runchen Lin, Qixiang Jiang, Hao Li"
         ]
       },
       {
-        "canonical_headline": "FactorRoute: Cost-Aware Conformal Routing of Large Language Models",
+        "canonical_headline": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Abdulkadir Erol, Tran Gia Bao Ngo, Santu Karmaker, Cuneyt G. Akcora, Mubarak Shah"
+          "Jiajun Zhu, Kai Zhang, Meikai Bao, Ye Liu, Yalong He, Renyu Zhu, Runze Wu"
         ]
       },
       {
-        "canonical_headline": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+        "canonical_headline": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Zixian Guo, Feng Zhu, Rongzhi Zhang, Jiarui Zhao, Lingchuan Liu, Fan Yang, Xunliang Cai, Lei Zhang, Wangmeng Zuo"
+          "Umesh Tharuka Malaviarachchi"
         ]
       },
       {
-        "canonical_headline": "Compressing the Compression: Byte-Compressible Feature Grids for Neural Texture Compression",
+        "canonical_headline": "BLPO: Beyond-Local Policy Optimization for Long-Horizon LLM Agents",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Maciej Stefaniak, Micha{\\l} Krutul, Jan Ma{\\l}a\\'snicki, Miko{\\l}aj Dziok, Maciej Pi\\'oro, Jakub Zarzycki, Jakub Krajewski, Jan Ludziejewski, Sebastian Jaszczur, Piotr Sankowski, Marek Cygan, Kamil Adamczewski"
+          "Jiajie Jin, Shihong Yi, Zhuohui Sheng, Binze Hu, Yujia Chen, Xinyu Yang, Guanting Dong, Yuyang Hu, Xiaoxi Li, Senjie Jin, Tao Gui, Qi Zhang, Yutao Zhu, Zhicheng Dou"
         ]
       },
       {
-        "canonical_headline": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "Google to install its first commercial on-premises quantum computer at MIT; Sundar Pichai hails pact as 'critical step'",
+        "source": "Livemint AI & Technology",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Raphi Kang, Junhwa Hur, Maks Ovsjanikov, Pietro Perona, Deqing Sun, Leonidas Guibas, Ming-Hsuan Yang"
+          "Siddharth Jindal"
         ]
       },
       {
-        "canonical_headline": "Downstream Transfer of Scaling in Molecular Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Samantha Dies, Branden Fitelson, Tina Eliassi-Rad"
-        ]
-      },
-      {
-        "canonical_headline": "DWA: Differential Wavelet Amplifier for Image Super-Resolution",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "India can offer the world people-centric alternative in AI, must build own models: Sarvams Kumar",
+        "source": "Livemint AI & Technology",
         "duplicates_merged_count": 2,
         "corroborating_publishers": [
-          "Brian B. Moser, Federico Raue, Andreas Dengel",
-          "Tobias Dietz, Brian B. Moser, Tobias Nauen, Federico Raue, Stanislav Frolov, Andreas Dengel"
+          "Rediff.com",
+          "The Economic Times"
         ]
       },
       {
-        "canonical_headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "source": "TechCrunch AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Hindu - Technology"
-        ]
-      },
-      {
-        "canonical_headline": "Google's Nano Banana 3 adds layers to take on pro image editing",
-        "source": "TechCrunch AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Tech Buzz"
-        ]
-      },
-      {
-        "canonical_headline": "Lava launches Bold N4 5G with Vayu AI and Bold N4 Pro in India",
-        "source": "The Hindu - Technology",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Livemint AI & Technology"
-        ]
-      },
-      {
-        "canonical_headline": "Microsoft wants governments to have power to block dangerous AI models before launch",
-        "source": "The Hindu - Technology",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Techi"
-        ]
-      },
-      {
-        "canonical_headline": "Indian central bank panel proposes framework to prepare financial sector for quantum threats",
+        "canonical_headline": "AI exposes weakness in existing encryption algorithms; India must move to quantum-safe systems: CEO, C-DOT",
         "source": "Livemint AI & Technology",
-        "duplicates_merged_count": 1,
+        "duplicates_merged_count": 2,
         "corroborating_publishers": [
-          "Sanjana Gupta"
+          "Economic Times Tech & AI",
+          "ET Enterprise AI"
         ]
       },
       {
-        "canonical_headline": "Nobel laureates urge AI lab employees to define limits of AI development",
-        "source": "Livemint AI & Technology",
+        "canonical_headline": "OpenAI reveals extent of ChatGPT's water, electricity consumption",
+        "source": "Economic Times Tech & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "The Indian Express"
+          "Siddharth Jindal"
         ]
       },
       {
-        "canonical_headline": "6 Lakh India Software Engineers in Risk? What Is AI Effect? - Tupaki English",
+        "canonical_headline": "Foxconn Looks Beyond iPhones, Explores AI Server Manufacturing in India: Report",
+        "source": "Analytics India Magazine",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anne Florentyna"
+        ]
+      },
+      {
+        "canonical_headline": "[Update] Fibe IPO: Issue Subscribed 31% On Day 1, QIB Quota Oversubscribed",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anne Florentyna"
+        ]
+      },
+      {
+        "canonical_headline": "71% of Indian business leaders see tech sovereignty as strategic priority amid AI expansion: Report - ANI News",
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Dailyhunt"
+          "Lokmat Times"
         ]
       },
       {
-        "canonical_headline": "Cyient Semiconductors, CG Semi sign OSAT pact - electronics.economictimes.indiatimes.com",
+        "canonical_headline": "Indian users generated over 1 billion images on ChatGPT in April: OpenAI's 2026 report - The Indian Express",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Cityairnews"
+        ]
+      },
+      {
+        "canonical_headline": "ASML warns on US bill that could curb its China sales - electronics.economictimes.indiatimes.com",
         "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
@@ -352,11 +368,11 @@
         ]
       },
       {
-        "canonical_headline": "Cyient Semiconductors taps CG Semi for India-based chip testing in Sanand - digitimes",
+        "canonical_headline": "Amazon launches semicon accelerator programme in UK with £25 million cloud credits - electronics.economictimes.indiatimes.com",
         "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "ET Manufacturing"
+          "electronics.economictimes.indiatimes.com"
         ]
       }
     ],
