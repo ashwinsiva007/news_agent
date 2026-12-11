@@ -1,0 +1,356 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-11",
+  "generated_at_ist": "11 Dec 2026, 10:19 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 53,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "India AI Fest 2027 Logo",
+      "raw_headline": "India AI Fest 2027 Logo Unveiled; Stage Set for a National AI Platform - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPS3VMWWZER2JVd0l0bHlsVms3RDJqSEIxUlY4Szd2MmxWRlVNNEVhVFNRUXV2NU9Ma2Y1Um9MS18tRmExSDQ4bElvTkVXV0M3VWdvaDgzNHIzLWM1b0taRDdIX2pzU2NQV2RrcGJFS05lVWdvcjNZSmxLa0pEaHhPVEN4WUd3Uk5aaDM4cjdpdHExRWpTcDMzLVppV09sdGRMSmhQZW96ZVBvTWRMeEFHVTJDaFFmT2NIaVVfRnh4ZGVvcEhyVS1VRkNSSDJuLWdUQ1Z5QWFQTjdaWVVIbG1rbG5TOEM3NWg4TmfSAeoBQVVfeXFMT0t1TFlmREdiVXdJdGx5bFZrN0QyakhCMVJWOEs3djJsVkZVTTRFYVRTUVF1djVPTGtmNVJvTEtfLUZhMUg0OGxJb05FV1dDN1Vnb2g4MzRyMy1jNW9LWkQ3SF9qc1NjUFdka3BiRUtOZVVnb3IzWUpsS2tKRGh4T1RDeFlHd1JOWmgzOHI3aXRxMUVqU3AzMy1aaVdPbHRkTEpoUGVvemVQb01kTHhBR1UyQ2hRZk9jSGlVX0Z4eGRlb3BIclUtVUZDUkgybi1nVENWeUFhUE43WllVSGxta2xuUzhDNzVoOE5n?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Business Standard",
+      "published_utc": "2026-12-11T10:00:06+00:00",
+      "published_ist": "11 Dec 2026, 03:30 PM IST",
+      "published_timestamp": 1796983206.0,
+      "description": "India AI Fest 2027 Logo Unveiled; Stage Set for a National AI Platform Business Standard",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObGIyVG82QlNvLW9EQmN5WFRuMFZWbW94VGVmc2tubm5aY1BlZHJuWHBRc0FDOTVaSHpvcmFrSVhqV09icUdDYnc1SEVudkowNHVCeFdNRmZsendrSGJaci1FZmk4OU9pUHdNdERHSWpIbzRTMVpzWUd3eE02cDFneFdDMUh1OVY4c2E3eC14YnlxcWZBNjlZazdLNC1wSFJFVzZ2ejZ1amw5ck5XNV9EeTVVejZTUHVjbmxXRUNYVVVHQjZ6OU5fMXo2LW5mQkJVSE1EaTZNdXpoc00?oc=5",
+          "headline": "India AI Fest 2027 Logo Unveiled, Stage Set for a National AI Platform - ET Enterprise AI",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjdwaGwzVXBfS3VtTTItYWladWZ3c0JIT1o2MG5sY3JQbldRSkNoQl9wbDBKclZSUFBhUmNYWUlxYkc4Z05JM2hDclBvSWZQbFR6TmRvM09icXdacTRHQ09zM2V3Z0FYV2hoYVp2dzEyM3BJMGg1RVdjYzNfUEVaUERkMjN4YVpvcmw1LUR0UU5VQnNoUE5WWUY5MmUzMGt2Wm5SUEZBTGhVQXJKSXRlcjBGZ2lSazB5eVkwakVwaw?oc=5",
+          "headline": "India AI Fest 2027 Logo Unveiled, Bengaluru to Host Four-Day Global AI Event - Dainik Jagran MP CG",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8206,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.821,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.82 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.821",
+      "rank": 1,
+      "explanation": "India AI Fest 2027 Logo.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Indian Army-made Chinese-to-English AI tech",
+      "raw_headline": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+      "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-11T16:07:07+00:00",
+      "published_ist": "11 Dec 2026, 09:37 PM IST",
+      "published_timestamp": 1797005227.0,
+      "description": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Livemint AI & Technology).",
+      "scores": {
+        "composite": 0.7869,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.979,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.979",
+      "rank": 2,
+      "explanation": "Indian Army-made Chinese-to-English AI tech showcased at defence.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Insert further submissions: Delhi HC",
+      "raw_headline": "Insert further submissions: Delhi HC questions judge over suspected AI use in order - India Today",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnBFWWZzQ0ZUNFRwXzk4ZS1fbno4T216UDVEcGhzc205c21UTjA2aktpbUZZSGphRU1nVVVtcC1ISDZvcWFKYklyZkxrNUppT1M4V0RtZDVTTkh4YlBudTRxQTZoNjVMcnBEVDZOYnV1QnlkYWNOTzBFbi00QzlzUjJUb29Fb3A5M21FTFpyRGhtTEE4ZjFETm1nU3lVTEpoQmJaTTVVeUVqUWFEc2NQX0lPQTExeEx0dmtVQXIzdnBiMFJhMkJXLWIxckLSAcwBQVVfeXFMT05wRVlmc0NGVDRUcF85OGUtX256OE9telA1RHBoc3NtOXNtVE4wNmpLaW1GWUhqYUVNZ1VVbXAtSEg2b3FhSmJJcmZMazVKaU9TOFdEbWQ1U05IeGJQbnU0cUE2aDY1THJwRFQ2TmJ1dUJ5ZGFjTk8wRW4tNEM5c1IyVG9vRW9wOTNtRUxackRobUxBOGYxRE5tZ1N5VUxKaEJiWk01VXlFalFhRHNjUF9JT0ExMXhMdHZrVUFyM3ZwYjBSYTJCVy1iMXJC?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "India Today",
+      "published_utc": "2026-12-11T15:45:00+00:00",
+      "published_ist": "11 Dec 2026, 09:15 PM IST",
+      "published_timestamp": 1797003900.0,
+      "description": "Insert further submissions: Delhi HC questions judge over suspected AI use in order India Today",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7854,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.969,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "delhi"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (india, delhi) | Cred: 0.85 | Recency: 0.969",
+      "rank": 3,
+      "explanation": "Insert further submissions: Delhi HC.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "AI hiring picks up pace,",
+      "raw_headline": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1RRN2ZLUlZrSDN2RDluUDlaLTQ0UzN6YTJ6V3B0RElVeVdOSXJocFV4a3U3WTZKUGFBWGozNXc0NW1obTRzRkF5Q052TUVsNkc1XzR4dGhNTVZsVU53R05zRjRraFNldmtRQ19Dd0RwSzBIaXNtZUQ0U19uZFFkcUdubW9vXzNWdk92aUpMWXY3WHZIVHlIdVVwdzdITndXWnpLMmNEemNMeXPSAbgBQVVfeXFMUFNPdWcxNk1QX0t5N2dOVHFiUVJNQjczN1NFdHpWaF9fdGlMdkJUU0VvX3NfOHBBRjJoZ1dQWVFjRGtqaHQ4cDBrMGRHcmg5QzMwZ1hTYktqWDdHZGdjdW5OTzJtNHVsNnZVQ0NrZnZkYWgwZTB5TVVtX1F5YUMxMDZ6NVR1cGlRcDlFQzJVNkRicUprT08zWlNXTFBoVGdBZkRLd1JLbDR4TkRIRTVfbTh6M05XVjlNaA?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Pioneer",
+      "published_utc": "2026-12-11T13:47:59+00:00",
+      "published_ist": "11 Dec 2026, 07:17 PM IST",
+      "published_timestamp": 1796996879.0,
+      "description": "AI hiring picks up pace, Hyderabad emerges as top metro for job growth The Pioneer",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7774,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.916,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "hyderabad"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, hyderabad) | Cred: 0.85 | Recency: 0.916",
+      "rank": 4,
+      "explanation": "AI hiring picks up pace.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Karnataka clears Bill for AI",
+      "raw_headline": "Karnataka clears Bill for AI university in Bengaluru, Rs 200 crore earmarked for project - EdexLive",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1VDTTFiNDV2NmhOOFcxN21yZlVMd2NoUHlrR3JYSmxEOVFrN2JjdHZsd0U4eU9vZWFWb0lVcGZWbzFCaXpMRm9aNjZzNnpzOUp6Y2Y2QU1taHY0dlRQUDIyWmZVN2xCbTF0QTdRZG04YXMxWkw4U09GakFNY25fS3hKUTJLV1o4ZnYxY2RaSk5pR0k0Qi1ETzgxWWZLYWlkYnJXb29LRFk0RzZyZXNTWHFzVkdrOFNk0gHGAUFVX3lxTFBOY2FhTjlFSmZvMTQ0c05tOUdwWG9xTVBHRUQxeGU5Tld5dzJ3a3hGcnlDeEgtdGMybVdkXzNKVTQ0YWZTN3FVSEU1M2hWQlA0djdPRnhUSVFYMlNmcF9NcUlKaHdRNFpVQWE5bzZQX3lmOTk1RGtCQ1V5Z0ZURFN4Rk9ndVV1dThBRjhjYXFXbEJFSDY1WVBUTVdzaFBzMWVpMHVSMUQ4ZUV3MGZJd29HTWExRFM4WWpMa0ZzWjlHVVYwRlBvdw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "EdexLive",
+      "published_utc": "2026-12-11T13:30:00+00:00",
+      "published_ist": "11 Dec 2026, 07:00 PM IST",
+      "published_timestamp": 1796995800.0,
+      "description": "Karnataka clears Bill for AI university in Bengaluru, Rs 200 crore earmarked for project EdexLive",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7762,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.908,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "bengaluru"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, bengaluru) | Cred: 0.85 | Recency: 0.908",
+      "rank": 5,
+      "explanation": "Karnataka clears Bill for AI.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 963,
+    "total_after_lookback": 685,
+    "canonical_events_count": 600,
+    "eligible_events_count": 600,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Kudakwashe Dube"
+        ]
+      },
+      {
+        "canonical_headline": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Diyuan Hou, Yifan Tang, Zhicheng Li, MingMing Yu, Yuxin Lin, Jiabin Lou, Jie Luo, Zhaoxin Fan, Wenjun Wu"
+        ]
+      },
+      {
+        "canonical_headline": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Yuhai Li, Qianqian Xu, Shilong Bao, Boyu Han, Feiran Li, Qingming Huang"
+        ]
+      },
+      {
+        "canonical_headline": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ayoub Belouadah, Sylvain Kubler, Yves Le Traon"
+        ]
+      },
+      {
+        "canonical_headline": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Hong-Kai Zheng, Yangsong Lan, Renkai Hu, Bo Zhang, Renzhi Wang, Runze Xia, Piji Li"
+        ]
+      },
+      {
+        "canonical_headline": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Jingyu Zhong, Ronghua Shang, Weitong Zhang, Shasha Mao, Jie Feng"
+        ]
+      },
+      {
+        "canonical_headline": "From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Xiaomei Zhang, Zhaoxi Zhang, Leo Yu Zhang, Yanjun Zhang, Guanhong Tao, Shirui Pan"
+        ]
+      },
+      {
+        "canonical_headline": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Linkun Feng, Youwei Luo, Bijiang Wang, Yanhao Wang, Panfeng Chen, Dan Ma, Huarong Xu, Mei Chen, Hui Li"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic says catastrophic risk from automated AI research now 'uncertain' - The Indian Express",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "Sachin Bansal's Navi files draft papers for Rs 3,000 crore IPO",
+        "source": "Economic Times Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Shrishti Bisht"
+        ]
+      },
+      {
+        "canonical_headline": "[Update] PRISM IPO: Issue Subscribed 40% On Day 1",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Md Zakariya Khan"
+        ]
+      },
+      {
+        "canonical_headline": "India AI Fest 2027 Logo Unveiled; Stage Set for a National AI Platform - Business Standard",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "ET Enterprise AI",
+          "Dainik Jagran MP CG"
+        ]
+      },
+      {
+        "canonical_headline": "Amazon launches semicon accelerator programme in UK with £25 million cloud credits - electronics.economictimes.indiatimes.com",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "electronics.economictimes.indiatimes.com"
+        ]
+      },
+      {
+        "canonical_headline": "CUMI & Infineon Bet $141 Million On Indias Chip Future, Plan Countrys Largest Silicon Carbide Wafer Facility - Free Press Journal",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "MLQ.ai"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
