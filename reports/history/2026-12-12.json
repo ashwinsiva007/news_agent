@@ -1,0 +1,340 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-12",
+  "generated_at_ist": "12 Dec 2026, 09:20 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 50,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "EAM Jaishankar emphasizes potential of",
+      "raw_headline": "EAM Jaishankar emphasizes potential of responsible AI at Canada–India hackathon - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGpEUEhuV3lQYlFpT0VJV3FtTVJ2WWR3VW8tUVh3TlQzRlUyN21aUEoyS0lJaGNPOThYN01NMWpjMFV6MzRXVlRuaE00ZE1vQjRiLTdPWV94VzRWanM4MWFPVUI0TXJTRFNIODJJLWdNdmxnY0pKaWZNYXJwd0VEdFJCN3hUelVGV1IxWlExODRoMGZpTEMtcWozdVpYSWoweW16SnZDeUlMOUU3YWhGd2twektlbndfQTR1NmRBMHctOTRSeDRfdNIB1gFBVV95cUxOMzFheDZKem8zRXNpbXZuQnY5dnJHdmZCU3dNRG91ZHByRXV1dDc3UmtJU3RaZ3o5Q1RuWk10VzRuQWJLQURWeGNlT2k0bTkwZXNWWm9kSktubHM0SXZnYmxJaGZibm1yRUR1V0JOaU5JRWlfcDZtU0VjNWFaNEVzUVg5OUNGTGdPZ2JpUkRYMGQweTUzMl9Xd3JGNm1CenNGSFFtY2hpaUZodUxpeUE2dzR3dkNoMHVVRFhVRU5WUUVwTnFRSnNoM0puNFJ0Z3l0UHM5RjVR?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The New Indian Express",
+      "published_utc": "2026-12-12T06:45:36+00:00",
+      "published_ist": "12 Dec 2026, 12:15 PM IST",
+      "published_timestamp": 1797057936.0,
+      "description": "EAM Jaishankar emphasizes potential of responsible AI at Canada–India hackathon The New Indian Express",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Vartha Bharati",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWkc4YUV0eWg4QnVZQk9yTkl0VUMxNFRUM2JSbkxBRllSQ3F0aHpzNldteHdKQnZEZFljdjFILVY3VHhUdkpHTTZVNEVaM2toLUFQeVpIVFNRc2xXaW0yeTFZbHRCYXU3WFEtb3BjY3lVSXUyeldJZmllRHQ0amw0RUlvX1c2YlNQcDRtNjFubFZLZTJmejk3YTJxTlAwc2tDQTdQRXUzMm9SR2tZVFNOLU9waTZzRmN4YjlsU1NZalpIdkNlbTZ2UVBvVTlfbk1NS0tkWWVUMGZLX0FueUdwZlVR0gHnAUFVX3lxTE1ZZGhIWE40eFYxLUZHOVpCa3pNZjlTdVFieWkydUluTEowa1kzOHBsWkZMbjByd1dFRW9LcWlJOTE0N0ZYOER0UUlIdlA4UWFMZ0kxUE1uM3RvSm9SdWZ5S3VVWWhWZ3FOaU9FQXJ1aGwtQ1duVUo3eEtfSXRqNkVTUWJLaGFTbU9zSjdwNldaM000NTJlV1ZIMUJpMkxvazB4X3RnaTAyS0tLblV1VEszYW0wRGNJTHlpLTgwdHdiVzJDMGp4RjNwRHNwSUREc2V6MGJwQUtUOC1SVXpNcUFOaDRTT1M1aw?oc=5",
+          "headline": "Min S Jaishankar underscores role of responsible AI in improving healthcare at Canada-India hackathon - Vartha Bharati",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "The Hindu - Technology",
+          "publisher": "The Hindu - Technology",
+          "url": "https://www.thehindu.com/news/national/external-affairs-minister-jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/article71808070.ece",
+          "headline": "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8579,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.81,
+        "recency": 0.769,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.86 | India Rel: 0.81 (indian, india) | Cred: 1.0 | Recency: 0.769",
+      "rank": 1,
+      "explanation": "EAM Jaishankar emphasizes potential of.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "\"AI must reflect diversity of",
+      "raw_headline": "\"AI must reflect diversity of humanity\", says EAM Jaishankar at India-Canada Hackathon - MillenniumPost",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmNBQnA1S0tkY0xxN0ZyaWhuMlZ6SXZmSVE1ZnpkRjdzV1laTFg5VW1uMTMwdzF6cEh3bTEzaDhjVHJqa2Z3bEJhMFZROFpuc2NJRGRiWlhPQkxaMUdVcndMdzFwQ29RX3VfcFlaUzdxd0pHNS0ycng4SU9iblgwbWM4R0lkRmVpVVJ2cXB3RTVKa1FTV19oYnhjX0lITVY0d0tvYmo1TTE3cU54NmtvWEhJSndwZlVkOUhVZzByRVZabTBHQXd5d09GTE_SAdIBQVVfeXFMTTA5cjFHTE9haEo1Q2hzc29Ra1hKZHRZVG84MjU3amRpcGFabUc3cmRNR3hQNmswUXJRUTFtU2Ywd25aZmhFVUZhSEoyX0IwSEVCZ3VvMWExcjFRVTRXZnUxSnRTMnJWU1FzWUJyYWFtc19YazhRUEVrOXMySUx5bko0eXB0T3kxS0ZsVTF0bnNVZ0RxbDBNV05JeWd5T0JwZFdCeEpzSUVuZm84U2pvNEFYR2h0X3lqcHM2UVN1OTJKY3RLYThpUU5CSnAyMGJKUDRR?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "MillenniumPost",
+      "published_utc": "2026-12-12T05:00:43+00:00",
+      "published_ist": "12 Dec 2026, 10:30 AM IST",
+      "published_timestamp": 1797051643.0,
+      "description": "\"AI must reflect diversity of humanity\", says EAM Jaishankar at India-Canada Hackathon MillenniumPost",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbi1jSl9CMlh6UG1NbFlZdEdoaXpUSWNVdDNpLTZxNG5iWFBMZU1uakNXUlRUTmQ0ck94UDBRTnRYcWVhaHlkVjZ6dWtKMGsxdmEwblFBdndvVmpkeDZzWDdzWFdqaEtLcGNmaVV3WjMwTTlSUGprUzlyRUpBZHpKYk54UzQ4NndKNHI3a0JtNG4tTDhUOHJTVE5iYkh5UWktUGdFRDZRN3lfQzBUeVFVRkxIeE1rUFpGelMzOXd3Zm0yWTdKVUhrX0Z0ZWNsUTM5?oc=5",
+          "headline": "\"AI must reflect diversity of humanity\", says EAM Jaishankar at India-Canada Hackathon - ANI News",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Lokmat Times",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUk9wMERjRGRQQWZwaHlOZDhZbVdzSU13TXdVOEFxYTE2YV9jY0FRYmlRTmkwM09mbW1hQjdDcmQ0Mk4xMk81V2pWVlFpY2RzUjd0OV9EckJPTHZEbE1jTVh6RXpxMDl3Ung4anVwWS1PSkM2NDVaN0ViRG1KeU9SbkozajFDVnVZbjJSUFZGeXdQYUZqa2xPWFdaX0ZvX25DdkxxRDJmNWstM3FiOWVVcHRtWk4tVlpQY3FNWjhSZVNweVlPS2l3cmJma0Y1bWJC0gHWAUFVX3lxTFB2LV85WWFQMDcyZnE2eFlqMlZUdFhFQ3JMWkwzMzFBLUJKWTY3ZE1WX3dRcUp2MDZaM2NvdG1pQTJ0MFhBaVRCd2VEcjU3ZVRjeGdMZ3VlUC1zb2RFZmZLY1B4WjB1T3ZuZTVZTjdRM3RPRWt2NWZodFA0TzlaSGNQOGVJTTVQYmVtU0pUV3VYSGtTbVNCWjJtNnpHNHg0TDBERUhPZ2FDQ3hXTkxhVHM5X0w4Mm9GTGlyZWFzUDJDRHh1V0FDVjNxa28zZUcydGxtWXVIZnc?oc=5",
+          "headline": "AI must reflect diversity of humanity, says EAM Jaishankar at India-Canada Hackathon - Lokmat Times",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8072,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.731,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.731",
+      "rank": 2,
+      "explanation": "\"AI must reflect diversity of.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Indian Army deploys offline AI",
+      "raw_headline": "Indian Army deploys offline AI tool to translate Chinese speech near LAC; Wi-Fi-controlled weapon system, - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPazZwWTdMZEtMSmFpazdHVm1vcm4wMUpubVU4cTlwNkpiQTZCRk5tRXBna2xCNXB2ZWZTaEFIVGdrbVROSk9VcUQ2bm80MXhGaEhqN3YtU2JBY3piUnBTU1RHQU5xbWdwNjhiLTRPWDZUdTNzQTZZRUs1WUk2ZnFGb2hNUVVwU1dwY1dyOUg4X1pBRHhTUUZxN2VfZEZ0X210SFFxaWc5OW5ZaXJzYzRrMHEtYmlmaXJxWVVOSjItN3laaF9sMWlPb25pM1pwOU9QdkdpRDN1TkhhdlNmbm93dWNoZWlFMmFBNzhHeUVYeHNKaGdtLXQ3MnBRZ0dRMU42RDJOYmlwNVFxMG1TcmQzS0hoUGpmQ3Q1MTh0MUtfT0JJMFZDVl90Z05wRdIBsAJBVV95cUxNRUI0UnBtaGR6d3I5SlF2dlBrNFFSZ1Fta182UXF1d1lNX1ZrQ1J0d3ZXSGdWTVc0eWpNLTZuWW44d0pPNUlzd1o3RHBHZkpMcFVmUHRCSml2QjlUek81T0Ztejh3djQxU3JHV0ZNS0dBdlhWM1ltM3hCNXhQUUlxOFVheFBsVk4zdFBHSDRULThQc3IzR1hGdy1MUlBocXU4NTdQeHN1RUVDemZoSzJ6cjV5RDB2RVJwSllmVDc4Ukl6RmdyMEZUcmM5MGFHeGNGN1N5b2ZBcFo2ZzJKWHBTbmllWGFNb3pPQUw2RURacWVuRXlsVWVmYUs2aENGNHdUYV8wNVV3MDJXZDBVQzA2M0g1VjdZejJTeUFIVndfcGxtVlpDblRLSlB5TERneWNZ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Economic Times",
+      "published_utc": "2026-12-12T06:40:59+00:00",
+      "published_ist": "12 Dec 2026, 12:10 PM IST",
+      "published_timestamp": 1797057659.0,
+      "description": "Indian Army deploys offline AI tool to translate Chinese speech near LAC; Wi-Fi-controlled weapon system, The Economic Times",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "India Business Trade",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRllVNDljZEFCMmp1QzRDSVE5d0diZ01IalFQaHBaeHZNZVA1XzZHdGVZdmZ6X3J3U3FTRTB4cGlaZGFCUktKTkpqMHlzMWpyN1NEMnV2N1o3b2tMMWtrR0pzaHVjSi1kdWNTVEV5UWh2bHdBaV9wMnRGc2VTYVNma3ZheWpHeDBibEt5cjA0UzR4d3hnOUxZRmszTWd3ZlhnV1pn?oc=5",
+          "headline": "Indian Army deploys AI to translate Chinese speech without internet - India Business Trade",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 1,
+      "cluster_size": 2,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7801,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.767,
+        "trend_momentum": 0.65,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.767",
+      "rank": 3,
+      "explanation": "Indian Army deploys offline AI.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "India AI Fest 2027 Logo",
+      "raw_headline": "India AI Fest 2027 Logo Unveiled Ahead of Bengaluru Event - IT Voice Media",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUdGWU96Q0IwUFczdTRiLUx6QzFRZXpkQUFOejlMcHNTWlp5c3IwSWJCSlN3ZUVyd1BXczlKc200OTlta2FZa3piVVlodk9mR0tOU2xBUVJXSnE1dk1iRl94cmRjMkQxOGJkWmJfYVhsckt2dkpkd2ZGMnB1TTI4VS1TTWxEWTJoNzRtWUNXQjBXdG5mYl9PaldvQkxjaGlyQ3ZV?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "IT Voice Media",
+      "published_utc": "2026-12-12T09:25:07+00:00",
+      "published_ist": "12 Dec 2026, 02:55 PM IST",
+      "published_timestamp": 1797067507.0,
+      "description": "India AI Fest 2027 Logo Unveiled Ahead of Bengaluru Event IT Voice Media",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7647,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.831,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "bengaluru"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.81 (india, bengaluru) | Cred: 0.85 | Recency: 0.831",
+      "rank": 4,
+      "explanation": "India AI Fest 2027 Logo.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "How much electricity and water",
+      "raw_headline": "How much electricity and water does ChatGPT use? OpenAI study reveals the numbers - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRjRDZW0xUVpndEpEamFCZ05yV2o3ZDNMOElPalpBWVp1NDhtQkE4LVdJaEhmQWQ4VkNPNTFtVzNZOG9WcGJ6UFFNUEZScW5PTExIN0JWZkhGWU1qZElJamRzclJ6WlhnT25LZmJ6WW95TUZOci11NjBDbjVFcWJPTHEzWldBRkNnU3NyT1BSNmdQTWQ1OXRDdWdWODJrNlNzSFJzejhsRWxpN2NyQk5jeHdvbjE2SllTTzJOR1VuOHphSWPSAcoBQVVfeXFMUFJRM0VkendxZEp2dVJyZWV2aTcwMzU2TW5mSmNVU2FJaEcyWHFYMkF5d19PbXNoVDhXaDVGQzVFX29UeVVKVWZOdFdoU2VGTnFlLTNVMmt1ZHVHZXRKc1hSZXRDS2ZFZUJhZ05aM3VpOE5iY25DdDd4ZldMQjFhZ3ViQ3dzakpKLUVRamJMRUNqTll0Z2NITGtNSlN4c2YyS2FWRTRnZFdFaU80NjVCbmVGMVBWUU9leEJpcXNJQ2cteHVON3BHR3dzUQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Indian Express",
+      "published_utc": "2026-12-12T08:21:41+00:00",
+      "published_ist": "12 Dec 2026, 01:51 PM IST",
+      "published_timestamp": 1797063701.0,
+      "description": "How much electricity and water does ChatGPT use? OpenAI study reveals the numbers The Indian Express",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7609,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.806,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.806",
+      "rank": 5,
+      "explanation": "How much electricity and water.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 791,
+    "total_after_lookback": 503,
+    "canonical_events_count": 492,
+    "eligible_events_count": 492,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Kudakwashe Dube"
+        ]
+      },
+      {
+        "canonical_headline": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Diyuan Hou, Yifan Tang, Zhicheng Li, MingMing Yu, Yuxin Lin, Jiabin Lou, Jie Luo, Zhaoxin Fan, Wenjun Wu"
+        ]
+      },
+      {
+        "canonical_headline": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Yuhai Li, Qianqian Xu, Shilong Bao, Boyu Han, Feiran Li, Qingming Huang"
+        ]
+      },
+      {
+        "canonical_headline": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ayoub Belouadah, Sylvain Kubler, Yves Le Traon"
+        ]
+      },
+      {
+        "canonical_headline": "From Malware Functions to MITRE ATT&CK Tactics: Evaluating the Capability of Large Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Xiaomei Zhang, Zhaoxi Zhang, Leo Yu Zhang, Yanjun Zhang, Guanhong Tao, Shirui Pan"
+        ]
+      },
+      {
+        "canonical_headline": "EAM Jaishankar emphasizes potential of responsible AI at Canada–India hackathon - The New Indian Express",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Vartha Bharati",
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - electronics.economictimes.indiatimes.com",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Economic Times Tech & AI"
+        ]
+      },
+      {
+        "canonical_headline": "Indian Army deploys offline AI tool to translate Chinese speech near LAC; Wi-Fi-controlled weapon system,",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "India Business Trade"
+        ]
+      },
+      {
+        "canonical_headline": "\"AI must reflect diversity of humanity\", says EAM Jaishankar at India-Canada Hackathon - MillenniumPost",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "ANI News",
+          "Lokmat Times"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
