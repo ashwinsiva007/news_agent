@@ -3,76 +3,21 @@
   "project_name": "AI Morning Research Agent",
   "schedule_time": "07:00 AM IST",
   "report_date": "2026-12-16",
-  "generated_at_ist": "16 Dec 2026, 02:09 AM IST",
+  "generated_at_ist": "16 Dec 2026, 06:12 PM IST",
   "story_count": 5,
-  "briefing_word_count": 53,
+  "briefing_word_count": 58,
   "word_limit_status": "Passed",
   "lookback_period_hours": 24,
   "stories": [
     {
-      "headline": "Australia, Canada and India agree",
-      "raw_headline": "Australia, Canada and India agree on ACITI action plan for AI and chip design - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmtmMldER2RlaW1LXzhYVnZrYVFDWVBZT3RIQUxyaS1yNkFLM1ZPR29NNG9wNzZUNExGSWJ3UWMwdDJfYWVNTEdYQWJjSXByUWR5X1N2Y21JbE4xN3hrSEI1WHVrNFpXMjdNX3FQcXp6anE1SWR2cURwOXpMTWJKS1duMG8?oc=5",
-      "source": "Google News: India Semiconductor Chips",
-      "publisher": "Crypto Briefing",
-      "published_utc": "2026-12-15T16:51:10+00:00",
-      "published_ist": "15 Dec 2026, 10:21 PM IST",
-      "published_timestamp": 1797353470.0,
-      "description": "Australia, Canada and India agree on ACITI action plan for AI and chip design Crypto Briefing",
-      "tier": "tier_2_reputable",
-      "category": "Semiconductors & Hardware",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [
-        {
-          "source": "Google News: India Semiconductor Chips",
-          "publisher": "Press Trust of India",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS25lUGtDZlhGMndPckFnclRSS2xCYTR2OEVzTVAzWDFLS3V4TDhTN2tBajhSVEFncDdnNkJ4Q3lIZDlXbjVmUGRmVlhtTlFqRWtqbjhPN2Jfem96NE9iV1FNUkJpSlFnUFAzUFU2bS1TNkhZOGd2V015LWxlb0NtOXAxNHVrNmVENjZ6Nmd6d2dONkRtbXpGWGVyR1JLdUMwaDVHM1FNMUd4QmNFOWh0VGljTTY2UQ?oc=5",
-          "headline": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi - Press Trust of India",
-          "tier": "tier_2_reputable"
-        },
-        {
-          "source": "Google News: India Semiconductor Chips",
-          "publisher": "The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGY3M2R4ZHZmN3NiaWlFdVZpNE5kYkRzay1aay1JT1VldUpjMW90ZUxIaUg4dllOVnp5dGVOTW5tNnNTcEtldFRabTg3cXltdzJiSEtZT1Y5d05JclF6Q3B2cmpjMF9CUmpXdEtXVU1UVEZvS19jYkwwUlVTR3NiZjA3RWtLOTZlT3oyd21EcDlvZ185akdTYkhXaHlLdEZKN3l5N25XdHpaTE5lTUpRWXM4eG5IbUR3WlRQZmFzSzY0ZHhYZklRYtIBzwFBVV95cUxNTjRVbkx1Zm9zNkNqRDgxaGV5R29RaVg2VkltaGVzUjRITmR4N3cycFZmSFR4MXI2eXN6T25saUVyRi1NMm1QMjV4d0NZaTNZeUNSY1NiNEVYU0VyeEQ5M0JiNFhSenFQUHM3RHNrWE1kQzY4aEw4RmlYNWNaU0VmdTAydFVmMUZBMk9OVFQ3MllwUXQtOTVtVEp5TTZubjRvbndGY0ZZU18xd2s0ZndLeTRDanM3MEFxS3FNdl80YzlKazNjUHNYdzNrZ3N1NXc?oc=5",
-          "headline": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi",
-          "tier": "tier_2_reputable"
-        }
-      ],
-      "corroboration_count": 2,
-      "cluster_size": 3,
-      "verification_status": "Corroborated (Multi-Source)",
-      "credibility_score": 1.0,
-      "evidence_strength_score": 0.9,
-      "is_eligible": true,
-      "verification_rationale": "Corroborated across 3 independent news organizations.",
-      "scores": {
-        "composite": 0.84,
-        "credibility": 1.0,
-        "evidence_strength": 0.9,
-        "india_relevance": 0.63,
-        "recency": 0.895,
-        "trend_momentum": 0.85,
-        "user_preference": 0.665,
-        "technical_significance": 0.55
-      },
-      "matched_india_keywords": [
-        "india"
-      ],
-      "ranking_rationale": "Composite: 0.84 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.895",
-      "rank": 1,
-      "explanation": "Australia, Canada and India agree.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
       "headline": "Bajaj Finserv Invests $2 Million",
       "raw_headline": "Bajaj Finserv Invests $2 Million in Indian AI Startup Soket AI - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wWl9ENEd5M1lCa0Vna3pjZ21QT0pDSHZRRDVBM2ZwaUxhZllkUlpkcEtqdmdNWFJxalY1TXROV1hYMFA4RUxGdUxyRjFIY0dMWWREU1ptNkhxRklBb01EdExUY3JVWjJGdzFVUkdrYlBzdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wS0QxMS1CdkpXSmZ4Q2pCX0t5RzdXUVJSZlI1YW5IbWVKZlZHeGYxQ3dCa2V6cmlxd29sNWRMOW83bXJZMlF5X05DelZRSEdJOE0zQ3JRcHJKZzRsbmtZTm1WNGYtYkREOWs0OW14TXJIUXM?oc=5",
       "source": "Google News: India Artificial Intelligence",
       "publisher": "LiveChennai",
-      "published_utc": "2026-12-15T08:06:19+00:00",
-      "published_ist": "15 Dec 2026, 01:36 PM IST",
-      "published_timestamp": 1797321979.0,
+      "published_utc": "2026-12-16T01:07:36+00:00",
+      "published_ist": "16 Dec 2026, 06:37 AM IST",
+      "published_timestamp": 1797383256.0,
       "description": "Bajaj Finserv Invests $2 Million in Indian AI Startup Soket AI LiveChennai",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
@@ -80,11 +25,11 @@
       "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [
         {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "Diya TV",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBISXpsUzFVNDhCMW9JdUFIdE9ubHhDSDJwMFBzWlB6ZUUzOGNGYUp3ZFVSVHlrS1ZfTlp3TWFYLVJwOWR3ZDc5aFFMV19wcVJPV3JDWmNXa1diM0MyZkY2UjEyNFpYNzYtRDVrRUJtX2RvZjdUTGItejdtZjI3QQ?oc=5",
-          "headline": "Nvidia invests $24 million in L&T's Indian AI venture - Diya TV",
-          "tier": "tier_2_reputable"
+          "source": "Analytics India Magazine",
+          "publisher": "Ridhika Basnet",
+          "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
+          "headline": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
+          "tier": "tier_3_coverage"
         }
       ],
       "corroboration_count": 1,
@@ -95,11 +40,11 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.8143,
+        "composite": 0.8174,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.99,
-        "recency": 0.695,
+        "recency": 0.716,
         "trend_momentum": 0.65,
         "user_preference": 0.5,
         "technical_significance": 0.4
@@ -109,119 +54,97 @@
         "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.81 | India Rel: 0.99 (chennai, indian, india) | Cred: 0.85 | Recency: 0.695",
-      "rank": 2,
+      "ranking_rationale": "Composite: 0.82 | India Rel: 0.99 (chennai, indian, india) | Cred: 0.85 | Recency: 0.716",
+      "rank": 1,
       "explanation": "Bajaj Finserv Invests $2 Million in.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Nvidia acquires 14.04% stake in",
-      "raw_headline": "Nvidia acquires 14.04% stake in L&T subsidiary LTN Compute for ₹218.6 crore to boost AI infrastructure in India - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVFRaMjVqN2lzZEplRzh6U2xuYXdVV0N2S21LdVhKSFVRQkgycDQycW40WFZzSG1tRzBpdFlHbDg1S1p3NXBYV0FrTmQ4NlFBWTR1c1dhbGF0QnYzZ2p6WUtJcXFLNnVmb1g0X0wzYUVncVo5Ni1fVDVJLXg5bkU2QmxYZUhLY01GdHBmR3hIMXdlckE0N1FydW9FR0h1dVJ1SUZBemRtUUxrVktUaUd2TWU3blZKYUdud0M1SU5lSk85cnBxZ09TOXRPNGdldndQVjNpMUZJcVU5cHhXNnZ5Y21nRmFRaTNNVW1CQWFrc9IB9AFBVV95cUxPUkFxQjRIc282UUZhVkMtUk1WZFl3clc3ZS1fVldFeUJuYXRmSEFCOUU4SXctdzhzUDg1QmNBa0VtQzVxUGEzSC02cDRyaUMzWGNxNDh4VkoyM2pfWW14S2RNaGxvMXVGWUx3eTdDdmpnT3VuUU44ajExbmNteEJlTWhXTGZnX1JtSTNBaER1QzdvdEhDalJRUGVHSEhMUUZOVzEwUThUeEYxTXRnMl9qMWtlMDlUZk14X3czSHIwYjhGZkxHTE9hcnc2d1N2a0xKbElqU0xfTTJ0MldqTEg4QktnanNLXzBFMTBGNXlLR3hWdzl5?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Livemint",
-      "published_utc": "2026-12-15T03:08:12+00:00",
-      "published_ist": "15 Dec 2026, 08:38 AM IST",
-      "published_timestamp": 1797304092.0,
-      "description": "Nvidia acquires 14.04% stake in L&T subsidiary LTN Compute for ₹218.6 crore to boost AI infrastructure in India Livemint",
+      "headline": "India, Australia and Canada agree",
+      "raw_headline": "India, Australia and Canada agree on action plan for AI, chip design at ACITI leaders' summit in Miami - India TV News",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOZ0NZbjNWRUtCLUtKN1UxMHQzeG9EXzAzTG9Ec0c2QVNvdTJfUno1eGxlT3BfWHVjcjQyWDBuNnc1Ui1hX1VVWTZobTdpN05lU25iNjQ2UHFudzFzaEtsV0ZsTWZHT1V4QjJBamRGVG8yUVd1M0EzQUc2bmgxOWo4Q2xrVVJFdHFZM043RzkwUHhnYWlWc2pfTE9XN1o5SXRiNThQT21JMUdzbGw1TDhRQ3ZibXE2Uy1mcjVVb3BvSEEzWHFCaG9kN29PaGpBQVJLclZYei1oX1VHOEVobkw5cC1KU0ZVMmRJUm1WS29yX3dJbDdGcXJ5SVM5UFdpc1lIMTU0S3J1cEV3a0RPY3d5b1VZMi1sUdIBmwJBVV95cUxOTnRpTHRXVTBCeE4zZEh3ZVp3bDMyaS1BN3VIaVR3OG9xMUdCd0FwcFJlTVNPT2tTVFg2ZmtDNmxKYWdjYUNOODBONFl6RmhVNEw5TmdxN0J4SGFXM0FEZkk0V1pMY0FwZzFmTy1QWWJRVFVySVNUdUFadGczTVhscG00d0JsaFhFUVpBdVZOSmFydFB5d241VlZNM3lXTTlibFZ4RWlNd3oxMFV0TFlnb1AxdnQ3Y0JuN0ZUUDhBc19qWW5BYkhvbUFNNU1YM0pTd192WHpZSmwxR2tyZ05VeDgxN01iajZWQ3JlQlE4RnB4WVlSRjFEMW1PanhYajFlejhvTFVVdUFKcXNWTG5pSVF3cGJ0bDRiTF9J?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "India TV News",
+      "published_utc": "2026-12-15T17:45:08+00:00",
+      "published_ist": "15 Dec 2026, 11:15 PM IST",
+      "published_timestamp": 1797356708.0,
+      "description": "India, Australia and Canada agree on action plan for AI, chip design at ACITI leaders' summit in Miami India TV News",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "Semiconductors & Hardware",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [
         {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbnpXd05id0tWZXBRS2M3dm5jNFNDblJ0UUtJRHZ2dlFTa09PSk9qeDNMaGFqRnYzRUxWSHJJdWxfQndqeDEyTk01c2pjSDR5dkJ4ZFFjTUE4SDA1SVM2X05sQWxodHBlbjBIRHpPMEJSaVZNTzlyWnZHdWdUaDdWWmpkWmo1VmhuUmtoX0JFSEtQNGlRc3RRUm1VeEd6VEZMaWExcFFzQmJMeEs3RVZtd0Z3VTJ0cnBVX0pCYThONlE5MTNlemwxRXQ5UmVwOW5wLTZtQVhpUmt1NGVNYkVTamxoN2NtZVU?oc=5",
-          "headline": "Nvidia buys 14.04% stake in L&T's LTN Compute for Rs 218.60 crore to expand AI infrastructure in India - ANI News",
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeGY3M2R4ZHZmN3NiaWlFdVZpNE5kYkRzay1aay1JT1VldUpjMW90ZUxIaUg4dllOVnp5dGVOTW5tNnNTcEtldFRabTg3cXltdzJiSEtZT1Y5d05JclF6Q3B2cmpjMF9CUmpXdEtXVU1UVEZvS19jYkwwUlVTR3NiZjA3RWtLOTZlT3oyd21EcDlvZ185akdTYkhXaHlLdEZKN3l5N25XdHpaTE5lTUpRWXM4eG5IbUR3WlRQZmFzSzY0ZHhYZklRYtIBzwFBVV95cUxNTjRVbkx1Zm9zNkNqRDgxaGV5R29RaVg2VkltaGVzUjRITmR4N3cycFZmSFR4MXI2eXN6T25saUVyRi1NMm1QMjV4d0NZaTNZeUNSY1NiNEVYU0VyeEQ5M0JiNFhSenFQUHM3RHNrWE1kQzY4aEw4RmlYNWNaU0VmdTAydFVmMUZBMk9OVFQ3MllwUXQtOTVtVEp5TTZubjRvbndGY0ZZU18xd2s0ZndLeTRDanM3MEFxS3FNdl80YzlKazNjUHNYdzNrZ3N1NXc?oc=5",
+          "headline": "India, Australia, Canada agree on action plan for AI, chip design: PM Modi",
           "tier": "tier_2_reputable"
         },
         {
-          "source": "Analytics India Magazine",
-          "publisher": "Pihu Yadav",
-          "url": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india",
-          "headline": "NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India",
-          "tier": "tier_3_coverage"
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "News On AIR",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+          "headline": "India, Australia and Canada agree on action plan to boost cooperation in AI and semiconductor innovation - News On AIR",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XVmxONml6ZENKS3pSTUphRUQ4SUVMX292OFpBenlhTTFHbjlBV2JfTUVOajJZeVp6MlFObFlTdnRXa0M1TnJVaXhDWnA4WnI4ZFYwcmJIS2ZwakhudDc4Wmd4UXA4cWM?oc=5",
+          "headline": "India, Australia and Canada Join Forces on AI and Semiconductor Development - The 420.in",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Dainik Jagran MP CG",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXIzMkFJRTRfdjBUSVZUNU1NMVJFcE1mNnhqckZHTWI2bkhTZVRkdmZJQU5SalJod3lxRGVEYzNUczUxOVRTYTk2ZVZNRWRvSS1JdmR0NWMxZzlkRTBUcDlZWkhoNHgtRzZya3RRZGpGdVNNSWxyb3VyUzRUTEdEaXBSSmZ0S1ZOUm5DUERSUEpDWDJaS3ZKRXBEcUt6TFJhRjdCRUNiM3pTT01KNlp1VlNUel9paTFQZlRQdEM2TkJPUQ?oc=5",
+          "headline": "India, Australia and Canada Plan AI and Semiconductor Cooperation - Dainik Jagran MP CG",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Utkarsh Classes",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFFnUENMNXVzd0ZjWUZIMGJ6YTZsdkFXNlRYcFMtRmJTQTZqSUYxYlh0QWFuWXhiT19XVmpqX0Uxa3BMVmR0cDN1U0p0bUEycWY1Szl0WnFjd0JxbXhnS3B3Yk1PLS1tQ2V1RXhVRTRrQUlVNHhseTV5ZnhBT0REYkFlbk8tSFV1RmZXQnNtYUJaVXBPMUxROFJ1T3p6UjRfRGhiUkJHWVZ0c0lYaXFnWXl6b0VPU1dZLW9udjR4bEFHTjhNYUZNbUhQWkY?oc=5",
+          "headline": "India, Australia & Canada Launch AI and Semiconductor Action Plan - Utkarsh Classes",
+          "tier": "tier_2_reputable"
         }
       ],
-      "corroboration_count": 2,
-      "cluster_size": 3,
+      "corroboration_count": 5,
+      "cluster_size": 6,
       "verification_status": "Corroborated (Multi-Source)",
       "credibility_score": 1.0,
       "evidence_strength_score": 0.9,
       "is_eligible": true,
-      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "verification_rationale": "Corroborated across 6 independent news organizations.",
       "scores": {
-        "composite": 0.7878,
+        "composite": 0.8075,
         "credibility": 1.0,
         "evidence_strength": 0.9,
         "india_relevance": 0.63,
-        "recency": 0.602,
-        "trend_momentum": 0.85,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
+        "recency": 0.578,
+        "trend_momentum": 1.0,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
       },
       "matched_india_keywords": [
         "india"
       ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.602",
-      "rank": 3,
-      "explanation": "Nvidia acquires 14.04% stake in.",
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.578",
+      "rank": 2,
+      "explanation": "India, Australia and Canada agree.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Decoding the kitchen with data:",
-      "raw_headline": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
-      "url": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece",
-      "source": "The Hindu - Technology",
-      "publisher": "The Hindu - Technology",
-      "published_utc": "2026-12-15T05:39:05+00:00",
-      "published_ist": "15 Dec 2026, 11:09 AM IST",
-      "published_timestamp": 1797313145.0,
-      "description": "Ahead of the eighth Symposium on Computational Gastronomy, professor Ganesh Bagler shares how databases like RecipeDB and FlavorDB, alongside AI Chef Ruchira and cooking prototypes, are using algorithms to reimagine how India cooks and eats",
-      "tier": "tier_2_reputable",
-      "category": "India Tech & AI",
-      "is_india_focused": true,
-      "raw_feed_url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (The Hindu - Technology).",
-      "scores": {
-        "composite": 0.7847,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 1.0,
-        "recency": 0.648,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "iit",
-        "delhi",
-        "indian",
-        "india"
-      ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 1.0 (iit, delhi, indian, india) | Cred: 0.85 | Recency: 0.648",
-      "rank": 4,
-      "explanation": "Ahead of the eighth Symposium.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "India and UK convene 14th",
-      "raw_headline": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today - Press Information Bureau",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSzYwTnVMdDhHT1hvVVJJa1Q2VHdVa3NlUk5yRHZDMl94TEgydV9MWF9jTU5TQVFfTHZzZUNhU3N4NGRUbGtLemhNeTlJQzB4eGVnYmVQSlNjR3pfNTY2VnZkNEYwaUJ0NkNDcThmREhuaFpmaldxMVFxZ3RmZTNjMkNmaw?oc=5",
+      "headline": "Tata Power sets up India's",
+      "raw_headline": "Tata Power sets up India’s first energy GCC in Bhubaneswar - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUIwc01WcGpUZUkyb1JqSFZyXzQ4SlFkUXJ3OUN1Tmx0bTRDdndQODlvUUxIYkdlWHpvejZCQ2d2Q0xxeW9mN3UzcjBnSnViUFN3czkydU55U0M4enZ3MjMzTkt2eXNRX0hMVUFtcm1lX0RaV2NsRk94YXZNaFhLMEFvWi1xMUUyWXpkS2xwSDFTNldGNk8yV0pfcVYwdlN4RS0tU1h4endCMU55QnlHekRxUDBXME3SAcQBQVVfeXFMT0lxZjl2YnZvYTljcnp3emFzazFWTVhsd2VmbmRyVFd4d3pGWDZIWHVlZnlQTl9oekNFcVhPempoVlFoVW82UkdHNzN5dndOelNkT0ZMOEpHakY2dFF1bWFpTk5oelQyckxmMm9iVWJ5SXpIVTEzUGozVlJSUTRwcThMNVNhWHhvWHNEX013MUZXdXBVUS01WjNjYUtUNGw0TFZsMEsxRWd5NVRsZTFnZjdwZlM2YTRpa0x0QjBkSlZNdTVfMw?oc=5",
       "source": "Google News: India Artificial Intelligence",
-      "publisher": "Press Information Bureau",
-      "published_utc": "2026-12-15T16:00:51+00:00",
-      "published_ist": "15 Dec 2026, 09:30 PM IST",
-      "published_timestamp": 1797350451.0,
-      "description": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today Press Information Bureau",
+      "publisher": "The New Indian Express",
+      "published_utc": "2026-12-16T03:32:55+00:00",
+      "published_ist": "16 Dec 2026, 09:02 AM IST",
+      "published_timestamp": 1797391975.0,
+      "description": "Tata Power sets up India’s first energy GCC in Bhubaneswar The New Indian Express",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -235,244 +158,212 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7711,
+        "composite": 0.8001,
         "credibility": 0.85,
         "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.874,
+        "india_relevance": 0.99,
+        "recency": 0.767,
         "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "tata",
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.99 (tata, indian, india) | Cred: 0.85 | Recency: 0.767",
+      "rank": 3,
+      "explanation": "Tata Power sets up India’s.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "India Hosts First ACITI Leaders'",
+      "raw_headline": "India Hosts First ACITI Leaders’ Summit in Miami, Focus on AI, Semiconductors - DD News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXY3YjRfc1huS3lJM0NIblpIMDkzSFU1TGtwNzlweElFQXg5alVBbkFKU3lIeVNJenlpSk1pZjBXeUFwc2M0TzFFV201VG5aV0ZnSEJSY0JlMHpRQ0l5Wi1tN28yOVdwX0N5M1BpOUxLTlVuTElaQ0NmWEdfMzlSWFJqRFNQS1RnM3l5Z2k0OGl5cUpNU2E3QVNyVkNaYzRMSlE?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "DD News",
+      "published_utc": "2026-12-15T17:40:45+00:00",
+      "published_ist": "15 Dec 2026, 11:10 PM IST",
+      "published_timestamp": 1797356445.0,
+      "description": "India Hosts First ACITI Leaders’ Summit in Miami, Focus on AI, Semiconductors DD News",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Adda247",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN1VCM2EzNDE3S0ZBR1d2QWQ3M0tWYmN6VENsUi1Wb1JGUVE4a0dtVng5QnJ3T2tTamxIdkVYRnVYX1Y3YXVLazI4bFFoQWkyQkxMTDM1bjByQmJGOG9pXzFQemozNWtWTDE4ekppMHBUOHB4bG9XRUNleUplSFhGb1FsV3JneWdrRVJfa3lRbTAtNnM3MEIxbUR0ZXI3dUh4ZVo0Vjhhd3hTZGhmUTlKVFpB?oc=5",
+          "headline": "India Hosts First ACITI Leaders' Summit in Miami: Key Outcomes and Initiatives - Adda247",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSTB5Y3JLVEwwRGEyd2lIR3ZPMTRxd0NCc0xqNGxubkZBa1BvRnl2d3JRMThFbGdSWWJmemZib1l4VzFiTjA2VkhlOUFJOFNrTTZBNFhtWUFtYm96bW9EdnlNeTRudzlNT1dhWFVPNUtGT085RUZBdF9YUWJyQXhtM2Jwd25pRlVIdEh3aWdRejBkLWRmSWhJT1Q0VUNkdHN1NlpBVEtORUVWWnExZHlkQjZjMzlsajZjdWI3LXo2VFJkc2RUSFN4dUN0Nm5jQ3ZtTklwUdIB4gFBVV95cUxQYi1UWk55VWhYTHZxbG96Mnh0b3RUUHB1TkN5cTFhaXJqNy1kakN4WmFPeEU3QldDZVVKdFhoNzVYYm1DNlUyQzV2cV9WaWtaNk5WTHRDY0Z3b000dDZtUjRLSjVrR0RfZmJjSmlGTE1GS0JIdHFpalU4ZmwyT240aHprYzVRb1dUcXl2NmRkM3VFRTlwU0drY1VILXlWQ3RsVjJuMnVpQTNER3VEa3dPdF8wdGxQZzY0OEd6d0dqbVRvN2EyTlNLNmtyNDZEUTA4WEVNUXpLd0ZXT0E1dk1vUTVR?oc=5",
+          "headline": "India hosts first ACITI summit in Miami, PM Modi proposes trilateral innovation platform - The New Indian Express",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Revoi.in",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGxvNTF3MVVWOVY4SlBkMUVpN2I2dE92Q3RlSWZzdWlSY3J2R2pQc09UNHAwaTNSbGttTDBaRE5fNWJxSkdMX0t1bU9mRXRoYWdGaXFlOWZ4eU8yQ1U3Unk3ZmtiQmVUbkJiS0VlTVJEb0lqWlZNLUZZRlBYVDhhTFZyV2pQdEhINDRYUWdYdUxoQndnVnRXY1FJcHVJRDQ1aFlyVDV3bkJhUXZKVWt3VG14S3Qxa21LdmVaMHZjRHItaWZSOG5EeEh3?oc=5",
+          "headline": "India hosts first ACITI Leaders' Summit in Miami to boost trilateral cooperation in critical technologies - Revoi.in",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 3,
+      "cluster_size": 4,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 4 independent news organizations.",
+      "scores": {
+        "composite": 0.7991,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.577,
+        "trend_momentum": 1.0,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.577",
+      "rank": 4,
+      "explanation": "India Hosts First ACITI Leaders’.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "InDIM: Compact Encoders for Indian",
+      "raw_headline": "InDIM: Compact Encoders for Indian Languages",
+      "url": "https://arxiv.org/abs/2612.23664",
+      "source": "arXiv Computation and Language",
+      "publisher": "Sudalai Rajkumar, Sairaam Varadarajan",
+      "published_utc": "2026-12-16T05:00:00+00:00",
+      "published_ist": "16 Dec 2026, 10:30 AM IST",
+      "published_timestamp": 1797397200.0,
+      "description": "arXiv:2612.23664v1 Announce Type: new Abstract: Indian-language text arrives in native scripts, in Latin-script romanization and mixed with English, yet most Indic encoders are trained mainly on native-script text and spend most of their parameters on large vocabularies. We present InDIM-small, a 32M-parameter encoder for 12 Indian languages and English. It pairs a 128K-piece Unigram tokenizer, built for native, romanized and code-mixed text, with a factorized 128-dimensional embedding that keeps the large vocabulary cheap. We initialise it from mmBERT-small and continue training on Indian-lan",
+      "tier": "tier_1_primary",
+      "category": "LLMs & NLP",
+      "is_india_focused": false,
+      "raw_feed_url": "https://rss.arxiv.org/rss/cs.CL",
+      "corroborating_sources": [
+        {
+          "source": "arXiv Computation and Language",
+          "publisher": "Chaitali Dangarikar, Arnab Bhattacharya, Hrishikesh Terdalkar, Karthika N J, Pramit Bhattacharyya, Ganesh Ramakrishnan, Shubhangi Agarwal, Ramamurthy S, Chethana K L, Annarao Kulkarni, Srinidhi Balasubramanian, Krishnapriya P S, Pallabi Chowdhury",
+          "url": "https://arxiv.org/abs/2612.24850",
+          "headline": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
+          "tier": "tier_1_primary"
+        }
+      ],
+      "corroboration_count": 1,
+      "cluster_size": 2,
+      "verification_status": "Verified (Primary Source / Paper)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 1.0,
+      "is_eligible": true,
+      "verification_rationale": "Direct primary publication, institutional release, or peer-reviewed archive.",
+      "scores": {
+        "composite": 0.795,
+        "credibility": 1.0,
+        "evidence_strength": 1.0,
+        "india_relevance": 0.54,
+        "recency": 0.8,
+        "trend_momentum": 0.65,
         "user_preference": 0.5,
         "technical_significance": 0.4
       },
       "matched_india_keywords": [
-        "delhi",
+        "indic",
+        "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (delhi, india) | Cred: 0.85 | Recency: 0.874",
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.54 (indic, indian, india) | Cred: 1.0 | Recency: 0.8",
       "rank": 5,
-      "explanation": "India and UK convene 14th.",
+      "explanation": "arXiv:2612.23664v1 Announce Type: new Abstract: Indian-language text arrives.",
       "summary_method": "Rule-based Extractive"
     }
   ],
   "research_metadata": {
-    "total_raw_fetched": 1485,
-    "total_after_lookback": 1263,
-    "canonical_events_count": 1063,
-    "eligible_events_count": 1063,
+    "total_raw_fetched": 1057,
+    "total_after_lookback": 838,
+    "canonical_events_count": 705,
+    "eligible_events_count": 705,
     "rejected_events_count": 0,
     "duplicate_groups": [
       {
-        "canonical_headline": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+        "canonical_headline": "How Far Can Associative Learning Take a Pretrained Language Model?",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Jiawei Liu, Can Chen, Zhuo Li, Yujie Zheng, Shenglin Wang, Jiaqian Wang, Yucong Huang, Keyu Chen, Wentian Qin, Bo Tang, Muning Wen, Ying Wen"
+          "Mohammed Mazin, Mishal Muneer"
         ]
       },
       {
-        "canonical_headline": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+        "canonical_headline": "Finding scientific opportunities for artificial intelligence",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Zhiyu Li, Pengfei Chen, Kaiwen Duan, Lingxi Xie, Jiannan Ge, Xinyue Huo, Dianmo Sheng, Qi Chu, Tao Gong, Nenghai Yu, Qi Tian"
+          "The Hindu - Technology"
         ]
       },
       {
-        "canonical_headline": "Evaluation Framework of Mathematical Reasoning in Vision and Language Models",
+        "canonical_headline": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Fares Antaki, Sean T. Berkowitz, Ariel Yuhan Ong, Mertcan Sevgi, Renaud Duval, Danny A. Mammo, Sumit Sharma, Sunil K. Srivastava, Roxanne Crosby-Nwaobi, Pearse A. Keane, Yih Chung Tham, Ophthalmology SDBench Study Group"
+          "Weiye Hu, Baijun Chen, Zhangzheng Tu, Chen Jing, Zeming Yang, Zihuan Peng, Zanxin Chen, Yuhao Wang, Shengfang Zhai, Zihan Yang, Jiaheng Zhang, Mingyu Ding, Weinan Zhang, Xiaokang Yang, Yao Mu"
         ]
       },
       {
-        "canonical_headline": "Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation",
+        "canonical_headline": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Zerui Wang, Qinghao Hu, Hanjing Wang, Haojie Duanmu, Haoran Xu, Jihu Guo, Xingcheng Zhang, Dahua Lin, Peng Sun, Rong Chen"
+          "Qiang Yu, Chuanyi Liu"
         ]
       },
       {
-        "canonical_headline": "A Sequence Modelling Approach for Efficient Uncertainty Quantification for Large Language Models",
+        "canonical_headline": "Proxy OPD: On-Policy Distillation with Transferable Relative Proxy Update for Large Language Models",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Xiang-Jun Ou, Shuang Liang, Xin-Yu Hu, Rong-Hao Huang, Jing Wang, Shao-Qun Zhang"
+          "Xiaocheng Lu, Hualei Zhang, Shuhan Guo, Jie Zhang, Xiaoyi Pang, Jian Liu, Haoxi Li, Bohai Gu, Haoxuan Che, Jingcai Guo, Song Guo"
         ]
       },
       {
-        "canonical_headline": "RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "InDIM: Compact Encoders for Indian Languages",
+        "source": "arXiv Computation and Language",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Junle Li, Weijian Deng, Hehe Fan"
+          "Chaitali Dangarikar, Arnab Bhattacharya, Hrishikesh Terdalkar, Karthika N J, Pramit Bhattacharyya, Ganesh Ramakrishnan, Shubhangi Agarwal, Ramamurthy S, Chethana K L, Annarao Kulkarni, Srinidhi Balasubramanian, Krishnapriya P S, Pallabi Chowdhury"
         ]
       },
       {
-        "canonical_headline": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Tejas Vaidhya, Gaurav Sahu, Ishita Sanjay Hiremath, Irina Rish"
-        ]
-      },
-      {
-        "canonical_headline": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "source": "TechCrunch AI",
         "duplicates_merged_count": 2,
         "corroborating_publishers": [
-          "Yifei Li, Zhehao Yin, Jie Yan, Zhensu Sun",
-          "Jonas Schr\\\"oder, Jonas Schweisthal, Markus Weinmann, Oliver M\\\"uller, Stefan Feuerriegel"
+          "The Financial Express",
+          "Shrishti Bisht"
         ]
       },
       {
-        "canonical_headline": "Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "New York Times signs expanded AI content deal with Google",
+        "source": "Economic Times Tech & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Wenxuan Wang, Wenhao He, Congqi Cao, Xuelin Qian"
+          "Emma Roth"
         ]
       },
       {
-        "canonical_headline": "Probe-Guided Reinforcement Learning for Vision-Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 6,
-        "corroborating_publishers": [
-          "DoYoung Kim, Changkyu Choi, Ad\\'in Ram\\'irez Rivera, Jee-Hyong Lee",
-          "Jiajun Fan, Qinglong Zheng, Ziwen Wang, Bangji Yang, Neil He, Ruihan Guo, Chaoran Cheng, Ge Liu",
-          "Shihang Zhang, Mingjin Kuai, Ye Wei, Zhen Zhang, Yiming Wu, Wei Ji",
-          "Matteo Gabburo, Daniela Baiamonte, Stefano Simonazzi, Silvia Gardini, Sean Cesare Lazzeri, Andrea Zugarini",
-          "Yifan Bao, Jun Hao Liew, Yihao Ang, Anthony K. H. Tung, Xu Liu, Taha Aksu, Hanshu Yan, Doyen Sahoo, Silvio Savarese, Junnan Li",
-          "Chengwei Zhou, Zhaoyan Jia, Massoud Pedram, Gourav Datta"
-        ]
-      },
-      {
-        "canonical_headline": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li, He Wang, Ling Li, Bo Peng, Yuxuan Liu, Lifeng Sun"
-        ]
-      },
-      {
-        "canonical_headline": "Domain-Specific Robustness Evaluation of Vision-Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Chunze Yang, Yutong Luo, Qidong Liu, Jiaqi Wang, Yongqi Liang, Jiusong Ge, Lei Wu, Di Zhang, Jiashuai Liu, Ni Zhang, Zeyu Gao, Xian Wu, Chen Li"
-        ]
-      },
-      {
-        "canonical_headline": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Jacob Cole, Martin Dimakis, Victor Barres, Cindy Yang, Aravind Selvan, Daniel Babalola, Bertie Vidgen, Edward J. Hu, Jason Wei"
-        ]
-      },
-      {
-        "canonical_headline": "Fish Audio Realtime1-Mini Technical Report",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "HojoAI Team"
-        ]
-      },
-      {
-        "canonical_headline": "M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Liangrui Li"
-        ]
-      },
-      {
-        "canonical_headline": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 2,
-        "corroborating_publishers": [
-          "Fatemeh Khadem, Sajad Mousavi, Yi Fang, Yuhong Liu",
-          "Rongchuan Mu, Zexin Wang, Qianyu Wang, Jiafeng Liang, Haoyuan Xu, Zhenyu Hu, Zhihao Zhu, Yaqi Li, Chenxing Li, Liqun Liu, Ming Liu"
-        ]
-      },
-      {
-        "canonical_headline": "Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yujie Feng, Yueheng Sun, Wei Yu, Qiyao Peng"
-        ]
-      },
-      {
-        "canonical_headline": "GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Arpan Phukan, Gopendra Vikram Singh, Avinash Kumar,  Suruchi, Shibam Pharikal, Samarjit Santra, Asif Ekbal"
-        ]
-      },
-      {
-        "canonical_headline": "Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Wenhui Sun, Ming Zhao, Jianhua Lu"
-        ]
-      },
-      {
-        "canonical_headline": "ReasonCast: Towards Explainable Time Series Forecasting with Reasoning",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Xiaoyu Tao, Mingyue Cheng, Ze Guo, Shuo Yu, Yaguo Liu, Qi Liu, Shijin Wang"
-        ]
-      },
-      {
-        "canonical_headline": "Worldviews in Large Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 4,
-        "corroborating_publishers": [
-          "Rachel C. Metzgar, Geoff Keeling, Winnie Street",
-          "Uma Gayatri Kothuri, Hemant Tilwani, Deepa Tilwani, Manas Gaur",
-          "Qimiao Gao, Zhiyu Fan, Zaizhu Han, Yanchao Bi, Jixing Li",
-          "Ziming Luo, Zonglin Yang, Zexin Xu, Wei Yang, Xinya Du"
-        ]
-      },
-      {
-        "canonical_headline": "Deterministic Policy Gradient for Reinforcement Learning with Continuous Time and Space",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Haojun Chen, Zili Zou, Chengdong Ma, Yaoxiang Pu, Haotong Zhang, Chenrui Xie, Yuanpei Chen, Yaodong Yang"
-        ]
-      },
-      {
-        "canonical_headline": "SN-EDA: Skew-Normal Estimation of Distribution Algorithms",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Jun Zhang, Tong Qian, Weijie Yu"
-        ]
-      },
-      {
-        "canonical_headline": "UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-        "source": "TechCrunch AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Economic Times Tech & AI"
-        ]
-      },
-      {
-        "canonical_headline": "Perplexity raises at $35B valuation with participation from Nvidia",
-        "source": "TechCrunch AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Siddharth Jindal"
-        ]
-      },
-      {
-        "canonical_headline": "Apple delays some AI smartwatch features over privacy concerns",
+        "canonical_headline": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
         "source": "Economic Times Tech & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
@@ -480,84 +371,35 @@
         ]
       },
       {
-        "canonical_headline": "Google launches Gemini AI assistant to handle emails and errands",
+        "canonical_headline": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners: report",
         "source": "The Hindu - Technology",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Livemint AI & Technology"
-        ]
-      },
-      {
-        "canonical_headline": "Musk's SpaceX faces mass litigation over AI-generated child sexual abuse images",
-        "source": "The Hindu - Technology",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Economic Times Tech & AI"
-        ]
-      },
-      {
-        "canonical_headline": "Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report - ANI News",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Livemint AI & Technology"
-        ]
-      },
-      {
-        "canonical_headline": "Apple iOS 27.3 update adds new Siri AI features but introduces daily usage limits: All you need to know",
-        "source": "Livemint AI & Technology",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Indian Express"
-        ]
-      },
-      {
-        "canonical_headline": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-        "source": "Economic Times Tech & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
           "ET Telecom"
         ]
       },
       {
-        "canonical_headline": "Nvidia acquires 14.04% stake in L&T subsidiary LTN Compute for ₹218.6 crore to boost AI infrastructure in India",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 2,
-        "corroborating_publishers": [
-          "ANI News",
-          "Pihu Yadav"
-        ]
-      },
-      {
-        "canonical_headline": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
-        "source": "Inc42 Indian Startups & AI",
+        "canonical_headline": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
+        "source": "Livemint AI & Technology",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Gaurav Bagur"
+          "Business Standard"
         ]
       },
       {
-        "canonical_headline": "[Update] Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
-        "source": "Inc42 Indian Startups & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Shrishti Bisht"
-        ]
-      },
-      {
-        "canonical_headline": "India includes GPUs, data centre gear in proposed $500 billion US procurement plan - electronics.economictimes.indiatimes.com",
+        "canonical_headline": "MeitY-backed centre in Dehradun to help startups build indigenous Industry 4.0 technologies - ANI News",
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "electronics.economictimes.indiatimes.com"
+          "Livemint AI & Technology"
         ]
       },
       {
-        "canonical_headline": "India Hosts First ACITI Leaders' Summit in Miami, Focus on AI, Semiconductors - DD News",
+        "canonical_headline": "Anthropic says it has more AI agents at work now, outnumbering employees by 8:1 - ANI News",
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "India TV News"
+          "Siddharth Jindal"
         ]
       },
       {
@@ -565,15 +407,86 @@
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Diya TV"
+          "Ridhika Basnet"
         ]
       },
       {
-        "canonical_headline": "From oil to AI, Piyush Goyal maps vision of India-US ties - IANS LIVE",
+        "canonical_headline": "Ex-Peak XV MDs' Mettle Capital Launches $335 Mn Maiden Fund",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ridhika Basnet"
+        ]
+      },
+      {
+        "canonical_headline": "GrowthCap Ventures Launches ₹1,000 Cr Fund II To Back Deeptech, AI & Fintech Startups",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Yukta Baid"
+        ]
+      },
+      {
+        "canonical_headline": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
+        "source": "Analytics India Magazine",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anne Florentyna"
+        ]
+      },
+      {
+        "canonical_headline": "India, Australia and Canada agree on action plan for AI, chip design at ACITI leaders' summit in Miami - India TV News",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 5,
+        "corroborating_publishers": [
+          "The Hindu",
+          "News On AIR",
+          "The 420.in",
+          "Dainik Jagran MP CG",
+          "Utkarsh Classes"
+        ]
+      },
+      {
+        "canonical_headline": "AI hiring in India rises 29% in 2026 despite flat IT sector recruitment: Report - Devdiscourse",
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "The Statesman"
+          "Lokmat Times"
+        ]
+      },
+      {
+        "canonical_headline": "India Hosts First ACITI Leaders' Summit in Miami, Focus on AI, Semiconductors - DD News",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 3,
+        "corroborating_publishers": [
+          "Adda247",
+          "The New Indian Express",
+          "Revoi.in"
+        ]
+      },
+      {
+        "canonical_headline": "India and UK convene 14th Economic and Financial Dialogue (EFD) at New Delhi today - Press Information Bureau",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Press Information Bureau"
+        ]
+      },
+      {
+        "canonical_headline": "Meta Muse arrives in India: What it can do, subscription price and how to use it - News9live",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hans India"
+        ]
+      },
+      {
+        "canonical_headline": "Australia, Canada and India Set AI and Chip Design Priorities - TOKENPOST",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "The Indian Express",
+          "Goa Chronicle"
         ]
       },
       {
@@ -582,11 +495,11 @@
         "duplicates_merged_count": 2,
         "corroborating_publishers": [
           "Press Trust of India",
-          "The Hindu"
+          "FlipItMoney"
         ]
       },
       {
-        "canonical_headline": "Press Release: Blake Moore Introduces Bipartisan Bill to Expand Medicare Access to Breakthrough Medical Devices - Quiver Quantitative",
+        "canonical_headline": "Press Release: Bilirakis and Bipartisan House Members Introduce Bill to Speed Medicare Access to Breakthrough Devices - Quiver Quantitative",
         "source": "Google News: AI Breakthroughs & Models",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
