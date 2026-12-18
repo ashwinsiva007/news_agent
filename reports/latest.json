@@ -2,97 +2,47 @@
   "status": "success",
   "project_name": "AI Morning Research Agent",
   "schedule_time": "07:00 AM IST",
-  "report_date": "2026-12-17",
-  "generated_at_ist": "17 Dec 2026, 01:01 PM IST",
+  "report_date": "2026-12-18",
+  "generated_at_ist": "18 Dec 2026, 12:25 PM IST",
   "story_count": 5,
-  "briefing_word_count": 51,
+  "briefing_word_count": 58,
   "word_limit_status": "Passed",
   "lookback_period_hours": 24,
   "stories": [
     {
-      "headline": "Bajaj Finserv Invests $2 Million",
-      "raw_headline": "Bajaj Finserv Invests $2 Million in Indian AI Startup Soket AI - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8taWhNUUtaQnlLRzQzd0xMc3laQ0pZcjFzNjFPdGQ5VFE5TGxHbGZTWklGOGpsVmRfdXZaSTFWQ3RXU05pY0ZvMVg1SDBjZ3RvdjU2eVNqUkZkMU12R2R0TUhmVGNqdld1Mm1ENU1IeVVCUFU?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "LiveChennai",
-      "published_utc": "2026-12-16T16:59:27+00:00",
-      "published_ist": "16 Dec 2026, 10:29 PM IST",
-      "published_timestamp": 1797440367.0,
-      "description": "Bajaj Finserv Invests $2 Million in Indian AI Startup Soket AI LiveChennai",
+      "headline": "Chennai-based InCore Semiconductors raises funding",
+      "raw_headline": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP - Indian Startup News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1ETjlWekU3UkF1TUZXV1NyN2doaVd5ektZc0dsSlVsRzl3Z3F5T2Z5MVZYTWF2M3p3M1B4YVBiSW00ZW5Rb1M2OVV3TlZfeUUxMUk3MjZ0S3Q1c19qLTBBd21oN05XMzRncXJfTWpFNjhOSUlzZWtYUklINEJwZWJnTUo5X2FoRTdUX3pSMEsyNkRPdU1RazV0Qk8tSlZES2s3UGxhQlNfdGJ2Zk1QdExuRU51cnB5UW9aZmxKTjJ5djlvMUlHSkhkT0diTmI1NGE2WVZR0gHWAUFVX3lxTE1GTUROOVZ6RTdSQXVNRldXU3I3Z2hpV3l6S1lzR2xKVWxHOXdncXlPZnkxVlhNYXYzenczUHhhUGJJbTRlblFvUzY5VXdOVl95RTExSTcyNnRLdDVzX2otMEF3bWg3TlczNGdxcl9NakU2OE5JSXNla1hSSUg0QnBlYmdNSjlfYWhFN1RfelIwSzI2RE91TVFrNXRCTy1KVkRLazdQbGFCU190YnZmTVB0TG5FTnVycHlRb1pmbEpOMnl2OW8xSUdKSGRPR2JOYjU0YTZZVlE?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Indian Startup News",
+      "published_utc": "2026-12-17T11:31:28+00:00",
+      "published_ist": "17 Dec 2026, 05:01 PM IST",
+      "published_timestamp": 1797507088.0,
+      "description": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP Indian Startup News",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "Semiconductors & Hardware",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [
         {
-          "source": "Analytics India Magazine",
-          "publisher": "Ridhika Basnet",
-          "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
-          "headline": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
-          "tier": "tier_3_coverage"
-        }
-      ],
-      "corroboration_count": 1,
-      "cluster_size": 2,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.8086,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.99,
-        "recency": 0.657,
-        "trend_momentum": 0.65,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "indian",
-        "india",
-        "chennai"
-      ],
-      "ranking_rationale": "Composite: 0.81 | India Rel: 0.99 (indian, india, chennai) | Cred: 0.85 | Recency: 0.657",
-      "rank": 1,
-      "explanation": "Bajaj Finserv Invests $2 Million in.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "India leads global AI talent",
-      "raw_headline": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
-      "url": "https://www.livemint.com/technology/india-leads-global-ai-talent-pool-with-7-29-lakh-professionals-ahead-of-us-and-china-report-11797412061774.html",
-      "source": "Livemint AI & Technology",
-      "publisher": "Livemint AI & Technology",
-      "published_utc": "2026-12-16T09:07:41+00:00",
-      "published_ist": "16 Dec 2026, 02:37 PM IST",
-      "published_timestamp": 1797412061.0,
-      "description": "India has emerged as the world's largest artificial intelligence (AI) development talent hub, with approximately 7.29 lakh professionals, ahead of the United States and Mainland China, according to a report by CBRE.",
-      "tier": "tier_2_reputable",
-      "category": "India Tech & Economy",
-      "is_india_focused": true,
-      "raw_feed_url": "https://www.livemint.com/rss/technology",
-      "corroborating_sources": [
-        {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcGJYM2F0ZjBzcV9vYzV1Tm94ay1YUnlMd0pCbjk2dnQydDFlbHJCbk9zWkt1MFVJMkdVY3kyY1RBRTJvVVItcFRPWlJGbXhsdmx0UU92Z3VTZ1VjS0REb3pXeGVoTDlHbWVTeFVxanFTX0RlZFhoYnlVd1RqbWFqek5uZktRUFVOTWNRM2g1OVFpLWlyXzFPZjg2OVhQSGU4R3BpLVpMVTN0UVFTdFJNX1R2bWVoX3R3T2w2bEIwd2ZXWFRIWjNiT2tRdWppSlB4X3hqWXdGanU3MnF4bGtfbUxEZGREZ9IB6wFBVV95cUxOenNQelJrUXBBd0h5MVFLVEt5ODJGeHdEWmozVjhMd0hGQlhEQzJ3UkxaQ2VBV3FpUl9MTmxXQXBOMzZ6a19MMEVPWDNWWTRkZExaSmZ1VVZZaGhQeXlobzlvN3k3YVI4YzUtelF6dW9SZDJibTc2THRJay00LTJpRFlhcFVQLUphYjNmZEhDOXo4NzVzWklmYll4OFpMTGQ5b0k3emJBNjR4MVV1LUdZWHlSQXJUVnNrYzctZEQzTjBnLWtiTnVfdnBkYjVObTA0X09wWmRPbjdibjJ1UG1tVUp2dkhuUjdmaEpr?oc=5",
-          "headline": "India has world's largest AI talent pool with 729,100 professionals: CBRE - Business Standard",
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "CXO Digitalpulse",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzlrdWpWTXU5YnRMYkRBbjVRR1k0NHBsUGMwRnBYMXpRc1pybUJYWFA5RzJGV0tNQ3dYV0dmOEtqRWF6Z0ItWGU5ekwwMW5ZTUxBSF9WVnh0QkNFQTJrdXFlcmlPS2VGYUVzYXptZVBIOEg1bk5oZlZhS1Q1RFZzOTl0MU1aR29YRDAwQ1VOT0ZxQmg2NWNtbWItMnZnQjlRay1kV2VjWElFWmFQaHlxZHZoWWdVTmRiQkVR?oc=5",
+          "headline": "InCore Semiconductors Raises Series A to Expand RISC-V and AI Chip Design Capabilities. - CXO Digitalpulse",
           "tier": "tier_2_reputable"
         },
         {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0RRd19vR2liSDRnaDZjZ0dUUEJxc215bXJZMDN0SFY2aGtJUWhlc2xZZW5uVG85OW9Ub0JLamIwYXgxY0JXd0ZWRzJkVmg3Qkk1NHB1QmxvdHlwR1MxUEE1YVpkaEdoNnljbE1qX1Y4ZC1QallnSEJkMDNqVjNycjEzZjd0SUR5ZGNLdWlnalNOdlI3UWxTaVY3UnIzVnFrZ3JLMUxVM3E2eW9aTDhxeF9MMWtnU0hxdzVF0gHCAUFVX3lxTE5fcGp0UFNwQVdxdmJ5MVdFU2xTQTk1cE9KQmRxMF9zc01RQ3RuUi1ac2REcG43NmJNSU5jTzRhRlZZY1JpX203OHRCUVhBMG5Sd2xnRE5fTXNvejVRRXpPd2RyY2FQVXVTN04wcjZmTW56c2ROUy1PZkZxMGR5bTBFcVV2UkdxQ2d0TmhnWmk4b0FXNVFaMHVWV0lvRVpab1RNYWJTOUp5UE9TMFQyelZTUmJJU2VKTm5mZDRYYVcyY193?oc=5",
-          "headline": "India beats US, China to become world's largest AI talent hub: Report - The Financial Express",
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "TradeFlock",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjVWZjBGM0FhU3lqQU5uU3VuTWw5SFVWM3k1ZUJiZ1gyU3hrMDJtakRHQTFXaGRYNXlZc0Rlck1VcHRYbktfTzJ1aGJtN0p0cEFRNlVyeFhrZkhETElRY2ViRF9xYjd1eXJTVTcyVy1CTDk3VzU1YmpUNk1WNjd2WlNnbERZQjFwWTc4?oc=5",
+          "headline": "Incore Raises Series A to Expand RISC-V and AI Chip IP - TradeFlock",
           "tier": "tier_2_reputable"
         },
         {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "BW Businessworld",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZHNRaUNyT2pEWXJqV2h4TC1NN3N5QnJRbG94NTRBTzNpaGxBTnEtekVJQkpIY25FWnMxc2M3c1U5S0hQV0dIM3RhRTBKVVZtZEFQLVNZRnBHY1BJdEluRVVCYkJqamI0WExmb3JHU2tMZVAzcjhVVUdMd2M5cFUtX19tcmNKVUwzc29pVXc3MWM1ZlpqeVQyQlpqenViaWN2LTR5bUo1QTA?oc=5",
-          "headline": "India Leads Global AI Talent Pool With 7,29,100 Professionals - BW Businessworld",
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "TechGig",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5",
+          "headline": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio - TechGig",
           "tier": "tier_2_reputable"
         }
       ],
@@ -104,33 +54,78 @@
       "is_eligible": true,
       "verification_rationale": "Corroborated across 4 independent news organizations.",
       "scores": {
-        "composite": 0.7911,
+        "composite": 0.8964,
         "credibility": 1.0,
         "evidence_strength": 0.9,
-        "india_relevance": 0.63,
-        "recency": 0.524,
+        "india_relevance": 0.99,
+        "recency": 0.571,
         "trend_momentum": 1.0,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
+        "user_preference": 0.665,
+        "technical_significance": 0.7
       },
       "matched_india_keywords": [
+        "chennai",
+        "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.524",
-      "rank": 2,
-      "explanation": "India has emerged as the.",
+      "ranking_rationale": "Composite: 0.9 | India Rel: 0.99 (chennai, indian, india) | Cred: 1.0 | Recency: 0.571",
+      "rank": 1,
+      "explanation": "Chennai-based InCore Semiconductors raises funding.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "IBM Layoffs 2026: 230 Employees",
-      "raw_headline": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market? - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY2hEdjFndXk2MU02WTl2a2xheUItMGpUTmRjZUF5M2R6cVgxWkZUVVRITWpxRllNQnNqdjNsQ3V1NDNVNHk2UWVLZHg4Q2JDZWpmbWdlQzhRbHZ6ek9RekFtb2R0c1E5dGF5dGxrWGFJcWUxMjhWZ2Y4QkVnY0xYWk83cE5lOWZzSmFkR3JIMnpvclVHeUZ4amxnanZWZmxqZlo4OFdHc2Y4MWJMN2RMNExualFvUF95dWI5VzZqT293S19BZ3NPNTVhdHVvQ21XRGtVb2JFWnR5ankyYmh3aWJlenB4UFhhYTFRakd6RjZkOXZya0J6ekg1NE9kQUZZOW91c0hGMkx1XzTSAZICQVVfeXFMUGJHdjduSUtqS0lDbTJNb001QWQyeGZ3eDlpWDMyN25EMG9ocjlhNHo1blpxZnlJMGJaTmx3akNwODRBRU9OSk9yTzIxX0VLN2Q3LW52YXo2a0VMaWlDVWl3ZTF6ZlJIaVR0ZmxrMWhMb001NkxrX0FLeU5CX21fU093aF9FeFNsZTNKNnI1SS10SEhIYk5KT0FyM2xibEFMUTV2bDBnaXV1eFVJTkJZZlNYcXZ3QktzYmVsbEpsZWUxZEJwc1R0eVFhU0NWUVRwNzZJQXF6a1ZiSDNrTEQwMkJkSE1GcWMzWkpBUTM4QWRxM3R2eHNvbXhhdC1nVHBvNFBlTERpUVJxeWNwLU90eFBQZw?oc=5",
+      "headline": "W\\\"uNLP at COILD-INDIC-MT 2026: LoRA-Tuned",
+      "raw_headline": "W\\\"uNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+      "url": "https://arxiv.org/abs/2612.13565",
+      "source": "arXiv Computation and Language",
+      "publisher": "Ravi Kiran Chikkala, Sukannya Purkayastha, Jemsungba Walling, Lennart Keller, Goran Glava\\v{s}",
+      "published_utc": "2026-12-18T05:00:00+00:00",
+      "published_ist": "18 Dec 2026, 10:30 AM IST",
+      "published_timestamp": 1797570000.0,
+      "description": "arXiv:2612.13565v2 Announce Type: replace Abstract: We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-1",
+      "tier": "tier_1_primary",
+      "category": "LLMs & NLP",
+      "is_india_focused": false,
+      "raw_feed_url": "https://rss.arxiv.org/rss/cs.CL",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Verified (Primary Source / Paper)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 1.0,
+      "is_eligible": true,
+      "verification_rationale": "Direct primary publication, institutional release, or peer-reviewed archive.",
+      "scores": {
+        "composite": 0.7944,
+        "credibility": 1.0,
+        "evidence_strength": 1.0,
+        "india_relevance": 0.55,
+        "recency": 0.946,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "sarvam",
+        "indic",
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.55 (sarvam, indic, indian, india) | Cred: 1.0 | Recency: 0.946",
+      "rank": 2,
+      "explanation": "arXiv:2612.13565v2 Announce Type: replace Abstract:.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Shiprocket Accelerates Its AI-First Transformation,",
+      "raw_headline": "Shiprocket Accelerates Its AI-First Transformation, Bringing Intelligent Commerce Infrastructure to Indian SMBs. - CXO Digitalpulse",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUWQwVHBWS0RwREtFMlZzMlh2M1g2bGhVRmtyY0IyUzRrMlhJVXRyUk16RmRvOE93eUlkX1dsem50R25UaUJPRlVIUmdwdGc3Vml2aXFLNFdfeG5BM0F1MFZIU0VVQW1FcWRyZEtKZmRxSXdhdXh3b2ZxYnAzS0VyWHpuOGtBUlNMUldRT09RU01ZVkZOdXNlVVUyeXBtN01jRkNuZ05wanNNTkxNTEEwZVZsX0t3MHhDMGRMMGVsd0xDdmxUQ0laZElELWktVmJsWjJTcHM5cWF3WlE?oc=5",
       "source": "Google News: India Artificial Intelligence",
-      "publisher": "Jagran Josh",
-      "published_utc": "2026-12-17T07:24:02+00:00",
-      "published_ist": "17 Dec 2026, 12:54 PM IST",
-      "published_timestamp": 1797492242.0,
-      "description": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market? Jagran Josh",
+      "publisher": "CXO Digitalpulse",
+      "published_utc": "2026-12-18T06:26:21+00:00",
+      "published_ist": "18 Dec 2026, 11:56 AM IST",
+      "published_timestamp": 1797575181.0,
+      "description": "Shiprocket Accelerates Its AI-First Transformation, Bringing Intelligent Commerce Infrastructure to Indian SMBs. CXO Digitalpulse",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -144,11 +139,11 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7894,
+        "composite": 0.7879,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.996,
+        "recency": 0.986,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
@@ -157,62 +152,21 @@
         "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.996",
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.986",
       "rank": 3,
-      "explanation": "IBM Layoffs 2026: 230 Employees.",
+      "explanation": "Shiprocket Accelerates Its AI-First Transformation.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Year in review: From SBI",
-      "raw_headline": "Year in review: From SBI to Tata Electronics, major cybersecurity breaches in India in 2026 - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRF85SldCLVVHUnZfbmRhaXNqZ1pLX3NPS0tzR1BFV29mRGZKQXZ1ZkNJZ2xxWW9xTDVYSU94dHBKMmh0ZXA2N1N4OVhKV3VLT0ZVTUFBVklfdTBodk9OU3hYN1U3TnUwQ0dEenhmY090OTdLOVU5Sk55allTLTNpYnVTelc3SnZUczVzdThDcFI2M2FERTlTXzVSVzRnZmhNWmhKa1M0MGlLSVlSTmNZazlDcnNzaWtreWFsa0QwWm5icHkxZy1POEFiVFRGeEExUkdqRi05NUhpV3hoNjFMdWpEV3JuVEpLNW50c0tZcWNVM0h1NUtZSjNJRmFqR21LbVHSAYcCQVVfeXFMTjNmUHVicWpsMklRd1BTYWpDSnVNeXJKenJISVphWG5JT21WYXMyeHNuSkNVQUNpNGNRSGU4N1JVaFJjNzZwYkdjNzZ5cTFULVNPY2NadzY5dDJFejF1TGRYUkI0VDh3WkhKdGRJVzNwTnlDeHp3WE12RFZOOVQtbzhSMzl4UXEwVWxWNnQyelZ2NWI1QTZxMVZLdjlSRnVUS01wTF9VUXRDZnh0Yy1UOHhNTHFXdGZZam9nM2xnZ19rZW9QRzBMVW00M1hJU0RNV3VDQ0FxbFR5dFk1dzFXR2YzS0V0alRyMjg3aWk4dU9Ma1FQU0Y3cHlyRWtNT0Zhb0hnZ2VqdHM?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "The Economic Times",
-      "published_utc": "2026-12-17T05:16:54+00:00",
-      "published_ist": "17 Dec 2026, 10:46 AM IST",
-      "published_timestamp": 1797484614.0,
-      "description": "Year in review: From SBI to Tata Electronics, major cybersecurity breaches in India in 2026 The Economic Times",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.7806,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.937,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "india",
-        "tata"
-      ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, tata) | Cred: 0.85 | Recency: 0.937",
-      "rank": 4,
-      "explanation": "Year in review: From SBI.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "Google unveils Gemini Titanium, a",
-      "raw_headline": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWwwWDgwYTJBby1pYUpzUXBIU2VBX2lPenZGOWFvamV3ZDVmaWVkTWxOeWlQM005UDhoNDR0ZEpzQWxlNDA2U2xhaHZXb1lDckw5WS1NcnB1ZGpiRlNmUUtidmRsb2tiZEZremNZcjRVRzYxSENESEQzV2FwSXh2S0YxRWY3U00yY2NRaGQxX1hRSHlxMjZlV3c5TkRpT013RG45YXlHcF9vZlV6TDJ4QlU4MzJ5amR6ZVdwYlRLN05GcGZyWXNMMUx4a9IB0gFBVV95cUxOTHdxNHVRbjd2cFZYbEg5cUZ2enNQM1JWLWRCYzhpUV95QmR6MXpzbGMwTE5XbmZhYmlJLVd4Y0VLUWV1amJCSEJtUkVoN0NKUUU3QkFuTFAxTVpySTdQa0pPeUlMQ3BuWW1ET29Bb181YWxKbVViZ3NoYmNsQ0ZRb29DeWlPSnlHLUgwNXZtR3J1OHJoaFZic1h2TFVoblNHcWVHNi1RU0p3am9VcGJKNFpVMjMxOEJVSzg0clptY1hxWjhnbFF3bjNLY1lPejVzcHc?oc=5",
+      "headline": "Anthropic makes Claude more useful",
+      "raw_headline": "Anthropic makes Claude more useful with voice commands and multilingual support - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVnViQXFfVjIyYzRQUGxXYnBPMjlpZlJCVW9ETG9HUTlaWE14MC1TckNFZGpJQ1ZNRGR2cWQxMjNldkJLZ2xaMFJGTHozNHNQLWVwdV90R1lISDFTTERlWlF4a0M2b0ZiOEFZZkl1ekx0eFE0U0dJNkxGYVhXTEJoUHVacmhjanFmS0E3UVA3ZnV3SzQyNjV5amhLSlZ4N25TaGFwRl8xM0c3RmZSVFVZSEo4T1ZPUDJFQU1WQURDNVh6Q3libXA4UzB1dmhRUVNCcWc0UHNvWEVIMVNqZlpRSkN4YjZBQk1pekFlakp6ONIB9gFBVV95cUxQRnZzcWtzS2tKeV9PRlRpWUFPc3FKaVJJSS1FOGJtS3ZkU3RoMU1TeXJaQXJXZFFidjEtNFQ2ei1hVXpSd29IT1Jid05WZXBVN2ZrQmxGSVJqaFJiQm4xMnFjLVZSR2Q1WDdOU2lwYXdIMlc3dC13N2VNdlhyMFd4TDI1SjBxV2FBUUpVVmFKWW92cjhUNUJuVkptQnRKUDlxSUJ4cnIyRTdEbWViZXdEYlZwR1RFbk05R2hnVDZsZGR4TVBrVEV5MC1ud201UmI2Z3l2YTVPOFpqTUNzeTNOdGprOFYyMXk4dUdxMGc5SG9uUTZCT3c?oc=5",
       "source": "Google News: India Artificial Intelligence",
       "publisher": "The Indian Express",
-      "published_utc": "2026-12-17T02:59:32+00:00",
-      "published_ist": "17 Dec 2026, 08:29 AM IST",
-      "published_timestamp": 1797476372.0,
-      "description": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats The Indian Express",
+      "published_utc": "2026-12-18T03:03:18+00:00",
+      "published_ist": "18 Dec 2026, 08:33 AM IST",
+      "published_timestamp": 1797562998.0,
+      "description": "Anthropic makes Claude more useful with voice commands and multilingual support The Indian Express",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -226,11 +180,11 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7716,
+        "composite": 0.7741,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.877,
+        "recency": 0.894,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
@@ -239,163 +193,202 @@
         "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.877",
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.894",
+      "rank": 4,
+      "explanation": "Anthropic makes Claude more useful.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Sugar.fit Raises $17 Mn From",
+      "raw_headline": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+      "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care",
+      "source": "Inc42 Indian Startups & AI",
+      "publisher": "Vinaykumar Rai",
+      "published_utc": "2026-12-18T04:59:43+00:00",
+      "published_ist": "18 Dec 2026, 10:29 AM IST",
+      "published_timestamp": 1797569983.0,
+      "description": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…",
+      "tier": "tier_3_coverage",
+      "category": "Indian Startups & AI",
+      "is_india_focused": true,
+      "raw_feed_url": "https://inc42.com/feed/",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Industry Coverage",
+      "credibility_score": 0.7,
+      "evidence_strength_score": 0.65,
+      "is_eligible": true,
+      "verification_rationale": "Reported by specialized industry media.",
+      "scores": {
+        "composite": 0.7593,
+        "credibility": 0.7,
+        "evidence_strength": 0.65,
+        "india_relevance": 0.99,
+        "recency": 0.945,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "bengaluru",
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.76 | India Rel: 0.99 (bengaluru, indian, india) | Cred: 0.7 | Recency: 0.945",
       "rank": 5,
-      "explanation": "Google unveils Gemini Titanium, a.",
+      "explanation": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn.",
       "summary_method": "Rule-based Extractive"
     }
   ],
   "research_metadata": {
-    "total_raw_fetched": 928,
-    "total_after_lookback": 685,
-    "canonical_events_count": 589,
-    "eligible_events_count": 589,
+    "total_raw_fetched": 1088,
+    "total_after_lookback": 830,
+    "canonical_events_count": 713,
+    "eligible_events_count": 713,
     "rejected_events_count": 0,
     "duplicate_groups": [
       {
-        "canonical_headline": "Towards Pretraining and Scaling Pure Boolean Language Models",
+        "canonical_headline": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Renjitha Kulavil, Hari Prasad"
+          "Lorenzo Calisti, Leonardo Bigelli, Emanuele Lattanzi"
         ]
       },
       {
-        "canonical_headline": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+        "canonical_headline": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Haokai Wang, Chang Fang, Wangqiu Zhou, Jun Jia, Qi Song, Xiangyang Li",
+          "Yu-Cheng Wu, Fan-Keng Sun, Li-Chun Lu, Duane S. Boning"
+        ]
+      },
+      {
+        "canonical_headline": "Benchmarking Large Language Models on Parallel Algorithmic Reasoning",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Munan Ning, Yuwei Niu, Hao Li, Jiayu Yao, Kunpeng Ning, Meng Cao, Yuyang Liu, Pan Zhou, Yonghong Tian, Li Yuan"
+          "Maciej Besta, Julia Barth, Eric Schreiber, Ales Kubicek, Afonso Catarino, Robert Gerstenberger, Piotr Nyczyk, Patrick Iff, Yueling Li, Sam Houliston, Tomasz Sternal, Marcin Copik, Grzegorz Kwa\\'sniewski, J\\\"urgen M\\\"uller, {\\L}ukasz Flis, Hannes Eberhard, Zixuan Chen, Hubert Niewiadomski, Torsten Hoefler"
         ]
       },
       {
-        "canonical_headline": "The World is Not Mono: Enabling Spatial Understanding in Large Audio-Language Models",
+        "canonical_headline": "Offline Abstract World Model for Autonomous Racing from LiDAR",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Xiutian Zhao, Fengtong Du, Ismail Rasim Ulgen, Aurosweta Mahapatra, Philipp Koehn, Berrak Sisman"
+          "Minqing Huang, Yujiao Xiang, Zihan Liang, Jiajie Huang, Jingqi Wang, Zhi Xu, Feiyang Tan, Hangning Zhou, Mu Yang, Gong Che"
         ]
       },
       {
-        "canonical_headline": "TOUR: A Trajectory-Level Unlearning Benchmark for Offline Reinforcement Learning",
+        "canonical_headline": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
         "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Anxin Tian, Xing Li, Yiming Li, Jiannan Wu, Ruiyuan Gao, Lewei Yao, Lanqing Hong, Weizhe Lin, Mingxuan Yuan, Yaoyuan Wang"
+          "Vivien van Veldhuizen, Tim Veenboer, Eric Marcus, George Yiasemis, Luuk Balkenende, Ritse M. Mann, Jonas Teuwen, Kevin B. W. Groot Lipman"
         ]
       },
       {
-        "canonical_headline": "Google launches Titanium, its first dedicated frontier cyber model",
-        "source": "TechCrunch AI",
+        "canonical_headline": "Mobilizing Patient Outcome Analysis by Small Language Models",
+        "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Siddharth Jindal"
+          "Awni Altabaa, John Lafferty"
         ]
       },
       {
-        "canonical_headline": "You can talk to Muse on Meta's AI smart glasses now",
-        "source": "The Verge Tech & AI",
+        "canonical_headline": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+        "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Sarah Perez"
+          "Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun, Bokui Chen, Xingxing Zuo, Hanqing Cui, Yufei Jia"
         ]
       },
       {
-        "canonical_headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
-        "source": "TechCrunch AI",
+        "canonical_headline": "The Dimensional Cost of Context in Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 4,
+        "corroborating_publishers": [
+          "Jonathan Prunty, John Burden, Patrick Quinn, Lucy Cheke",
+          "Maida Wang, Xiao Xue, Minh Chung, Tobias Guggemos, Peter V. Coveney",
+          "Zekun Wang, Anant Gupta, Zihan Dong, Christopher J. MacLellan",
+          "Yuanhao Shen, Daniel Xavier de Sousa, Caio C\\'esar Sifuentes Barcelos, Hongyu Guo, Xiaodan Zhu"
+        ]
+      },
+      {
+        "canonical_headline": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Mingquan Liu, Peng Zhou, Shanming Yao, Shuai Wang, Simo Wu, Malu Zhang"
+        ]
+      },
+      {
+        "canonical_headline": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Heming Zou, Qi Wang, Yixiu Mao, Yun Qu, Yuyi Guo, Zeyuan Liu, Chenglin Li, Weijie Liu, Saiyong Yang, Xiangyang Ji",
+          "Songyan Dai"
+        ]
+      },
+      {
+        "canonical_headline": "The Linguistic Structure of Dependency-Conditioned Embeddings",
+        "source": "arXiv Computation and Language",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Bach Phan-Tat"
+        ]
+      },
+      {
+        "canonical_headline": "Microsoft 365 Copilot quarterly subscriber growth slows sharply: The Information",
+        "source": "Economic Times Tech & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
           "The Hindu - Technology"
         ]
       },
       {
-        "canonical_headline": "Nvidia CEO Jensen Huang acknowledges more affairs: Report - ET Telecom",
+        "canonical_headline": "\"Welcome baby Leo!\": Mark Zuckerberg, Priscilla Chan welcome their fourth child",
+        "source": "Economic Times Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Livemint AI & Technology"
+        ]
+      },
+      {
+        "canonical_headline": "India Beats US, China With World's Largest AI Talent Pool. There's A Catch - NDTV",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Qazinform"
+        ]
+      },
+      {
+        "canonical_headline": "PRCAI predicts 16 trends set to shape India's PR industry in 2027 - Exchange4Media",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "MediaNews4U"
+        ]
+      },
+      {
+        "canonical_headline": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP - Indian Startup News",
         "source": "Google News: India Semiconductor Chips",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Hindu - Technology"
-        ]
-      },
-      {
-        "canonical_headline": "India leads global AI talent pool with 7.29 lakh professionals, ahead of US and China: Report",
-        "source": "Livemint AI & Technology",
         "duplicates_merged_count": 3,
         "corroborating_publishers": [
-          "Business Standard",
-          "The Financial Express",
-          "BW Businessworld"
+          "CXO Digitalpulse",
+          "TradeFlock",
+          "TechGig"
         ]
       },
       {
-        "canonical_headline": "4 states sue AI companies to require safety measures before release of 'high-risk' models - AP News",
-        "source": "Google News: AI Breakthroughs & Models",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Economic Times Tech & AI"
-        ]
-      },
-      {
-        "canonical_headline": "Bajaj Finserv Invests $2 Million in Indian AI Startup Soket AI - LiveChennai",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Ridhika Basnet"
-        ]
-      },
-      {
-        "canonical_headline": "India tops AI talent pool rankings among 15 nations, beats US, China: CBRE - Business Standard",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Economic Times"
-        ]
-      },
-      {
-        "canonical_headline": "AI, Digital Safety and 5G Expansion Transform India's Telecom Sector in 2026 - City Today News",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Kashmir News Observer"
-        ]
-      },
-      {
-        "canonical_headline": "AI hiring in India rises 29% in 2026 despite flat IT sector recruitment: Report - Devdiscourse",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Lokmat Times"
-        ]
-      },
-      {
-        "canonical_headline": "Top 10 Best Knowledge Management Systems In India In 2027 - Inventiva",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Inventiva"
-        ]
-      },
-      {
-        "canonical_headline": "India, Australia & Canada Launch AI and Semiconductor Action Plan - Utkarsh Classes",
+        "canonical_headline": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - electronics.economictimes.indiatimes.com",
         "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "jeevanutsahnews.in"
-        ]
-      },
-      {
-        "canonical_headline": "China says Trump offered to sell more US chips - The Hawk",
-        "source": "Google News: India Semiconductor Chips",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Tribune"
-        ]
-      },
-      {
-        "canonical_headline": "Physics-based AI is gaining momentum! Driven by both model breakthroughs and real-world scenario validation, institutions say an industry inflection point is imminent. - 富途牛牛",
-        "source": "Google News: AI Breakthroughs & Models",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "富途牛牛"
+          "electronics.economictimes.indiatimes.com"
         ]
       }
     ],
