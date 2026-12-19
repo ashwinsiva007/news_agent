@@ -1,0 +1,417 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-19",
+  "generated_at_ist": "19 Dec 2026, 12:11 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 59,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "Ashwini Vaishnaw launches Design Pillar",
+      "raw_headline": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip development - Revoi.in",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMm82Y2xaRnE0MlZoZEMwWm5XTWxnd2pldlNpZlBBZVNxRVBTYS1FS1V4WnpCOHJpSTNoSDUzUk5jWV9hTFl0allrRFEtVGtaY0R4cUQzMEt5MkhKUjFsNzNYeVh0ejdHVGp6bkh5Z2JScDNtRm1DNFNWa3ZIcEloQUxwN0FFUWhpY05PdFhFbGswT1JITkF4eDV0TGsya21qRlFCSlc1Nmh5SlplTTJzRjhkMzdMTU1hZnNZbA?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Revoi.in",
+      "published_utc": "2026-12-19T05:15:43+00:00",
+      "published_ist": "19 Dec 2026, 10:45 AM IST",
+      "published_timestamp": 1797657343.0,
+      "description": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip development Revoi.in",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYWdqOFZGTVRuaWRMdEJ1bWw4b2JLZ29Zd1dleHNrQW54cktVVHcxNlpaU1NSQXdVOWJqYXhva1NJVnNjWjN5MndQcEtXWHJYX25reG5OQmlLYWsySThDUTVRcWtwVlFzeE05MEhTdDhBVlppeVFEcUZwd3dpRHliUDlQNTVPaHl3ODRBaGdOTXFXdVlCMWtxUW1MaUlZZThBSnhhd2RuVDdSbkRxMEI4TUczR3J3bFBhbzJPZ3g5QzVzRV82eE92OWl5Vlc1NUJTOHdpRzJvaw?oc=5",
+          "headline": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design - ANI News",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVXBKdTJvWk00aTJLVWlkM0VkLWo4TVNBYWN4RWhUbGphS2JvY2YzMEU0NUdKWVdiLVhLMGtZaXQyM0pYSjhMUUZXVzFySER2N29GRmNETGxZYXN6bHNkZ3dOMWt0MTJTeFJYMEJqU216dzlFcFN5SkI2VkMwWkdDT0lBeks4LXVVZjZpWlgxRXliaVJHR2ZLbzBXUDM2MmpWTWcyUU55dGl1T25SVFp1alpSNnl2eGpKWGhiX2FMbmswSEp4OU5UN0I3UEVSSXItWVJMeldhS21oa1dBZ3JHOEJPcFZUMDBBVFJIWDNzOW55ZmJ0ZDQxbWNHN1YzOTN1MC01aE41STVvd9IBjwJBVV95cUxOM1pfYWFqdnF5UVNzcTIxb0JCR0VlSS1BZkM1a1Uxb1lPLWxFRk5icC1Ic1dPTWI2ZmplM3lsSjFKOGNFY1NCb292N2xzM0JvNlJmV2dVeTR4aE1OZmZ4UXRBWHRybDl1SmJqSWhjOFZjU3VmUmw4STJLU0FFWDFmczJtLWtDVU9MbnBLRnVmUE14QWdCMFFZV0tkX3FzMzVaak9oem14aHBVSFMwazJVVlhTLXJnS0YzellrVVJCdDVqLUdUb2owMEFmamVscUt3ckc1UmFMTkVsbkZwSVRJRExDaDRWQ3duT193TjJGUWh0Q2t4Z05CNmsxb0tta0t1TTB4dVEtZEpJU1ZDM1E0?oc=5",
+          "headline": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8496,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.959,
+        "trend_momentum": 0.85,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.85 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.959",
+      "rank": 1,
+      "explanation": "Ashwini Vaishnaw launches Design Pillar.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Microsoft, Amazon reaffirm $68.5 billion",
+      "raw_headline": "Microsoft, Amazon reaffirm $68.5 billion India plans - Social News XYZ",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbmpRUlRiYWJoRVh2MEJJdXY4a01QbmRfSWdEeHJDOThxT2VRNzVVZUF1cmNtYVRjM19TY1J1RUNoaVlPTlJqZ2cyYjBnaUxpUWp6UFRxT3pDUjZjRHozNTdkcDEyODlHVVVVMGdyMzVxcHVHb2cyeDFhcmtMWUFzSEpGQmI1bUVwNFFSdndFeVROUHZtUGwwWjExWnplVl9hNzItcnRCTnkyNDVXOVluZFFRMFY5TjRjOU9tZklaX3Q1Qnc0Mzh4R1IwSmZsblNES2JJdFdnR25VWDQ3eGIweGtpcDh4eFgzMmlYMnlaWHlPNWxLM1o3UFloWnhXd3VmczR1bVYzeURYQnRVZ1VzYdIBkAJBVV95cUxPbmpRUlRiYWJoRVh2MEJJdXY4a01QbmRfSWdEeHJDOThxT2VRNzVVZUF1cmNtYVRjM19TY1J1RUNoaVlPTlJqZ2cyYjBnaUxpUWp6UFRxT3pDUjZjRHozNTdkcDEyODlHVVVVMGdyMzVxcHVHb2cyeDFhcmtMWUFzSEpGQmI1bUVwNFFSdndFeVROUHZtUGwwWjExWnplVl9hNzItcnRCTnkyNDVXOVluZFFRMFY5TjRjOU9tZklaX3Q1Qnc0Mzh4R1IwSmZsblNES2JJdFdnR25VWDQ3eGIweGtpcDh4eFgzMmlYMnlaWHlPNWxLM1o3UFloWnhXd3VmczR1bVYzeURYQnRVZ1VzYQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Social News XYZ",
+      "published_utc": "2026-12-19T03:54:11+00:00",
+      "published_ist": "19 Dec 2026, 09:24 AM IST",
+      "published_timestamp": 1797652451.0,
+      "description": "Microsoft, Amazon reaffirm $68.5 billion India plans Social News XYZ",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Telangana Today",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNazJCM1E1MlkwTnhEWWx4RUxNeHItSFF5cnJTUWZRcWdnR1pLMFN6Sy1yVGpFU21lVmliV3dwaGYzRE9EUVhHT085QkwwempEck9vZldQV1FfVEpWTHN1SG56ZHFleUx3eTdSZ19ZcGlvM3RqWHVoMlZBZlY1NDM1c0wxcGJjeEZKYXBZ?oc=5",
+          "headline": "Microsoft, Amazon reaffirm $68.5 billion India investments - Telangana Today",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Madhyamam",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREF1ZXk4V1FZTmdDVGIxeG9FN3JpWUg0RTVyYmc1OEk5UEJMcnpac18yUV9ncUxWckFCYUNuelp1a1M2SmN4bzByTVJwQ01pRzU0SUtsLU1iV012RVVfQVdiMmNidWxKVUNkVDlIQTdTa2cxN2NUNVZqRXBaUFlPU3VYdU1RVTBQeVdmbmxIRXY1WEU4M01maTdwNGczbzFsWXh5MNIBqgFBVV95cUxNXzh2X3V5d3NrTERZQ3VJRV9fSmNnV3RXTGxZdXRQWXl4UGRDbWJkUFNLbkxSUFJkN2NrMXNTWmhpMkxJaDhLdDFZN1JvTEtKdkIwZ00zQ2FYb18zLUJPSjJCN2gtbUpiY1RvallpUFM5bE5OSF9fZXpscDEtcWlQaWRmcmNCUlllZHlTcUJEMUx2MGhNOUtBZmtGdjUwZDBlVmgyN09TNDNkQQ?oc=5",
+          "headline": "Microsoft, Amazon reaffirm $68.5 billion India investment plans - Madhyamam",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8359,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.923,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.84 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.923",
+      "rank": 2,
+      "explanation": "Microsoft, Amazon reaffirm $68.5 billion India plans Social.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Semicon 2.0: India targets 40%",
+      "raw_headline": "Semicon 2.0: India targets 40% share of global chip design workforce by 2032, says Ashwini Vaishnaw - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaU00aTVPVVBZTTFJS0JqVE5FMGRIUm9rWDhLcnpEVUl0TGVvaDZhNzJfSEdJekl5Zzc5MlBDT1RHWUNTcmVMbG9oS0R4Tjk0M2Y5RElnUUpuRTdSTzJnZnpiWGxVX3ZpRlhDWGdnandLOXRiMmk2YTl0MFdJZHBhRWxCV1ZDaFh1YkZjV3lXWGYxdHk3UnBnT20zUlF4ejRGRVVkSm5PdzRBV2JaUDBNUjZCUVdpSkwwMlpsWmhuQUNjdENCS01hclBNa0hOazZ1VmNmTEZCUVZkT245RUlHYXFOTlnSAeoBQVVfeXFMTmFnaWVCMVZOcDN2MnNST2NFaFI3M25KQW9HN1hPNkx5WEl2ODh6RC1Gc2h6TzFhZUZBOFdNbVZvZ0w3U0VvUnA5NDE5TFg1ZDlubVhDUjZNN2ZqZ29aMENEZlNsQld4Z1pDRjh5bHVlbkY0X2tab3VfaWVWbnNJVTBxNFloY2xBQXBUZ2YzWndfbm1CUVJJRFBfMnd4cE5mTE9wQ0oyYnRnZl9jZ25CMUdSb0J0Zk9oT0J4ODNBb2RMeTJsalQ0SHo2dUdTWFNyZWMtQ1VmNnU2NmRyXzNoSjVleXE2cG9aV3Rn?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Moneycontrol.com",
+      "published_utc": "2026-12-18T11:50:24+00:00",
+      "published_ist": "18 Dec 2026, 05:20 PM IST",
+      "published_timestamp": 1797594624.0,
+      "description": "Semicon 2.0: India targets 40% share of global chip design workforce by 2032, says Ashwini Vaishnaw Moneycontrol.com",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "Firstpost",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamg4dEgxYUxmc09HYTJ6cDcxLUM1UDRGLVZFLXRRT0RVR1pDZjYzMWNkdVpZVTREWGttNDZ1UEFOdEI4c21zdHlnSkQ1RG9yYlZOWElndjJwc08zZzh4WDNHSUNPYW91TTNKTm01OFJrUU9ZRDA1UjV3NWRGSTRFQ0tKZkZrX1BWcTBvRlZtVWNoelgtdjR2RFg3ci00VkVYNzdmblRLb1A5X294a0I2eU5BSHMzbkNmeDNIczJnZnZUeEHSAcgBQVVfeXFMT1RnYzFrYVB3dWdnWTFfTURaeEdlZ01wbDg4NnNpcWU0emFxRmNsSUlJSFZuaHRmV21CMG4wVnRXQzhZdDNKT2xyT1dDQk9IOXF6UWJUcjViXzVMUnRJWk1vQ0pyR2ttaHNPNTVXVHcwWlhZdkNwNmxmLUlJaHN4V2R0OW5QVnBkNFJlSkpUZjFKemlPLW82UnFVbzh1OTNaTUdob0wxaUk2UTFUclpGYi01UTFobVdWcmJrZXdIMXJPMzJyak9hWnY?oc=5",
+          "headline": "India aims for 40% of global chip design talent by 2032, says Ashwini Vaishnaw - Firstpost",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWpMVElHZDhGa1JoWFk0ek5WZjlmTk9Rc19sZnNXV0I0c0tGb0pHUUFKSm9nSkptd2JzY2Nic0p6WllBd1pLUTlmZ1V1ZWhfYzdPOHNvZGt4M1BBNDMwMU10TUs5c19wWHRwellCNGl4aURiMExmc3ZwTTlPQVFCM0tnY1JCTE5qNTJBcDU4TDhmN1lwLXVJZFcwTzVEYUJpaG1fSGpWSVFUNEMzUnRQTG5DYTc1U3lSdTFscXJ6b3dsV0dURUHSAcsBQVVfeXFMUGRPR25HTnNPeG9kUVE5VkZQMkEwbl8wY2ZwQ2Q3UmVWbXJkQnQ4cGFWQmsyQjFkTmFEb1ZvNGNnX29Va21LeHA3X1NQRmZVbUFfbGlQLS1WNFdzTGNMbmdXVzB2ZUhDekZyT1JTZlRJcjJVZDFQOURLOHdjMzc4NHBNUTZJdVZrbHAwbFhFYlpnWHZrQWR4V2Z6UC1qOGo5UkgwdGtsVXlfMmIzSjdpY2I5TExFQUo3RW0zM2Jta0Mwc2JlbzBIVlB1WHc?oc=5",
+          "headline": "India Aims For Global Top-Five Chip Design Company In 10 Years, Says Vaishnaw - ETV Bharat",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Semiconductor Chips",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNEZyVzFaemMwdHdMU1VrcEhxUHIxNzJoNzRpUGd4c01QdzBnckw0NlFQVFpxc28xdDkwTldYdW5hYUYzMTh6VHdoeGxyQjNiYy1MY1ZMcnhubXlHWW9aMV9iSU9LMWx2cVhRYmRzbUMxcmx0MUZncDctYnYxakJKQ0VqelFPejBRclgtbi1xX0gwQnZlWUZkOU1oRjRRSU1mT0xWVkVXaFdnSERuQ045RmNienBxWGl2MXNQU3U5MnFZWlpGaGNVdGxzQTlubVlsM2dhMVlqY0xaSERyUnVkdFYxWVhITC1qay1UdEk4Z9IB9AFBVV95cUxOUDllNEYxUnRTRzFadHFnVGpYQTJxUjUtY2hGX1pldERVVkwxc01HXzQ1U3RzZXFKekY0ZjNTWjB0YUlDTVkwT2xOdllfcDdabUF6eVlhS20wYXYtQU4zdm9aVVBWQ1ZfMTJORmdYYy1ZZWpOdjdtTmx2MGlSZW9jWVJ5MnRadXRnOTd3c0pwNDBzY1UwU2d5dU9ESmgwV2FYbUw0bzQ1dElBYVg2Sk8tRnhLUGxJcGtVeFhwLXdqazRRQnZac2V0VlhjYTRGRVRJR09Dc0NOOUxaaE01c0xEOWptTU5MVkprRmVLRlhVS2x0RXM2?oc=5",
+          "headline": "India aims for global top 5 chip design firm by 2037: Ashwini Vaishnaw lists key targets, roadmap",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 3,
+      "cluster_size": 4,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 4 independent news organizations.",
+      "scores": {
+        "composite": 0.8077,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.58,
+        "trend_momentum": 1.0,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.81 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.58",
+      "rank": 3,
+      "explanation": "Semicon 2.0: India targets 40%.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Indian Google engineer Neel Nanda",
+      "raw_headline": "Indian Google engineer Neel Nanda resigns publicly amid AI concerns - The Siasat Daily",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTFZHcUdLQW03ZFVpY0FORFl0ZGxqYVdiWjhPMTRSNm4xZmxMN0xaX0tSb0NwRkw5OXo0dUlCVDRzRDJPYUZ1bnBGNUlEWktuYlowZmROREJXRFcxbHBRZUVLYjI5Z0dSUVpZazhuSjB6c3lLbk1hUGFxUUhoalhrX2s5NGhaMXRZN2xySVBoQV9hZnhBTFlIcERsRHNkZXVa0gGmAUFVX3lxTE04ckNxUGhOTHhhdmszVnFycFllVFY5VnpMZVFwVWdhS3dvSlB4ZzJ3SkhHc3ZKOExyaVh3VXRNVHlQNWJCVzVLYWZIU3A3X2l2SS1aX0tlaldyOWZ5TkpkV2ZzSDRoVlJfZ0JKOGtWR0FxbThpTVVQTHo0SGRNVnE5WTlUR0o0Sl9WeXVtVVZlWXFuSDgwbWNIN09WV1pCc2xOZ1JfMmc?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "The Siasat Daily",
+      "published_utc": "2026-12-19T03:20:22+00:00",
+      "published_ist": "19 Dec 2026, 08:50 AM IST",
+      "published_timestamp": 1797650422.0,
+      "description": "Indian Google engineer Neel Nanda resigns publicly amid AI concerns The Siasat Daily",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "The Hindu - Technology",
+          "publisher": "The Hindu - Technology",
+          "url": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece",
+          "headline": "Second Google engineer resigns publicly amid AI concerns",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 1,
+      "cluster_size": 2,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.8012,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.908,
+        "trend_momentum": 0.65,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.908",
+      "rank": 4,
+      "explanation": "Indian Google engineer Neel Nanda.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Top 10 Best Legal Research",
+      "raw_headline": "Top 10 Best Legal Research Platforms In India In 2027 - Inventiva",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNE5BaVE5ODJSOFRUU1pINmRBY1luQ2ZOeEtVZzd6UDV6bHdHRVBLSVk3UFRuVnBpMWM5RWxQREU0WTE5QW9XNE9sTGkxSkQ3WjNpQUxtYzRVS2pwMXlKY01IWmNqN3pTdDJHdHN2MlN0aGJCTkgzUVQzMXlBOTFKaGc0MUtSTG9ETGxpRkVsUUlvaFE?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Inventiva",
+      "published_utc": "2026-12-18T11:57:09+00:00",
+      "published_ist": "18 Dec 2026, 05:27 PM IST",
+      "published_timestamp": 1797595029.0,
+      "description": "Top 10 Best Legal Research Platforms In India In 2027 Inventiva",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQUlpM24tTFZWcTVDY1RmMjUyYWVjWmdwbFpuVjBzTmNpLXl2WUFNZHhxMTRSTU95bUdmT3g2QTlHaDY5NDBkaUlNRVVzb2NiWjBGandSUFJCUUtXLVlScHZZaFltRXZLV1VyaXgtZzZZUVpyNzZWUjBWVXVieS1qOEhVOXRtc2hmQXl2VQ?oc=5",
+          "headline": "Top 10 Best Legaltech Companies In India In 2027 - Inventiva",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0ZNYlEwYTlJeTlFaWhyajVWS0FHWVhUa0w3UkJuN2xOeDhya2FKVW5oRmh1akhwclo0Q0p6VS1HRWNCczNKVWhjNldHYVNxNGNUNnF5d1FGdlpzR1B2a1VRYmphMTY0bnR3TElwbVU3SEREOFc0dC1kUHNTeEJ2eVVuay1ZMHVTQUtTYl9WVjlYVW5keGc?oc=5",
+          "headline": "Top 10 Best Machine Learning Companies In India In 2027 - Inventiva",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObXduRlpnT1g4RFpzVm9DdXVJaS1EWEg3OWRJQnN2ME9ITEx6S2dLcjlkSl9ScVRINGg4cVpzc3R2aXlKSDB5eDM2eWZGN0ItUlFQMlRxNnUyV25BMWhBY3FvYk5mMUZBT05Xejl0TnNZTU9HczREWm9YWXEzcUh2YzRhNlJMWmlxYTU3Ynh2ZFI2bkk?oc=5",
+          "headline": "Top 10 Best Machine Vision Companies In India In 2027 - Inventiva",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWkNrUHVYRE5mbEdiWFlvMUlRbFBnYlFyVkY0SEpma0txcVYzZlcxLUFYUmhRZlRBVTExRHdUVExObWp2RmIyQXl0ME1uMU8wV2VmV21fZkdxdE5aSXg2V3kxZGE3MHE0Vkt1d3pTQTA0YUk4WGNBTF9KR0NUckRQSENleURCeE03a2c?oc=5",
+          "headline": "Top 10 Best Madtech Companies In India In 2027 - Inventiva",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Inventiva",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzkzOTdTSk9JNlR0RHBqcFdwY0JhNnBUTE5mam9JX1E3aGN1YVROaDJnZGEwZHZmLURGbWNJbFVmU1FRZlJCX01Bc0F2WXNwNXI4alVDUDhCdF9hX3hqZERWUTRxblZvWXQyY2R4ZHItTVhiU2JnM2xCRHhGdmhBYUNhYWlsZ1hxalk0Zl9BZlBjN2J2VmxNMDJkOWU1a1lJWnhJMjZWU18?oc=5",
+          "headline": "Top 10 Best Managed Detection And Response Providers In India In 2027 - Inventiva",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 5,
+      "cluster_size": 6,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 6 independent news organizations.",
+      "scores": {
+        "composite": 0.7998,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.582,
+        "trend_momentum": 1.0,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.582",
+      "rank": 5,
+      "explanation": "Top 10 Best Legal Research Platforms In.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 402,
+    "total_after_lookback": 144,
+    "canonical_events_count": 120,
+    "eligible_events_count": 120,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "Indian Google engineer Neel Nanda resigns publicly amid AI concerns - The Siasat Daily",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "India seeks affordable, indigenous cybersecurity solutions for enterprises, MSMEs",
+        "source": "Livemint AI & Technology",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Magzter"
+        ]
+      },
+      {
+        "canonical_headline": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+        "source": "Economic Times Tech & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "electronics.economictimes.indiatimes.com"
+        ]
+      },
+      {
+        "canonical_headline": "Where India's Deep Tech Money Went in 2026",
+        "source": "Analytics India Magazine",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Bismah Malik"
+        ]
+      },
+      {
+        "canonical_headline": "[Update] PRISM Ends Debut Session 13.2% Above IPO Price On BSE",
+        "source": "Inc42 Indian Startups & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Shrishti Bisht"
+        ]
+      },
+      {
+        "canonical_headline": "PRATHAM: India's Army Enters the Era of Sovereign AI - varindia",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anne Florentyna"
+        ]
+      },
+      {
+        "canonical_headline": "Trust, accountability, transparency must anchor India's AI governance framework: Senior policy maker - Social News XYZ",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "tennews.in"
+        ]
+      },
+      {
+        "canonical_headline": "Microsoft, Amazon reaffirm $68.5 billion India plans - Social News XYZ",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Telangana Today",
+          "Madhyamam"
+        ]
+      },
+      {
+        "canonical_headline": "Top 10 Best Legal Research Platforms In India In 2027 - Inventiva",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 5,
+        "corroborating_publishers": [
+          "Inventiva",
+          "Inventiva",
+          "Inventiva",
+          "Inventiva",
+          "Inventiva"
+        ]
+      },
+      {
+        "canonical_headline": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip development - Revoi.in",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "ANI News",
+          "The Economic Times"
+        ]
+      },
+      {
+        "canonical_headline": "Semicon 2.0: India targets 40% share of global chip design workforce by 2032, says Ashwini Vaishnaw - Moneycontrol.com",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 3,
+        "corroborating_publishers": [
+          "Firstpost",
+          "ETV Bharat",
+          "The Economic Times"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
