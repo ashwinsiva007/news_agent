@@ -1,0 +1,345 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-21",
+  "generated_at_ist": "21 Dec 2026, 01:05 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 59,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "AI disruption could turn Indian",
+      "raw_headline": "AI disruption could turn Indian IT firms into global AI deployment partners: Report - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTVYdFJyV2pSdlpzb3hyVlU3X0tmOXlIWkVhb3R2STJKV2tCSXp5LWdvazYydnRxSkx2WkNzQTlZVlFsbHRyR0VuSU1NWE1memFqakJ6dlgwZi1GcmZnMThFaWdhYlRWWDJOeW50aTBiMFJKUHY5RkRfNjRMS0xSWGktUUxYZDdjdE05bXZLMV9ZSVZ4Q3A2YUNyakNmUVNucUxtNDc0bWpjSnNrZ3NpQnRrdWxnTG5DVUFvd01rSk9rd0Y1TFpNVzI0QnBqR2M?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "ANI News",
+      "published_utc": "2026-12-20T10:10:00+00:00",
+      "published_ist": "20 Dec 2026, 03:40 PM IST",
+      "published_timestamp": 1797761400.0,
+      "description": "AI disruption could turn Indian IT firms into global AI deployment partners: Report ANI News",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [
+        {
+          "source": "Livemint AI & Technology",
+          "publisher": "Livemint AI & Technology",
+          "url": "https://www.livemint.com/technology/ai-disruption-could-turn-indian-it-firms-into-global-ai-deployment-partners-report-11797761755331.html",
+          "headline": "AI disruption could turn Indian IT firms into global AI deployment partners: Report",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ET CIO",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQ2RVLXZrUGNWYi1Hel9FN1ZaVERwWUdVV1NEZDlBRVFKd0ZONDJIZ21MZFV4SElQU1RjRThDRm5JWW14Q2RaT281X3ktUGVqMUdmenMzQ1NUWl96Zkh5M0RELVFEQWFjd2FKUGM4VnhxTmQ3dGdJbW5qYjZpcEZvWW53N1JCMDBhb09RZVlITGthRlpnZDZIeHdOcmRnRHppdzYtckxDbm03Mk1DUm1RRVVsYTMyeTQwMlJYaTJGZXRhR19vOE1CYmFrM05FUUUyNnYzSm5xQkdRWW9EbjFwYlFsc2dGRllaNEFWUDdCTF_SAfABQVVfeXFMT0NkVS12a1BjVmItR3pfRTdWWlREcFlHVVdTRGQ5QUVRSndGTjQySGdtTGRVeEhJUFNUY0U4Q0ZuSVlteENkWk9vNV95LVBlajFHZnpzM0NTVFpfemZIeTNERC1RREFhY3dhSlBjOFZ4cU5kN3RnSW1uamI2aXBGb1ludzdSQjAwYW9PUWVZSExrYUZaZ2Q2SHh3TnJkZ0R6aXc2LXJMQ25tNzJNQ1JtUUVVbGEzMnk0MDJSWGkyRmV0YUdfbzhNQmJhazNORVFFMjZ2M0pucUJHUVlvRG4xcGJRbHNnRkZZWjRBVlA3Qkxf?oc=5",
+          "headline": "AI disruption could turn Indian IT firms into global AI deployment partners - ET CIO",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.8234,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.81,
+        "recency": 0.539,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.82 | India Rel: 0.81 (indian, india) | Cred: 1.0 | Recency: 0.539",
+      "rank": 1,
+      "explanation": "AI disruption could turn Indian.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch:",
+      "raw_headline": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+      "url": "https://arxiv.org/abs/2612.29724",
+      "source": "arXiv Computation and Language",
+      "publisher": "Madhulatha Mandarapu (VaidhyaMegha Private Limited, India), Sandeep Kunkunuru (VaidhyaMegha Private Limited, India)",
+      "published_utc": "2026-12-21T05:00:00+00:00",
+      "published_ist": "21 Dec 2026, 10:30 AM IST",
+      "published_timestamp": 1797829200.0,
+      "description": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform cosine thresholds fail under script-anisotropic floors. We present an embedded Rust property-graph framework (JanSetu-Graph on Samyama-Graph) unifying a Five-Mode Sche",
+      "tier": "tier_1_primary",
+      "category": "LLMs & NLP",
+      "is_india_focused": false,
+      "raw_feed_url": "https://rss.arxiv.org/rss/cs.CL",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Verified (Primary Source / Paper)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 1.0,
+      "is_eligible": true,
+      "verification_rationale": "Direct primary publication, institutional release, or peer-reviewed archive.",
+      "scores": {
+        "composite": 0.7892,
+        "credibility": 1.0,
+        "evidence_strength": 1.0,
+        "india_relevance": 0.54,
+        "recency": 0.928,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india",
+        "bharat"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.54 (indian, india, bharat) | Cred: 1.0 | Recency: 0.928",
+      "rank": 2,
+      "explanation": "arXiv:2612.29724v1 Announce Type: new Abstract:.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "ICA Leads Global Initiative on",
+      "raw_headline": "ICA Leads Global Initiative on Cooperative Artificial Intelligence in Rome - Indian Cooperative",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX3QyeTF1SU0xMUhfcENsMXgwVGJGdHRTOE5EQ3E3Yjh4YlExaTFxanREem41ZzBnX1BXTDNuTExfNVBVb3VPaFZoZmlSMTE2NzAybjkydHNlMzRaa0NycUd3VEpMYU0tR2Rja2hRdXkzZ2JuWVpTVUdWMW4wWm5Sc05MUVBRZ1U3ZkZDMnlCeEprMEZvZGdvMTV3X2p2MDdqR2dWS0k0UmV1NHdKUjhLVDNLSU02YlRaS29ZZXdR?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Indian Cooperative",
+      "published_utc": "2026-12-21T05:46:26+00:00",
+      "published_ist": "21 Dec 2026, 11:16 AM IST",
+      "published_timestamp": 1797831986.0,
+      "description": "ICA Leads Global Initiative on Cooperative Artificial Intelligence in Rome Indian Cooperative",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7824,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.949,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.949",
+      "rank": 3,
+      "explanation": "ICA Leads Global Initiative on Cooperative.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "U.S. Moves To Tighten AI",
+      "raw_headline": "U.S. Moves To Tighten AI Chip Exports To China, India Implications In Focus - indica News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGdUVmNpWldXd0dhM093WDhZV0tRWU9KMFBNTnBYaHpZUmt1LXZaMzFVUEtuY1NrWllubUlGMFhPdW80bG5PN3FXQmk1Z1BzSXVzTFBjdWM3UDdtNjBZYVRLYUYzXzRTME82M0V6d0ZRdDZZeldUWkhpNWp3SlRsNDdBaDdoWmdWLTNhYzZRSmpNYmxJTklkMERGSmFZUQ?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "indica News",
+      "published_utc": "2026-12-21T03:33:13+00:00",
+      "published_ist": "21 Dec 2026, 09:03 AM IST",
+      "published_timestamp": 1797823993.0,
+      "description": "U.S. Moves To Tighten AI Chip Exports To China, India Implications In Focus indica News",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "scores": {
+        "composite": 0.7818,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.89,
+        "trend_momentum": 0.4,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india",
+        "indic"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indic) | Cred: 0.85 | Recency: 0.89",
+      "rank": 4,
+      "explanation": "Moves To Tighten AI Chip.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "MeitY issues Semicon 2.0 guidelines",
+      "raw_headline": "MeitY issues Semicon 2.0 guidelines for chip design incentives - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNajYtUC1ZNFRaanFoV2g5N01teHB4SFdLZUp6Q1NVa21qRFRrejI3bktIdDV0ZXNKZFI5SngyUGFnRWx0T1FGdGJkX2ZHUTFIb0ZNbENva2JhajJ3Q2ZXMVZiUmJPSWxucGlHRThOcEJHRkx0ZEJyMk5VanNUeDNvdTJzdGh3RTliSlY5Nzk0cU1FMEZMRkJ6UF9VRUFOcWVKdzN0TWV5a3dUQdIBrwFBVV95cUxNSFFGaHBaTEo3V09kZmhKd0lGTE8zMWlzc0ZVd2NxdVFBWlpJaDBZYk9kTjVNdm5CTkc5UU5ubXVJWEQ5czktUzk3N1ZtMmhkYTBkTk45UFdadkp4a2RicW1QN1d6OE9mRjM1UXFhUEg5bVY5UE1TVmtHWjk5V1RVYmJZVEtPRHpMX0pfRnJZSlNYUXU4MzBvc3FTaXFQalczRE5LSUx3aFhoQlBqT3ow?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "TechGig",
+      "published_utc": "2026-12-21T03:09:11+00:00",
+      "published_ist": "21 Dec 2026, 08:39 AM IST",
+      "published_timestamp": 1797822551.0,
+      "description": "MeitY issues Semicon 2.0 guidelines for chip design incentives TechGig",
+      "tier": "tier_2_reputable",
+      "category": "Semiconductors & Hardware",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
+      "scores": {
+        "composite": 0.7801,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.879,
+        "trend_momentum": 0.4,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "meity",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (meity, india) | Cred: 0.85 | Recency: 0.879",
+      "rank": 5,
+      "explanation": "MeitY issues Semicon 2.0 guidelines for chip design.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 945,
+    "total_after_lookback": 655,
+    "canonical_events_count": 560,
+    "eligible_events_count": 560,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "A Unified Random-Utility View of Heterogeneity in Direct Preference Optimization",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Chen Yang, Pengbo Zhang, Yue Liu"
+        ]
+      },
+      {
+        "canonical_headline": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Peng Xu, Jingwei Zhang, Jiacheng Sun"
+        ]
+      },
+      {
+        "canonical_headline": "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Jinhu Qi, Wentao Zhang, Bingguang Hao, Irwin King"
+        ]
+      },
+      {
+        "canonical_headline": "A site-resolved representation for language-model reasoning on large crystals",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Juliane Meyer zu K\\\"ocker, Jonas Augustin, Rico Schrage, Astrid Nie{\\ss}e"
+        ]
+      },
+      {
+        "canonical_headline": "DynaCAST: Intervention-Grounded State for Long-Horizon Language Agents",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Minghao Li, Bangyan Li, Zifan Wang, Yulong Li, Hu Xu, Gan Zhang, Jingtong Wu, Wenqiang Xu, Jiang-Ming Yang"
+        ]
+      },
+      {
+        "canonical_headline": "Consistency-Driven Co-Evolution for Self-Supervised Cross-Representation Learning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Muhammad Khan, Xiaodong Cui, Brian Kingsbury, George Saon"
+        ]
+      },
+      {
+        "canonical_headline": "FLOORA: A Human-Aligned Domain-Specific Language Model for Architectural Design",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Mingyu Li, Ruda Zhang"
+        ]
+      },
+      {
+        "canonical_headline": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+        "source": "The Hindu - Technology",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anthony Ha"
+        ]
+      },
+      {
+        "canonical_headline": "OpenAI Says It Halted EIM1 After Agents Pursued Own Goals - Emergent",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 4,
+        "corroborating_publishers": [
+          "Business Standard",
+          "Livemint AI & Technology",
+          "The Hindu - Technology",
+          "Shrishti Bisht"
+        ]
+      },
+      {
+        "canonical_headline": "AI disruption could turn Indian IT firms into global AI deployment partners: Report - ANI News",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 2,
+        "corroborating_publishers": [
+          "Livemint AI & Technology",
+          "ET CIO"
+        ]
+      },
+      {
+        "canonical_headline": "India, Israel deepen tech partnership in AI, semiconductors and agriculture - www.thehawk.in",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "IANS LIVE"
+        ]
+      },
+      {
+        "canonical_headline": "Semiconductor and AI Revolution - Press Information Bureau",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Press Information Bureau"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
