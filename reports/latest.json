@@ -2,64 +2,65 @@
   "status": "success",
   "project_name": "AI Morning Research Agent",
   "schedule_time": "07:00 AM IST",
-  "report_date": "2026-12-22",
-  "generated_at_ist": "22 Dec 2026, 01:14 PM IST",
+  "report_date": "2026-12-23",
+  "generated_at_ist": "23 Dec 2026, 01:04 PM IST",
   "story_count": 5,
-  "briefing_word_count": 57,
+  "briefing_word_count": 54,
   "word_limit_status": "Passed",
   "lookback_period_hours": 24,
   "stories": [
     {
-      "headline": "AI Governance Jobs in 2026:",
-      "raw_headline": "AI Governance Jobs in 2026: Qualifications, Skills and Certifications Needed to Build a Career in India - LiveChennai",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1USVpxZklzYnk0Q0dxdjRRa2RCRWhfeVNkV0pRQmRzQnM3cU56ak1iVnA2UFYtRUFFcXRMVDlGYzZkaDRldHZ3MTdtd21HV0ItckJOOHlWMlltSjM1bGdySTRmZ3c4MUpoV2ROWVl6WQ?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "LiveChennai",
-      "published_utc": "2026-12-22T07:32:16+00:00",
-      "published_ist": "22 Dec 2026, 01:02 PM IST",
-      "published_timestamp": 1797924736.0,
-      "description": "AI Governance Jobs in 2026: Qualifications, Skills and Certifications Needed to Build a Career in India LiveChennai",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "headline": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch:",
+      "raw_headline": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+      "url": "https://arxiv.org/abs/2612.29724",
+      "source": "arXiv Computation and Language",
+      "publisher": "Madhulatha Mandarapu (VaidhyaMegha Private Limited, India), Sandeep Kunkunuru (VaidhyaMegha Private Limited, India)",
+      "published_utc": "2026-12-23T05:00:00+00:00",
+      "published_ist": "23 Dec 2026, 10:30 AM IST",
+      "published_timestamp": 1798002000.0,
+      "description": "arXiv:2612.29724v2 Announce Type: replace Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes suffer cross-state welfare collisions, invert statutory supersession chains, and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform or shallow-tail thresholds fail under script anisotropy and sibling saturation. We present an embedded Rust property-graph ",
+      "tier": "tier_1_primary",
+      "category": "LLMs & NLP",
+      "is_india_focused": false,
+      "raw_feed_url": "https://rss.arxiv.org/rss/cs.CL",
       "corroborating_sources": [],
       "corroboration_count": 0,
       "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
+      "verification_status": "Verified (Primary Source / Paper)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 1.0,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "verification_rationale": "Direct primary publication, institutional release, or peer-reviewed archive.",
       "scores": {
-        "composite": 0.7891,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.994,
+        "composite": 0.7892,
+        "credibility": 1.0,
+        "evidence_strength": 1.0,
+        "india_relevance": 0.54,
+        "recency": 0.928,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
       },
       "matched_india_keywords": [
-        "chennai",
-        "india"
+        "indian",
+        "india",
+        "bharat"
       ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (chennai, india) | Cred: 0.85 | Recency: 0.994",
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.54 (indian, india, bharat) | Cred: 1.0 | Recency: 0.928",
       "rank": 1,
-      "explanation": "AI Governance Jobs in 2026:.",
+      "explanation": "arXiv:2612.29724v2 Announce Type: replace Abstract:.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "What is OpenAI's new GPT-Ada",
-      "raw_headline": "What is OpenAI’s new GPT-Ada model, and how does its Voyager partnership programme work? - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzE1dElXandmMVZ3cXdNaW9MaFpGdENXQ05OTjUxaUljSTdPbEN4VlVVQlRzdDBQMXktY0hzNzlFaVU4aHpGWWJTQllpeWdMMUhiRWF6TGlWY3U5U1U0cUxVQ1oyR09WczZ6eE8tMFVReDhwRV8weWprVUw4V0JFNEh5WlQzUVFPM1hfM0hmbGtObnRkd3J0VkRvRTVySWRINVp3M1NBTi1jUnNWZHVqeC1vY0I1NnpSTDEyNDg5OG5yUlFi0gHLAUFVX3lxTE55a3U5ZFkxcWQzLXhrVGJLM2JYdGl1TXBsU1VBV285dnRfR3ZhS3M2T2xyY2xHeURGZ1NPdFVsV1NVWHFSTVJZdHE2WDVPc1hXQkhpVWZETDY2UmdGb3lYX1JQVy1jTmN3UW9iSlpRbnZjM2IwOGo2NWdGTk1PNDAtRlZyNHVWVFpfWXlUV19QNldXNXdBalRWeU9SZzFlUDdYV0dwNExuRHc5TTVQVjBVeVBQQUJjRVBJMWFuMXdYUW1KakNjUmJCNEhz?oc=5",
+      "headline": "86% of Indian enterprises surveyed",
+      "raw_headline": "86% of Indian enterprises surveyed are scaling AI, but only 13% have achieved advanced maturity: PwC India report - AiThority",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbDlYMnNiWGhnWHFlS0VadzNpNS1PejdpMUd1ZjBzZlFoQmtkdjl2Q1Rvc2ZCUVNwNzNEY0MyU3JYWFNjMmU4bW9qQ3BuTjkzZDdlMkQ4dnR1bHc0RTNUS1U4T19adV9NdWNteFdNNjI3bV9HbUxzQmNaUDdZZGdMVUhJN2tEQ0lDa1UtX2FQSWx5SmtLLV8tbTlVSDlNWVRJVmI0V1ItOGRSSnNIU082Mm45NE95aDFTMkE3empWcU0xYlotYU5QdWN0d2JwZ1R6SS1LLTA5RmpiV1FLQTJWZkdKNA?oc=5",
       "source": "Google News: India Artificial Intelligence",
-      "publisher": "The Indian Express",
-      "published_utc": "2026-12-22T04:17:20+00:00",
-      "published_ist": "22 Dec 2026, 09:47 AM IST",
-      "published_timestamp": 1797913040.0,
-      "description": "What is OpenAI’s new GPT-Ada model, and how does its Voyager partnership programme work? The Indian Express",
+      "publisher": "AiThority",
+      "published_utc": "2026-12-23T07:17:11+00:00",
+      "published_ist": "23 Dec 2026, 12:47 PM IST",
+      "published_timestamp": 1798010231.0,
+      "description": "86% of Indian enterprises surveyed are scaling AI, but only 13% have achieved advanced maturity: PwC India report AiThority",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -73,11 +74,11 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7758,
+        "composite": 0.7887,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.905,
+        "recency": 0.991,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
@@ -86,21 +87,21 @@
         "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.905",
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.991",
       "rank": 2,
-      "explanation": "What is OpenAI’s new GPT-Ada.",
+      "explanation": "86% of Indian enterprises surveyed.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Ten technology trends to watch",
-      "raw_headline": "Ten technology trends to watch out for in the Indian banking sector in 2027 - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQODBGMkhobG4wMXBpMnNyWHNNMVc5aVZUazN2Wkc3UER2MUtFcFh6RHFoamI0T2RTeTI1SkhuWmxFaE5CMDdwSGVQcTFtMDdrR2Jwel9mM3htZG54ZktOUWhQZWV4Z2NMdHlnU1Izb3pZZGdVSWV4Y1JhWW1hWVpjbDA1dW1aYTlQcEVkWWJEdkdrN0ZSWUM1ZWRnbDNUdUhuUHljdUg5Tm1JR01TYjl0bE1NRXpodDdoUlQzSGw3aDZIcTNqSEVkVDRFMzlsLXBlakE?oc=5",
+      "headline": "Indian IT sector growth to",
+      "raw_headline": "Indian IT sector growth to remain subdued despite rise in AI-led deals: ICICI Securities - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUXRSMVU5WVRLcTZPMDIzems2c29neUdRaU9DMFFNNklzX2hFZjZndFhtWkNSZmo0WGNrZXVHLWoyeVQyTzV4TUhuVzZmUHBfbzlPMTJUUXZSd01HQTYtazdINTdyNHhmV2FxR2hubEVDSnBHZk1uck5MOHQ0eUlQSEl4RWc5dzNtWnVIcnhEWnU4c2Qwbk00TFhDRm1YRnNFLUZoNHc5ZFlsc2djam9ja05ZX1p4WjZ0bjhzWFZ2cXZveV93X2MtZmUwUVdvYWk3d2I0RUlBbG5lUQ?oc=5",
       "source": "Google News: India Artificial Intelligence",
-      "publisher": "bfsi.economictimes.indiatimes.com",
-      "published_utc": "2026-12-22T02:26:46+00:00",
-      "published_ist": "22 Dec 2026, 07:56 AM IST",
-      "published_timestamp": 1797906406.0,
-      "description": "Ten technology trends to watch out for in the Indian banking sector in 2027 bfsi.economictimes.indiatimes.com",
+      "publisher": "ANI News",
+      "published_utc": "2026-12-23T06:34:00+00:00",
+      "published_ist": "23 Dec 2026, 12:04 PM IST",
+      "published_timestamp": 1798007640.0,
+      "description": "Indian IT sector growth to remain subdued despite rise in AI-led deals: ICICI Securities ANI News",
       "tier": "tier_2_reputable",
       "category": "India AI Developments",
       "is_india_focused": true,
@@ -114,11 +115,11 @@
       "is_eligible": true,
       "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
       "scores": {
-        "composite": 0.7687,
+        "composite": 0.7857,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.858,
+        "recency": 0.971,
         "trend_momentum": 0.4,
         "user_preference": 0.5,
         "technical_significance": 0.4
@@ -127,25 +128,25 @@
         "indian",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.858",
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.971",
       "rank": 3,
-      "explanation": "Ten technology trends to watch.",
+      "explanation": "Indian IT sector growth to.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Claude Opus 5.6 and Sonnet",
-      "raw_headline": "Claude Opus 5.6 and Sonnet 5.6 arrive with new safeguards: What has Anthropic changed? - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQWlQUFlfRG8xMzlKYk0yeGtHNFFrckxJeWZXOHBUV0JmaDRSMlNDVG0xbG1IM0tNblZOeHZXWDY4TTl2N2dRRVljVDRhTk9OQUZzNU9OZ2YyYTBOODVSeWstMU55amc5a0xhNzQyazNnWWFHMWVXWXBuRWJ2eVZCWFVuYTE0TVdHbVFUM1Z3WGYxVDlBMDNvWnI4bjluQ09ocmtMNGViRmdlRlVWR2QxR1dNNklEdzJtTlFnR1lJVUNJb1ZIZlBtM18tOUpCZHNNaDRlVnM2R1dCdldyR1pYY2w0azN2d2JrSFQ4bl9vZ2RzZUJVSFHSAfwBQVVfeXFMT2hPa2g4SHhkQVphN2ZKTi0yOFd1Yk5mTTFMOFBicUdBeDhDeFRpMHpkNk1QcjNpdjVxMl9JRHlVcHpMZGtFWDliWkFOS2VnanE0aVZWNXFOMmpxTl93bkwyNEF1NjgzLXJpb3FlcE13VEZZbjdIT2ZtVks4c0hZal92a2s5RWFsYmJ3eTRPLTE0LVltc0RHUEF1VzN2dWNfcDA4c0lWVUNHU1p1Z1hrUjQ4UzllVlc0aUphejRuQkNVUzNwRlU5ekNGd3JFUHNnQXd4SHNWU1duelJoY0h5bHk1T0RvNmNvTkY2XzlNLXMtUngtRHk2ZWliMDZy?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "The Indian Express",
-      "published_utc": "2026-12-22T02:00:25+00:00",
-      "published_ist": "22 Dec 2026, 07:30 AM IST",
-      "published_timestamp": 1797904825.0,
-      "description": "Claude Opus 5.6 and Sonnet 5.6 arrive with new safeguards: What has Anthropic changed? The Indian Express",
+      "headline": "Chips to AI, India advances",
+      "raw_headline": "Chips to AI, India advances digital transformation, tech self-reliance in 2026 - The Hawk",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbE9CaFNRdHpkWl9mbVZfTG5qSkdNQ2xwaHF6U3didUJ6RVdTc3loVjN2X1RWWUJtZWdld3phRVNmNXVNN093eVVDOUNLcmN3bmNqMmwzOHdnTnpZa0ZTZURMS0xyRlFrMTRya2JjemlkbzlyZHZYb25KM2NINVhLcFBhRjk4d3FyR2liRXoyaUFXV3k1Rl9VY25wbVJqdXh5MlZrd0ppcENvT245cVNV?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "The Hawk",
+      "published_utc": "2026-12-23T04:03:05+00:00",
+      "published_ist": "23 Dec 2026, 09:33 AM IST",
+      "published_timestamp": 1797998585.0,
+      "description": "Chips to AI, India advances digital transformation, tech self-reliance in 2026 The Hawk",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "Semiconductors & Hardware",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [],
       "corroboration_count": 0,
       "cluster_size": 1,
@@ -153,140 +154,205 @@
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
       "scores": {
-        "composite": 0.7671,
+        "composite": 0.7837,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.847,
+        "recency": 0.903,
         "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
+        "user_preference": 0.665,
+        "technical_significance": 0.55
       },
       "matched_india_keywords": [
-        "indian",
+        "reliance",
         "india"
       ],
-      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.847",
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (reliance, india) | Cred: 0.85 | Recency: 0.903",
       "rank": 4,
-      "explanation": "Claude Opus 5.6 and Sonnet.",
+      "explanation": "Chips to AI, India advances.",
       "summary_method": "Rule-based Extractive"
     },
     {
-      "headline": "Top 10 Best MNCs In",
-      "raw_headline": "Top 10 Best MNCs In India In 2027 - Inventiva",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SRlFRNUVPM3pqMHkteU1yczRyQlRWVWxxYkdsclIyQlZuaEk0NzNDZE1RNk93MktLa2UtLV9OSXF3bDhxekRuVjZVYWMyVDlscmFzMmRXZHZhbDIzeFVKUHcyZ3FFNU9yNHd4dllwSXlWVEFwM0QwcA?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Inventiva",
-      "published_utc": "2026-12-22T06:04:03+00:00",
-      "published_ist": "22 Dec 2026, 11:34 AM IST",
-      "published_timestamp": 1797919443.0,
-      "description": "Top 10 Best MNCs In India In 2027 Inventiva",
+      "headline": "Semicon 2.0 & India's 10",
+      "raw_headline": "Semicon 2.0 & India’s 10 Homegrown Chips: Inside MeitY’s Push for 200 Chip Design Firms - Analytics Insight",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdzkwMzJUYTEyLXJHbTRuaFNvUl93bVZQZ3ZpUS1GRlJhdk9yWUNVLWI2QUJUbE0tcHFJMTZETnNDRjh5aS1OVk9KV1QzekpEQVdOMV85SnhuV2Y0Wjg5eVNfM2JuNEpIMWdqemoxa0pKLTZIUkEwd1VBZl8wNW1BZVNXdUtMWHF5X2hnMW1pRWdCVF9MU0x3aUVSVkVmajRTdmVrRks4a29RRXBhXy1mUVhEMkdZem1kVUFCekhKa096MTRuRkhRaGt3Y2hKbG1LeUJfWtIB4gFBVV95cUxQbF9kc1RDcWxtQ0xYUzdGUEM0UHdsRTNZYmhMbU9iRTNpMi02Q0Vyb2N4b1BmQjdfZEY3T3Y0WTlwbUdrMTZtWGc2VUV1UGQ4cVBycEI2a2xGaE1fazZPa29UWU5UWkhERVB0R09WY1g4MFQ1bTd1Q0o0Q0NQZ1l5bmJPNko1aTJBSjkxb0lJbm5aVTM5N25KTlE0Nk11QW9QYWNPT1R2UTh3T08xZlpfUlYwbzBBSU9PbXNUVXBZYUZqbkZ5ZU1RRmRkUEpqZDdIY0otUjdEVDU0R1hiVXhMYURB?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "Analytics Insight",
+      "published_utc": "2026-12-23T04:00:00+00:00",
+      "published_ist": "23 Dec 2026, 09:30 AM IST",
+      "published_timestamp": 1797998400.0,
+      "description": "Semicon 2.0 & India’s 10 Homegrown Chips: Inside MeitY’s Push for 200 Chip Design Firms Analytics Insight",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "Semiconductors & Hardware",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [
-        {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "Inventiva",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX29UMGNIdW5faXVZNDhjVEVpOE1xMEZGOGtVVHFGZzFtMjBfNDY5S3hkcE14S3JtN0tvcU9MQmwzbUZRbW13aVpfZFhUdEZxX1hoZmltSG1CVnVjVjA1blNGbUJacXpRejZVZkRsQ3YwOHgxTmEtWVRld2h1T2t4V3FvWGFyNzlneDFLTWZlYmJQdXhtcXFIOEJnaXlrUQ?oc=5",
-          "headline": "Top 10 Best Mobile App Development Companies In India In 2027 - Inventiva",
-          "tier": "tier_2_reputable"
-        }
-      ],
-      "corroboration_count": 1,
-      "cluster_size": 2,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
       "verification_status": "Reputable Reporting",
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
       "scores": {
-        "composite": 0.763,
+        "composite": 0.7834,
         "credibility": 0.85,
         "evidence_strength": 0.8,
-        "india_relevance": 0.63,
-        "recency": 0.953,
-        "trend_momentum": 0.65,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
+        "india_relevance": 0.81,
+        "recency": 0.901,
+        "trend_momentum": 0.4,
+        "user_preference": 0.665,
+        "technical_significance": 0.55
       },
       "matched_india_keywords": [
-        "india"
+        "india",
+        "meity"
       ],
-      "ranking_rationale": "Composite: 0.76 | India Rel: 0.63 (india) | Cred: 0.85 | Recency: 0.953",
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, meity) | Cred: 0.85 | Recency: 0.901",
       "rank": 5,
-      "explanation": "Top 10 Best MNCs In India In 2027.",
+      "explanation": "Semicon 2.0 & India’s 10.",
       "summary_method": "Rule-based Extractive"
     }
   ],
   "research_metadata": {
-    "total_raw_fetched": 406,
-    "total_after_lookback": 166,
-    "canonical_events_count": 151,
-    "eligible_events_count": 151,
+    "total_raw_fetched": 1083,
+    "total_after_lookback": 834,
+    "canonical_events_count": 720,
+    "eligible_events_count": 720,
     "rejected_events_count": 0,
     "duplicate_groups": [
       {
-        "canonical_headline": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-        "source": "TechCrunch AI",
+        "canonical_headline": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+        "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Emergent"
+          "Antoine Honor\\'e, Mohamed Rahmouni, Samuel Graepler, Ruggero G. Bettinardi, Ulysse Gimenez"
         ]
       },
       {
-        "canonical_headline": "Earendil releases Pi Roam, an open source agentic operating system",
-        "source": "TechCrunch AI",
+        "canonical_headline": "HILT: Hazard-Informed Localized Teaching for Safer Language Models",
+        "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "TechGig"
+          "Xiaoyu Xu, Minxin Du, Kun Fang, Yaxin Xiao, Zhicong Huang, Cheng Hong, Qingqing Ye, Haibo Hu"
         ]
       },
       {
-        "canonical_headline": "Singapore appoints inspector to investigate Megaspeed amid alleged chip diversion to China",
-        "source": "The Hindu - Technology",
+        "canonical_headline": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+        "source": "arXiv Computer Science & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Economic Times Tech & AI"
+          "Chen Qiu, Guozhong Li, Cristian McGee, Aritra Dutta, Panos Kalnis"
         ]
       },
       {
-        "canonical_headline": "Anthropic revises Claude Constitution to curb AI agent misuse",
+        "canonical_headline": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Konstantina Sokratous (University of Missouri), Niels L. Bracher (Rensselaer Polytechnic Institute), Jerry M. Huang (Rensselaer Polytechnic Institute), Peter D. Kvam (The Ohio State University), Stefan T. Radev (Rensselaer Polytechnic Institute)"
+        ]
+      },
+      {
+        "canonical_headline": "RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Iknoor Singh, Harjot Singh, Abhishek Tripathi, Niresh Agarwal, Murat Sensoy"
+        ]
+      },
+      {
+        "canonical_headline": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Haowen Hu, Liuxin Zhang, Hui Li, Pengzhou Cheng, Zhuosheng Zhang"
+        ]
+      },
+      {
+        "canonical_headline": "Towards Adaptive Interaction Strategies for Human Companion Robot via Deep Reinforcement Learning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Cong-Thanh Vu, Hsin-Hui Huang, Yen-Chen Liu"
+        ]
+      },
+      {
+        "canonical_headline": "The Winner Effect in LLM Multi-Agent Systems",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Anjun Gao, Yueyang Quan, Yufei Xia, Zhuqing Liu, Minghong Fang"
+        ]
+      },
+      {
+        "canonical_headline": "SD-Search: On-Policy Hindsight Self-Distillation for Search-Augmented Reasoning",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Wenxuan Zhao, Xiaokun Feng, Rongkang Wang, Duyu Tang, Kaiqi Huang"
+        ]
+      },
+      {
+        "canonical_headline": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+        "source": "arXiv Computation and Language",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Qize Yu, Yue Chen, Hongming Chen, Ziteng Cui, Minghua He, Haojun Zhang, Jiarui Lu, Ji Xie, Yuran Wang, Wenxuan Song, Yan Qin, Jiarui Wang, Junbo Niu, Liangwang Ruan, Jade Yang, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Yi Zou, Shuchang Zhou, Zijian Wang"
+        ]
+      },
+      {
+        "canonical_headline": "Meta faces competition scrutiny in India over WhatsApp AI policy - TradingView",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Jagmeet Singh"
+        ]
+      },
+      {
+        "canonical_headline": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents - ET CIO",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Hindu - Technology"
+        ]
+      },
+      {
+        "canonical_headline": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
         "source": "Economic Times Tech & AI",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "UrduPoint"
+          "The Hindu - Technology"
         ]
       },
       {
-        "canonical_headline": "IndiGo Ventures Invests in Enterprise AI Startup NuPlay AI, Extends Series A Funding - Indian Startup Times",
-        "source": "Google News: India Artificial Intelligence",
+        "canonical_headline": "IT Ministry summons Meta officials over content takedowns in India",
+        "source": "The Hindu - Technology",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Gaurav Bagur"
+        ]
+      },
+      {
+        "canonical_headline": "Inside AI giants' push to shape US rules before Democrats take Congress - The News International",
+        "source": "Google News: AI Breakthroughs & Models",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
           "Economic Times Tech & AI"
         ]
       },
       {
-        "canonical_headline": "ChatGPT has 1.2 billion weekly active users globally; India is its largest market - TradingView",
+        "canonical_headline": "India steps up use of AI in cancer screening and treatment - Daijiworld",
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Business Standard"
+          "NDTV"
         ]
       },
       {
-        "canonical_headline": "Israeli delegation to attend India AI Impact Summit 2026, focus on AI, climate and digital cooperation - DD News",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "DD News"
-        ]
-      },
-      {
-        "canonical_headline": "Top 10 Best MNCs In India In 2027 - Inventiva",
+        "canonical_headline": "Top 10 Best MVP Development Companies In India In 2027 - Inventiva",
         "source": "Google News: India Artificial Intelligence",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
@@ -294,19 +360,19 @@
         ]
       },
       {
-        "canonical_headline": "Gujarat launches Semiconductor Policy 2.0, targets end-to-end chip manufacturing ecosystem",
+        "canonical_headline": "New US chip bill threatens to widen tech war pain to suppliers, allies - electronics.economictimes.indiatimes.com",
         "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "India's News.Net"
+          "electronics.economictimes.indiatimes.com"
         ]
       },
       {
-        "canonical_headline": "OpenAI Voyager Gives Select Firms Early Access to GPT-Ada - Emergent",
-        "source": "Google News: AI Breakthroughs & Models",
+        "canonical_headline": "Nasdaq opens lower as US chip export curbs hit AI stocks and revive trade concerns - Invezz",
+        "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Livemint"
+          "Invezz"
         ]
       }
     ],
