@@ -1,0 +1,337 @@
+{
+  "status": "success",
+  "project_name": "AI Morning Research Agent",
+  "schedule_time": "07:00 AM IST",
+  "report_date": "2026-12-24",
+  "generated_at_ist": "24 Dec 2026, 01:10 PM IST",
+  "story_count": 5,
+  "briefing_word_count": 61,
+  "word_limit_status": "Passed",
+  "lookback_period_hours": 24,
+  "stories": [
+    {
+      "headline": "IndicDetX: A Suite of Detection",
+      "raw_headline": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+      "url": "https://arxiv.org/abs/2612.38423",
+      "source": "arXiv Computation and Language",
+      "publisher": "Sudalai Rajkumar, Sairaam Varadarajan",
+      "published_utc": "2026-12-24T05:00:00+00:00",
+      "published_ist": "24 Dec 2026, 10:30 AM IST",
+      "published_timestamp": 1798088400.0,
+      "description": "arXiv:2612.38423v1 Announce Type: new Abstract: Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in native script, in Latin letters and in mixtures of both, yet public detectors are mostly built and evaluated in English. We release IndicDetX, a suite of 6 detection benchmarks for 12 Indian languages and Indian English: personal data, everyday secrets (OTPs, PINs, passwords), prompt injection, ph",
+      "tier": "tier_1_primary",
+      "category": "LLMs & NLP",
+      "is_india_focused": false,
+      "raw_feed_url": "https://rss.arxiv.org/rss/cs.CL",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Verified (Primary Source / Paper)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 1.0,
+      "is_eligible": true,
+      "verification_rationale": "Direct primary publication, institutional release, or peer-reviewed archive.",
+      "scores": {
+        "composite": 0.7888,
+        "credibility": 1.0,
+        "evidence_strength": 1.0,
+        "india_relevance": 0.54,
+        "recency": 0.925,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.7
+      },
+      "matched_india_keywords": [
+        "indian",
+        "indic",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.54 (indian, indic, india) | Cred: 1.0 | Recency: 0.925",
+      "rank": 1,
+      "explanation": "arXiv:2612.38423v1 Announce Type: new Abstract: Language-model pipelines in.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "DPDP Act bars tracking and",
+      "raw_headline": "DPDP Act bars tracking and targeted ads aimed at children, mandates verifiable parental consent: MeitY",
+      "url": "https://www.livemint.com/technology/dpdp-act-bars-tracking-and-targeted-ads-aimed-at-children-mandates-verifiable-parental-consent-meity-11798090037320.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-24T05:27:16+00:00",
+      "published_ist": "24 Dec 2026, 10:57 AM IST",
+      "published_timestamp": 1798090036.0,
+      "description": "Digital platforms will need verifiable parental or guardian consent before processing the personal data of children under India's Digital Personal Data Protection (DPDP) Act, 2023, while tracking, behavioural monitoring and targeted advertising directed at children are also prohibited, with certain exemptions.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Livemint AI & Technology).",
+      "scores": {
+        "composite": 0.7807,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.938,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "meity",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (meity, india) | Cred: 0.85 | Recency: 0.938",
+      "rank": 2,
+      "explanation": "Digital platforms will need verifiable.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "She Made India Proud. Now",
+      "raw_headline": "She Made India Proud. Now She's Leading Google AI - IndianEagle",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTI0MXEwS3FjWUZFaDk3UEpjVlNtQ0kxMFUyZUR3SGJIblRaeG5BYll5RkRCR0hOU2RaOEVTSzVzWHZldkd1eUpfRVNlSmVnSDVPZll3REhrbEhzcWhKZ0VWX0s2ODhvY2hQbEM1NkU2RlVBRVJGVy1Qd2IzUFpYZWpjbTNVdw?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "IndianEagle",
+      "published_utc": "2026-12-24T04:40:42+00:00",
+      "published_ist": "24 Dec 2026, 10:10 AM IST",
+      "published_timestamp": 1798087242.0,
+      "description": "She Made India Proud. Now She's Leading Google AI IndianEagle",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7776,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.917,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.917",
+      "rank": 3,
+      "explanation": "She Made India Proud. Directly impacts India's Indian.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "How a YC-backed founder built",
+      "raw_headline": "How a YC-backed founder built a Flightradar24 for Indian trains in a day - YourStory.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85bExTdWdyM2toQmFMQmVPcTdPeDNOWk1RMWxjcVJWZ1BVNXFLV3QxelBjMHBkamhCUTZ2OGdQZHo1VGlXRmNRS0hibUhOYXNQT2o4Qzl6X3VUWTJMWkUzOEFVaWxYaEZSZmJWTlZTV0ZiTjlFTmEtcWlud3BEaEE?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "YourStory.com",
+      "published_utc": "2026-12-24T03:43:15+00:00",
+      "published_ist": "24 Dec 2026, 09:13 AM IST",
+      "published_timestamp": 1798083795.0,
+      "description": "How a YC-backed founder built a Flightradar24 for Indian trains in a day YourStory.com",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7738,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.892,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "indian",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.81 (indian, india) | Cred: 0.85 | Recency: 0.892",
+      "rank": 4,
+      "explanation": "How a YC-backed founder built.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "MeitY's 2026 review puts AI,",
+      "raw_headline": "MeitY’s 2026 review puts AI, chips and digital infrastructure in focus - Indian Television Dot Com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDZOMlVtMmdHdm9pMjZfbXN1QzNtSUQ5SmF6MEo2ajR6U3NiTUJ5akVnZnpHM1pqa2oxUV80T0hhYXlTTTM5eFctLWU1Y2tKX08zcmhBQ05VWXRGdTlYQlgxVHJpWUE5SW8ySXVqV2ZNWG10OVhMV01IWHdITThFNldnWlJnRjJ3Skx6Yl9tN1ZyNHVlZjBJeEdkbmtMZ21iWXUxNC1EODVCTnJZTlE?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Indian Television Dot Com",
+      "published_utc": "2026-12-23T10:37:48+00:00",
+      "published_ist": "23 Dec 2026, 04:07 PM IST",
+      "published_timestamp": 1798022268.0,
+      "description": "MeitY’s 2026 review puts AI, chips and digital infrastructure in focus Indian Television Dot Com",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7666,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.99,
+        "recency": 0.544,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "indian",
+        "meity",
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.77 | India Rel: 0.99 (indian, meity, india) | Cred: 0.85 | Recency: 0.544",
+      "rank": 5,
+      "explanation": "MeitY’s 2026 review puts AI.",
+      "summary_method": "Rule-based Extractive"
+    }
+  ],
+  "research_metadata": {
+    "total_raw_fetched": 1087,
+    "total_after_lookback": 824,
+    "canonical_events_count": 709,
+    "eligible_events_count": 709,
+    "rejected_events_count": 0,
+    "duplicate_groups": [
+      {
+        "canonical_headline": "Reveal Policies in Diffusion Language Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 3,
+        "corroborating_publishers": [
+          "Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei, Yan Zeng",
+          "Peng Xu, Jingwei Zhang, Jiacheng Sun",
+          "Yiming Liu, Linjie Li, Jiawei Gu, Shuai Liu, Yuhui Zhang, Qixin Xu, Serena Yeung-Levy, Ranjay Krishna"
+        ]
+      },
+      {
+        "canonical_headline": "ERP-JEPA: A Latent World Model for Planning in Enterprise Software",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Kaibo Xiang, Qingfeng Liu"
+        ]
+      },
+      {
+        "canonical_headline": "Explainable AI for Scientific Discovery",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Sucheendra K. Palaniappan, Ayako Yachie, Yukiko Matsuoka, Samik Ghosh, Hiroaki Kitano"
+        ]
+      },
+      {
+        "canonical_headline": "Generating Data for Evidence-Grounded Scientific Question Answering",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Vanessander De Matos Muinge, Ufuk Tanr{\\i}verdi, Maula Ahmad Syakur"
+        ]
+      },
+      {
+        "canonical_headline": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Hongbo Wen, Ying Li, Hanzhi Liu, Chaofan Shou, Yanju Chen, Yuan Tian, Yu Feng"
+        ]
+      },
+      {
+        "canonical_headline": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Ce Guo, Tong Zhao"
+        ]
+      },
+      {
+        "canonical_headline": "Mixture of Primitives: Fine-Grained Expert Sharing for Generative Visual Perception in Unified Multimodal Models",
+        "source": "arXiv Computer Science & AI",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Weiyang Jin, Yuwei Niu, Jiaqi Liao, Chengqi Duan, Aoxue Li, Shenghua Gao, Xihui Liu"
+        ]
+      },
+      {
+        "canonical_headline": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
+        "source": "arXiv Computation and Language",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Weisi Yang, Zipeng Sun, Stephen Xia"
+        ]
+      },
+      {
+        "canonical_headline": "Polyphase Looped Language Models",
+        "source": "arXiv Computation and Language",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Konstantinos Sarantinos, Gregory Sarantinos"
+        ]
+      },
+      {
+        "canonical_headline": "Chiptechtonics - The Times of India",
+        "source": "Google News: India Semiconductor Chips",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "Md Zakariya Khan"
+        ]
+      },
+      {
+        "canonical_headline": "India among most dangerous places to be in during AI apocalypse, warns study - India Today",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "The Pioneer"
+        ]
+      },
+      {
+        "canonical_headline": "IIT Ropar and CDTI Chandigarh Join Forces to Integrate Artificial Intelligence into Policing - IBG News",
+        "source": "Google News: India Artificial Intelligence",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "India Education Diary"
+        ]
+      },
+      {
+        "canonical_headline": "New AI Breakthroughs Could Leave Companies Less Than Six Months to Protect Their Encryption: Report - International Business Times",
+        "source": "Google News: AI Breakthroughs & Models",
+        "duplicates_merged_count": 1,
+        "corroborating_publishers": [
+          "International Business Times"
+        ]
+      }
+    ],
+    "rejected_stories": [],
+    "feed_errors": []
+  }
+}
