@@ -2,118 +2,27 @@
   "status": "success",
   "project_name": "AI Morning Research Agent",
   "schedule_time": "07:00 AM IST",
-  "report_date": "2026-12-25",
-  "generated_at_ist": "25 Dec 2026, 01:22 PM IST",
+  "report_date": "2026-12-26",
+  "generated_at_ist": "26 Dec 2026, 01:04 PM IST",
   "story_count": 5,
-  "briefing_word_count": 56,
+  "briefing_word_count": 55,
   "word_limit_status": "Passed",
   "lookback_period_hours": 24,
   "stories": [
     {
-      "headline": "AI could be smartphone of",
-      "raw_headline": "AI could be smartphone of this era, new opportunities for Indian tech talent: Anand Mahindra - Telangana Today",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGFJRFhJUEVoVTRPSk5BSjN3WVpscU5ONklwa2g1SHowNHEzTTdMY2RKZXJ5LWN4UDgyM2c4TXhXUlA3ZzVtTkFoMFVQcTNEa2JEazFGeW1QT1d3YTdPd3NSN3RUOW9DQm5CU0t2ZDRVMnplVk5hNUlhMGpFSEVrZE9ORld2TnNmUDdIY2ZsbW84bngxc1JUZ1ZlQm1VQklZUF9uRW0tYWtOd0w4TG1GNEQ2SDlvcUc0?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Telangana Today",
-      "published_utc": "2026-12-25T05:40:28+00:00",
-      "published_ist": "25 Dec 2026, 11:10 AM IST",
-      "published_timestamp": 1798177228.0,
-      "description": "AI could be smartphone of this era, new opportunities for Indian tech talent: Anand Mahindra Telangana Today",
+      "headline": "Global Chip Giants Rush To",
+      "raw_headline": "Global Chip Giants Rush To Hire Indian Engineers As Demand Surges - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYkkyVDBWRG9aMTV0UmkzRUhMaWQ3OVM1WUprN0loX2V5cER6eWF0X0hzLUVBQm01NzI1V056UFpWN3pJdXdWWjNsY3ZDTkQzSHl6RmNhRzh4NzlKdHJWZEhkclZrNUhfQ3FTUFBKdGZtSXkwcmVCNE15SUptS3EzMFZDUFRhbG44MDlPX0ZVbmdzd0R0Y0ZRMy01N1BSYlZuQXlhdXFzMm5BeW1DaVHSAbYBQVVfeXFMTWlMdHNndzRkdG9KckdzVVF0Umhrc2N1RENwVzVsemxjUmZjX2FNc3BoN3Y3MUV0Skx5cVRaXzBiQ1JNSUJ4QklZOTU3MFh4YUlMMmdsTk1aX2V2a3pJOVk0cHMzMy1pN1ctVkJfNU11N0Z2aW9tRkpKb3BjVkYzQ0ZsdzBIVlVDYWVjSjhOSFlLTEV0bkNPT0pIV293VDlCTVI5NDZmODB5dnlxUkFfZmVXX0FPZEE?oc=5",
+      "source": "Google News: India Semiconductor Chips",
+      "publisher": "NDTV",
+      "published_utc": "2026-12-26T07:19:58+00:00",
+      "published_ist": "26 Dec 2026, 12:49 PM IST",
+      "published_timestamp": 1798269598.0,
+      "description": "Global Chip Giants Rush To Hire Indian Engineers As Demand Surges NDTV",
       "tier": "tier_2_reputable",
-      "category": "India AI Developments",
+      "category": "Semiconductors & Hardware",
       "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [
-        {
-          "source": "Google News: India Artificial Intelligence",
-          "publisher": "The Avenue Mail",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcTAwLVBNMHN1T3dOY3JfdE5SNnlpLVh6d2o1WG5JWmFzbjJ2cjdOcHk0ZzJjdDVXcmVDZ0lqVkk2Mk9DUU1uUml4OThPbXc5UEVaOXJWYXlSckpuN1J5MTI3eXo5TFQ2bmtwNDZ0SDViNnJVZVJKMjdkOXlZWmg3QnlXenhVZ9IBiwFBVV95cUxNLWVfMk5rRVJGdllyM3BpY3VfUmZNQ28xQURzM185ZzZtTXBzM19BcmZYdmZfbkNmUUFqb3dqdE9penNLV3c3UHQ1OXVSR2twWm5LaGpBcnVFZmNYNGFLNHA5SDNTWFZLcXMtc3FTRUFBMUtzUHRXTWVzaXNJbjg0R1VOaWVPQkNUcllV?oc=5",
-          "headline": "Anand Mahindra Calls AI Era Smartphone, Backs Indian Tech - The Avenue Mail",
-          "tier": "tier_2_reputable"
-        }
-      ],
-      "corroboration_count": 1,
-      "cluster_size": 2,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.8057,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.938,
-        "trend_momentum": 0.65,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "india",
-        "indian"
-      ],
-      "ranking_rationale": "Composite: 0.81 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.938",
-      "rank": 1,
-      "explanation": "AI could be smartphone of.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "Can Data Flows Be Tracked",
-      "raw_headline": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
-      "url": "https://arxiv.org/abs/2612.40764",
-      "source": "arXiv Computer Science & AI",
-      "publisher": "Chethana Prasad Kabgere, Srinath Srinivasa",
-      "published_utc": "2026-12-25T05:00:00+00:00",
-      "published_ist": "25 Dec 2026, 10:30 AM IST",
-      "published_timestamp": 1798174800.0,
-      "description": "arXiv:2612.40764v1 Announce Type: cross Abstract: Personal data is shared across organisations, borders, and increasingly, AI agents and models, under laws that differ by jurisdiction and sector but share a common foundation: a stated purpose, a lawful basis, rights of withdrawal, and accountability. Protocols such as HTTP and India's Unified Payments Interface (UPI) demonstrate how shared specifications enable interoperability across independently developed systems and applications.We propose a similar approach for consent-bound data exchange, enabling interoperable data exchange platforms, d",
-      "tier": "tier_1_primary",
-      "category": "Research Breakthroughs",
-      "is_india_focused": false,
-      "raw_feed_url": "https://rss.arxiv.org/rss/cs.AI",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Verified (Primary Source / Paper)",
-      "credibility_score": 1.0,
-      "evidence_strength_score": 1.0,
-      "is_eligible": true,
-      "verification_rationale": "Direct primary publication, institutional release, or peer-reviewed archive.",
-      "scores": {
-        "composite": 0.7903,
-        "credibility": 1.0,
-        "evidence_strength": 1.0,
-        "india_relevance": 0.54,
-        "recency": 0.92,
-        "trend_momentum": 0.4,
-        "user_preference": 0.545,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "india",
-        "digital public infrastructure",
-        "upi"
-      ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.54 (india, digital public infrastructure, upi) | Cred: 1.0 | Recency: 0.92",
-      "rank": 2,
-      "explanation": "arXiv:2612.40764v1 Announce Type: cross Abstract:.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "Govt. seeks suggestions on AI",
-      "raw_headline": "Govt. seeks suggestions on AI rules in India - Indian Broadcasting World",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEeGVtZkVoR2lzdXhUWWRucmM3aTlCWllBOUZFc1lNWENtdVlDcllKYWNuS2dMU2dJQ3pSS2hMQUwwX1BsZ3FwT0thUURla29YRHl1bVNIR1U1enpZb2Zva3Z0MFZ5UHNuOFZsZGY0MHNWZ2ZzZzFIVQ?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Indian Broadcasting World",
-      "published_utc": "2026-12-25T07:20:12+00:00",
-      "published_ist": "25 Dec 2026, 12:50 PM IST",
-      "published_timestamp": 1798183212.0,
-      "description": "Govt. seeks suggestions on AI rules in India Indian Broadcasting World",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Semiconductor+AI+Chip+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
       "corroborating_sources": [],
       "corroboration_count": 0,
       "cluster_size": 1,
@@ -121,252 +30,266 @@
       "credibility_score": 0.85,
       "evidence_strength_score": 0.8,
       "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Semiconductor Chips).",
       "scores": {
-        "composite": 0.7876,
+        "composite": 0.7972,
         "credibility": 0.85,
         "evidence_strength": 0.8,
         "india_relevance": 0.81,
-        "recency": 0.984,
+        "recency": 0.993,
         "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "india",
-        "indian"
-      ],
-      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.984",
-      "rank": 3,
-      "explanation": "seeks suggestions on AI rules in India.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "Varun Mayya uses AI bot",
-      "raw_headline": "Varun Mayya uses AI bot to scrape Bilibili for Indian creator ideas - Storyboard18",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX3pVdHhDa0lYb3E0ZUNwLTdXRXRVUDMwd3hiNWxKQjg1S2VPSEtTRFlmcXlJZVZmVVhidkkweTZwRHpwUDd6T0ZEd2RGQmpJVDZER05pZUVwUGc4eE9RaEJlWmJZZTBQOWc2R2dPaVczM2RLWFE2aXU2UWVEeTNKT0hwV0tzS2lZQVozNWlJQ3VweWlubmdtb1ZfemVVNGdfa3lnUi1lUElmbzhva3pVbnJudjNHTmJrX1BwUnZWamVuSnRLYWMyY0QwQdIB0AFBVV95cUxPVUVIbDZZZnFlOHd6Vm5kUU04czE0ODlsV0N2aU9ITlVhdk54WVZ5RldYTENKN0FBRkJyV2xCM1h4elFvdkFSR0FfVWEyU2pIM085NjBBTXFyU0FPZDdfaEhxU1hDVzRtazY0ei1IVFg2Z1ZGRHdZTnkwMjJ2dnBXYVNYM1JyeFQtU0Znd3F0Tmo4TGcxbnktdThBSFU4ZjQ4MHl5LU1tcVZqSjh2QXZYQ2hGOXgyMnM3Mi05OU9WMVJFYWVTalJ4TEZ1TmQtMnZq?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "Storyboard18",
-      "published_utc": "2026-12-25T06:31:02+00:00",
-      "published_ist": "25 Dec 2026, 12:01 PM IST",
-      "published_timestamp": 1798180262.0,
-      "description": "Varun Mayya uses AI bot to scrape Bilibili for Indian creator ideas Storyboard18",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.7842,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.961,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
-        "technical_significance": 0.4
-      },
-      "matched_india_keywords": [
-        "india",
-        "indian"
-      ],
-      "ranking_rationale": "Composite: 0.78 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.961",
-      "rank": 4,
-      "explanation": "Varun Mayya uses AI bot.",
-      "summary_method": "Rule-based Extractive"
-    },
-    {
-      "headline": "Under MeitY's proposed framework, AI",
-      "raw_headline": "Under MeitY’s proposed framework, AI models may face mandatory safety tests before India release - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2pKMmRFTEhmX3F0RFF5LXNSdWRYRU9uU05XblhHRFJrUk00UzVldW8wRGFMT29GT0tpUXlxcktVdHRFVEN3aFZadjJaWVhVYlN0aHk4VkdrY000U0FxeFhLS3ltVk1sdlBIekRaaUdOa1VPeU43VGp2VE5pYkJKbUk5WUlFc052VzNBbjdvVmIyNW1EWHhBaXlRM1ZzTHdHdFNCOGZyaUc3M2dibVRpVi1kc2Fya3hVM0JQQzZ4VUZtV2hIN2E40gHMAUFVX3lxTE5EbncxczhOZUlFVm9qMHVwN0VqRlhyYmhqa3M1SS0yRG9vSk40RWIxb0RURVNZRWprUndCVFFGdUtFbUtSOEE4SE1KQ3VMVWZQV05nOVZZMllLV0Z0bk1zMW1qQjZXTzJ5dXBwWTA2WFN0ZTJYRlRZRVYyNW84M1BtaDJjeTJsRE9kTGlNTXc3UWNoUF9YXy10SmxoOVJHZGVQcHNvUXhHUkk5cUlTLWdBcDlwX056bF84NDVwQUhzNlFlakhibWJxb3Y1dg?oc=5",
-      "source": "Google News: India Artificial Intelligence",
-      "publisher": "ThePrint",
-      "published_utc": "2026-12-25T01:30:21+00:00",
-      "published_ist": "25 Dec 2026, 07:00 AM IST",
-      "published_timestamp": 1798162221.0,
-      "description": "Under MeitY’s proposed framework, AI models may face mandatory safety tests before India release ThePrint",
-      "tier": "tier_2_reputable",
-      "category": "India AI Developments",
-      "is_india_focused": true,
-      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "corroborating_sources": [],
-      "corroboration_count": 0,
-      "cluster_size": 1,
-      "verification_status": "Reputable Reporting",
-      "credibility_score": 0.85,
-      "evidence_strength_score": 0.8,
-      "is_eligible": true,
-      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
-      "scores": {
-        "composite": 0.7648,
-        "credibility": 0.85,
-        "evidence_strength": 0.8,
-        "india_relevance": 0.81,
-        "recency": 0.832,
-        "trend_momentum": 0.4,
-        "user_preference": 0.5,
+        "user_preference": 0.665,
         "technical_significance": 0.55
       },
       "matched_india_keywords": [
         "india",
-        "meity"
+        "indian"
       ],
-      "ranking_rationale": "Composite: 0.76 | India Rel: 0.81 (india, meity) | Cred: 0.85 | Recency: 0.832",
+      "ranking_rationale": "Composite: 0.8 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.993",
+      "rank": 1,
+      "explanation": "Global Chip Giants Rush To Hire.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "AI to change IT services",
+      "raw_headline": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
+      "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-25T08:04:15+00:00",
+      "published_ist": "25 Dec 2026, 01:34 PM IST",
+      "published_timestamp": 1798185855.0,
+      "description": "Artificial Intelligence (AI) will transform the IT services industry by changing its traditional business models rather than making the sector disappear, while creating larger opportunities for India, Mahindra Group Chairman Anand Mahindra said in his New Year message for 2027.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZU15cWY1UElIdGVDM2hHTEF3WkFyU0hIM3cxazRuWWxWbmEtQm9uVGhzX3dlY0dkVHQ0eEMtYUNfODdmazVYbUNwTE1CUHQxN1J1NlVHRGFvZGg0TXBIZ1ZFYWVCbHlzbEN4ZkJ6LVF3Si1jWXpKandjYUtYMXRGNGxHdzMwVkZFTmFjemhGVENESHJiMDVyOG00YUpFUUQyYkZMcnJIX2s0bWpZdnZad2N3ZXgtN0IxTGVRVnhlUWZ0aHZ1QV9ETmtrT0d3OGNtUE5NVklfSENkVmdGRE93WWFPR3ZaZ2xxRWVsX9IB8gFBVV95cUxPNjFxd0h6WVkzQVQ2c3hxVEp3ZWZ4OC1DZ1lraFZxcmxnd3psRmVsc290NGJvcmMyRVdMMlZZNk1lWnJma01KUE9FTzdTTVhfc3hROTN1OWhNM29kaVJaOHh5MUxaZG51MG9hZTR1MjdUcW9BQloteVNOX3k3NHRwWUxWb2FYZkowZGVOS3B3TWVEazJldTdpaEZqMkZoNTRVS3NYZHhSVVZMN0czd3Z6WG1uYi1ZWUNiZEdITmZqb2Rib2F1OU9JZ05kYVNOQWd1bGJnZjhIamctSXloRnVjWS1ielZYSVhLMkxLdnZnbm9xdw?oc=5",
+          "headline": "AI can open bigger opportunities for businesses and India: Anand Mahindra",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQWFhnQTNPVV9xa3pJdjl5SzhqOVc3S1F4YkhoS3hTODMydm5BZFIxVGhtbTk1dXo5LU0xbndCbFlVdjZqdEhSQU9FX2RuV0h0bVl4T3RnUGNuYlpYSU84NVY2ZndYcW9MSFYwRnhROUtFYUY4OGxMak8yWUNUSGRtaTBTQWVrd1BfOUNjUmI2YTJ6RngtTEkxMVY1cVFQS3FUSzNFNGJFZVdBTElWUktrWDVMa2ZieldfNjJKenAwb2F0dVdoakloZFFxZWtFQjQ3cUxNVjhqbHlIeDFMWWdSV204d0JmSEZ0RTlkamQtWkZNbzJWNjItS1RnSklSNWd3YVlLb0FrTlR2VjRoNENhcmUxRmxhSFhaM21uVnVXSHpZQW9XNjJFUjNFWDFUQmd3WVhSLTNzUdIBgAJBVV95cUxQbmE1ZmdaMEdwOVMtT2dYVnN6WENWTEVNbzFpOEREYmpmNzlXb3NadV9reTQzLU1mQkJDanRIMVpMRkhtTllyMVhDMkpGam9NaWR3LXo1aDA0SF9rR0ZkU3VPd1NyamhycDZRRFhPbmpfYXUzRlF2OXpFMDdHaE4xa25vY0xjazBqUkRPVjVFUm9JUmRlcmdjR1pOU2MtYXkxc2Zsa3BDMjMwTk1vSTRUdTdXMkdqa0tDSUFYQjdFazZ0WkhDZk54WHJYb0Y3MHVFT05nSnVwaHQyZEFvOTFFNWx2NE1KRzgySC1keEw5QWV4cDkzd05VaDhpczltQmNL?oc=5",
+          "headline": "AI to change IT services' business models, create bigger opportunities for India: Anand Mahindra - ET Enterprise AI",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjNaM1dzekowWTJpRVBKZXNhWGVCVGV4UWFXQnczRDhxWTR5SS0tV3cyVWxPbGp2UF95RndhSVJRQ013cDVlSjRoRFRPcWMwekZSNmZqWkRJVmxpeVItMzQ5eHlVdUVNRTRPWXBUbnhSQ1BiLTRtMFAxS0lIRDk2NHZyVEhGWTMzSVdOWUg1Rm8ySm9sMTRNT1lWRlVwNDZmMXJ5SWgwc3JRcG5qTmxhX3VPSVU4dE0zTHB6ZHVQTThqV1kzWm1MdkV5aExzb2RsQ0RvQzVCU2FlZw?oc=5",
+          "headline": "AI to change IT services' business models, create bigger opportunities for India | The Business Guardian - newspaper - Magzter",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSEtWOWlaYUdRMV93SDcxX2d4VTdiX0ozRGJ2SVRGTndIby1ERWt5bDZteU5BYS1abVV1UWVWekQtS1JYVDJXeUVoR3hMMzRadG1lcWl0bjFQWjEtX0NRMHlmR1hMR1NrUklLNm1NQVgtVWxUak9tWGxiMUhsQ243RFJlU201bVFvSnMyRGV5Mm1TX0x5d2lfLUhfRTVXNnZMamV2bjdvRWhvYmFKSkZmNkJGalI1bkgzdzUtYkVsZ3hmb0stVk9JeWJlRGJUSlRSZldKT2syaXVNZw?oc=5",
+          "headline": "AI will change the way IT companies do business: Mahindra - The Times of India",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 4,
+      "cluster_size": 5,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 5 independent news organizations.",
+      "scores": {
+        "composite": 0.7885,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.507,
+        "trend_momentum": 1.0,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.507",
+      "rank": 2,
+      "explanation": "Artificial Intelligence (AI) will transform.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "India's AI Ambitions Get A",
+      "raw_headline": "India’s AI Ambitions Get A Powerful Boost As Supercomputing Capacity Nears 125 Petaflops - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2daSGZSWDhoc0xIYi02T0hQRy1WdkktMUtYQ2piV2tJOVJrYlZOelBmSDdfQjJDNGFTSGxtZmNPOVdjRlNIczNIb0dKM19CQjZ6Y0JkTXd4T2N2TU8tR2NYUFc1REV4VGtiQ2k2NzRCUGtRUzdhS0E1N1ZFaS1xZ0N3b3Y2NUtxS3UzRzc5WjNrQ00wNDlDUTNB?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Indian Masterminds",
+      "published_utc": "2026-12-26T06:38:32+00:00",
+      "published_ist": "26 Dec 2026, 12:08 PM IST",
+      "published_timestamp": 1798267112.0,
+      "description": "India’s AI Ambitions Get A Powerful Boost As Supercomputing Capacity Nears 125 Petaflops Indian Masterminds",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.786,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.973,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.973",
+      "rank": 3,
+      "explanation": "India’s AI Ambitions Get A.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "The coding apocalypse is cancelled:",
+      "raw_headline": "The coding apocalypse is cancelled: Anand Mahindra sees bigger pie for Indian IT - Indian Television Dot Com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXM1N3B4NFkwQjF2enpWQ2NUajk0dkxrZU9ocWxZcDBzRzNNVzNUUTBPaE9jQWFkNFk5cHROUFNFbTdKMUNNRmJlRF9fSlp2SkJ6VG91dnVuWlJ2RWhRZ1lRMHFYVzJqbmxIRTh1eEwxZXUyVmZKOUlHYkZhQjkzY1BnSE5MMDM1Y3dyY1ZaeG9VdnR0U2Q2TVFXRDlaa3FiMWJjbXNSRlh2VVp6Q25yWXZDRQ?oc=5",
+      "source": "Google News: India Artificial Intelligence",
+      "publisher": "Indian Television Dot Com",
+      "published_utc": "2026-12-26T06:28:05+00:00",
+      "published_ist": "26 Dec 2026, 11:58 AM IST",
+      "published_timestamp": 1798266485.0,
+      "description": "The coding apocalypse is cancelled: Anand Mahindra sees bigger pie for Indian IT Indian Television Dot Com",
+      "tier": "tier_2_reputable",
+      "category": "India AI Developments",
+      "is_india_focused": true,
+      "raw_feed_url": "https://news.google.com/rss/search?q=India+Artificial+Intelligence+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "corroborating_sources": [],
+      "corroboration_count": 0,
+      "cluster_size": 1,
+      "verification_status": "Reputable Reporting",
+      "credibility_score": 0.85,
+      "evidence_strength_score": 0.8,
+      "is_eligible": true,
+      "verification_rationale": "Published by trusted tech journalism outlet (Google News: India Artificial Intelligence).",
+      "scores": {
+        "composite": 0.7854,
+        "credibility": 0.85,
+        "evidence_strength": 0.8,
+        "india_relevance": 0.81,
+        "recency": 0.969,
+        "trend_momentum": 0.4,
+        "user_preference": 0.5,
+        "technical_significance": 0.4
+      },
+      "matched_india_keywords": [
+        "india",
+        "indian"
+      ],
+      "ranking_rationale": "Composite: 0.79 | India Rel: 0.81 (india, indian) | Cred: 0.85 | Recency: 0.969",
+      "rank": 4,
+      "explanation": "The coding apocalypse is cancelled:.",
+      "summary_method": "Rule-based Extractive"
+    },
+    {
+      "headline": "Indias digital governance offers lessons",
+      "raw_headline": "Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
+      "url": "https://www.livemint.com/technology/indias-digital-governance-offers-lessons-for-global-south-ai-next-frontier-gates-foundation-11798190988732.html",
+      "source": "Livemint AI & Technology",
+      "publisher": "Livemint AI & Technology",
+      "published_utc": "2026-12-25T09:29:48+00:00",
+      "published_ist": "25 Dec 2026, 02:59 PM IST",
+      "published_timestamp": 1798190988.0,
+      "description": "India's experience in building one of the world's most extensive digital governance systems offers important lessons for developing countries, with artificial intelligence emerging as the next frontier for improving public services, according to a Gates Foundation report.",
+      "tier": "tier_2_reputable",
+      "category": "India Tech & Economy",
+      "is_india_focused": true,
+      "raw_feed_url": "https://www.livemint.com/rss/technology",
+      "corroborating_sources": [
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "ET Enterprise AI",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOOUtKSF9yR2RDTGhfM1pWczFGY3ZQcHQ3QTVfQ08xYkw0ZUpCSUFNLW5zQWxETFlic1RkMlQ5cjZqZHQyRzBVS2pzeThGSkgxamhFZy1qVGh1b09NR0V5WFpjY2xnQnBBLUdpMDQzcUVLNzZ4bERfSlk3MGJXMEl2bGMxYVJBbjVzaWVHcnpCcWk4VUN2LWxmaFhLRVJUWkJGd3hEV05PQU1RcXB0N2ZTQTctWVR0ZHdINVROT1JiYy11Skw0Z1RnM3ZUeEpYRHlvMFpJeWxuOHoycGtmQ29GVkdUN3RJczdUVHZVM2E4YVY1UU5QNHl4ejJQbWxuS0I0aFJlVjlnNWcyX2RuOGVKd09kQ0g1NmNpUERZcXFTbkdvR2dTT3B5a0x2NVhIalV1Q0tRUdIB_gFBVV95cUxPSDBPZWdId3RCbVVoTDA0bDdReXltcnhuWDgxeHNRMWpKM2MtNXB1cF8tbkpxY1Y3cE91ckQ5dUx4Z0JxTk13dlRMMkxoRU55MmhBdnluYWkzY1RZbi1qU2hSbEhPVnduRkVmZzF0WWFNeVNFV1pjSnRSMTFVazhfcGx4RHB0ZXBoY0lYVTVWY3ZuSHF3TkxzdDdvQ1g4RFdFUlNRRnlqWTJoM203Q1R1bkVFdDFZTTlra1pHeDFFZlBndjVlUGQ4dmFqSUZuWjVUTjN2cmFIOEU2NnZlRVlpdUhoQlFiWEtESGxQak9pZ2VPRXhqZUpjVVh5QXExQQ?oc=5",
+          "headline": "India's digital governance offers lessons for Global South, AI next frontier: Gates Foundation - ET Enterprise AI",
+          "tier": "tier_2_reputable"
+        },
+        {
+          "source": "Google News: India Artificial Intelligence",
+          "publisher": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFo3cHFvcUVuN1lMdUZjSm5YaTY0cV83WGkxTFpWZlRfeTdpQ3RWd2dTRm90cUptMGlDNjI2ZkJaWmxGVXFzZFMyLTkyWm9UTmg1SnNqa2JXNlBrMW1iRnlKcjNtaVRIb2JiNWo1UVIyQW1hRmRoQlFGSmxUanV4TEozZzhTU3hhVU4zMEtBbWpIRUlqMDNXYXpzT19QMld2YVBiekVwcWREdUQzaldiazNGSGdNMk1NSzFTYjhGLVduR1IwblJ1R2NOT01PN0Rocm5CUA?oc=5",
+          "headline": "India's digital governance offers lessons for Global South, AI next frontier | The Business Guardian - newspaper - Magzter",
+          "tier": "tier_2_reputable"
+        }
+      ],
+      "corroboration_count": 2,
+      "cluster_size": 3,
+      "verification_status": "Corroborated (Multi-Source)",
+      "credibility_score": 1.0,
+      "evidence_strength_score": 0.9,
+      "is_eligible": true,
+      "verification_rationale": "Corroborated across 3 independent news organizations.",
+      "scores": {
+        "composite": 0.7769,
+        "credibility": 1.0,
+        "evidence_strength": 0.9,
+        "india_relevance": 0.63,
+        "recency": 0.529,
+        "trend_momentum": 0.85,
+        "user_preference": 0.5,
+        "technical_significance": 0.55
+      },
+      "matched_india_keywords": [
+        "india"
+      ],
+      "ranking_rationale": "Composite: 0.78 | India Rel: 0.63 (india) | Cred: 1.0 | Recency: 0.529",
       "rank": 5,
-      "explanation": "Under MeitY’s proposed framework, AI.",
+      "explanation": "India's experience in building one of.",
       "summary_method": "Rule-based Extractive"
     }
   ],
   "research_metadata": {
-    "total_raw_fetched": 1030,
-    "total_after_lookback": 748,
-    "canonical_events_count": 639,
-    "eligible_events_count": 639,
+    "total_raw_fetched": 424,
+    "total_after_lookback": 87,
+    "canonical_events_count": 78,
+    "eligible_events_count": 78,
     "rejected_events_count": 0,
     "duplicate_groups": [
       {
-        "canonical_headline": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
+        "canonical_headline": "Indias digital governance offers lessons for Global South, AI next frontier: Gates Foundation",
+        "source": "Livemint AI & Technology",
+        "duplicates_merged_count": 2,
         "corroborating_publishers": [
-          "Milad Vazan"
+          "ET Enterprise AI",
+          "Magzter"
         ]
       },
       {
-        "canonical_headline": "Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
+        "canonical_headline": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
+        "source": "Livemint AI & Technology",
+        "duplicates_merged_count": 4,
         "corroborating_publishers": [
-          "Stephane Hatgis-Kessell, Myra Cheng, Xiaoxuan Hou, Qian Hu, Rahul Gupta, Natasha Jaques, Emma Brunskill"
+          "The Economic Times",
+          "ET Enterprise AI",
+          "Magzter",
+          "The Times of India"
         ]
       },
       {
-        "canonical_headline": "Information-Preserving Subgraph Learning with Mamba for Scalable Traffic Speed Prediction",
-        "source": "arXiv Computer Science & AI",
+        "canonical_headline": "Prime Minister Shri Narendra Modi inaugurates Micron Technology's Semiconductor Assembly, Test and Packaging (ATMP) facility in Sanand,Gujarat - Press Information Bureau",
+        "source": "Google News: India Semiconductor Chips",
         "duplicates_merged_count": 1,
         "corroborating_publishers": [
-          "Yuan Mi, Pu Ren, Hongteng Xu, Hongsheng Liu, Zidong Wang, Yike Guo, Ji-Rong Wen, Hao Sun, Yang Liu"
-        ]
-      },
-      {
-        "canonical_headline": "Smooth Joint Importance Weight Clipping for Off-Policy Multi-Agent Reinforcement Learning",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Jongseong Chae, Jongeui Park, Yongjae Shin, Gyeongmin Kim, Seungyul Han, Youngchul Sung"
-        ]
-      },
-      {
-        "canonical_headline": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yihang Yao, Zuxin Liu, Zhepeng Cen, Jiacheng Zhu, Wenhao Yu, Tingnan Zhang, Ding Zhao"
-        ]
-      },
-      {
-        "canonical_headline": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yujian Chen, Hao Jiang, Mingzhi Zhang, Yimeng Chen, Guang Cheng, Weijian Luo, Tianyang Hu"
-        ]
-      },
-      {
-        "canonical_headline": "STEPS: Selective On-Policy Self-Distillation for Reasoning",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 3,
-        "corroborating_publishers": [
-          "Zhanming Shen, Jintao Tong, Shaotian Yan, Chen Shen, Hao Chen, Wentao Ye, Xiaomeng Hu, Rui Miao, Haobo Wang, Junbo Zhao, Gang Chen, Jieping Ye",
-          "Binbin Zheng, Zijun Xie, Guanqun Zhao, Enlei Gong, Xing Ma, Xiaoliang Fu, Zeyu Chen",
-          "Wenxuan Zhao, Xiaokun Feng, Rongkang Wang, Kaiqi Huang"
-        ]
-      },
-      {
-        "canonical_headline": "SDGYM Benchmarking generative relational models for synthetic data generation",
-        "source": "arXiv Computer Science & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yueci Deng, Junhui Chen, Yulong Wu, Menghong Xie, Yang Ju, Tao Wang, Siyuan Chen, Chen Ma, Keqi Ye, Zihao Yang, LiZhe Chen, Jian Chen, Jietao Chen, Lihao Zheng, Yunxin Tai, Yanjun Wei, Sheng Xu, Muzi Wang, Jiadong Lin, Wenda Shi, Xudong Han, Chen Yang, Chunhui Wen, Runyi Zhao, Ruixiang Wang, Zhen Yang, Ruixin Wu, Fengkai Liu, Chengkun Li, Kecheng Li, Ruixin Jin, Guiliang Liu, Kui Jia"
-        ]
-      },
-      {
-        "canonical_headline": "A Survey on Knowledge Distillation of Vision-Language Models",
-        "source": "arXiv Computation and Language",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Runyu Wang, Peng Ping, Zhengyu Guo, Xiaoye Zhang, Quan Shi, Liting Zhou, Tianbo Ji"
-        ]
-      },
-      {
-        "canonical_headline": "Thinking in Character: Advancing Role-Playing Agents with Role-Aware Reasoning",
-        "source": "arXiv Computation and Language",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Yihong Tang, Kehai Chen, Liang Yue, Benyou Wang, Min Zhang"
-        ]
-      },
-      {
-        "canonical_headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-        "source": "The Verge Tech & AI",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Livemint AI & Technology"
-        ]
-      },
-      {
-        "canonical_headline": "AI could be smartphone of this era, new opportunities for Indian tech talent: Anand Mahindra - Telangana Today",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "The Avenue Mail"
-        ]
-      },
-      {
-        "canonical_headline": "India needs a clear AI pathway - The Tribune",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Sarawak Tribune"
-        ]
-      },
-      {
-        "canonical_headline": "India to help UK use AI to fight money laundering",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "NewsBytes"
-        ]
-      },
-      {
-        "canonical_headline": "From AI agents to personalised learning: OpenAI highlights 9 trends for India in 2027 - Storyboard18",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "BigGo Finance"
-        ]
-      },
-      {
-        "canonical_headline": "Tech3 | India mulls AI law, online safeguards; Why Maharashtra, Tamil Nadu are rethinking data centres; and more - Moneycontrol.com",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "LinkedIn"
-        ]
-      },
-      {
-        "canonical_headline": "Govt has no immediate plans for comprehensive regulatory framework for AI, says IT ministry | India News - Hindustan Times",
-        "source": "Google News: India Artificial Intelligence",
-        "duplicates_merged_count": 1,
-        "corroborating_publishers": [
-          "Storyboard18"
+          "Press Information Bureau"
         ]
       }
     ],
